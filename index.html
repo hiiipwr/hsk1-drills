@@ -1,0 +1,5829 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSK 1 · 练习 — Lessons 1–11</title>
+<style>
+  :root{
+    --bg:#f7f6f3; --card:#ffffff; --ink:#1f2328; --muted:#6b7280; --line:#e5e2da;
+    --accent:#b45309; --accent-soft:#fef3c7; --ok:#15803d; --ok-soft:#dcfce7; --bad:#b91c1c; --bad-soft:#fee2e2;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16181c; --card:#1f2228; --ink:#e8e6e1; --muted:#9aa1ab; --line:#2e3340;
+           --accent:#f59e0b; --accent-soft:#3b2f12; --ok:#4ade80; --ok-soft:#14361f; --bad:#f87171; --bad-soft:#3d1a1a; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;}
+  .wrap{max-width:760px;margin:0 auto;padding:28px 18px 64px;}
+  h1{font-size:1.35rem;margin:0 0 4px;letter-spacing:.01em}
+  .sub{color:var(--muted);margin:0 0 18px;font-size:.93rem}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+  .tabs button{font:inherit;font-size:.95rem;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+  .tabs button.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  section.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 10px;margin-bottom:18px}
+  .card h2{font-size:1.02rem;margin:0 0 2px}
+  .instr{color:var(--muted);font-size:.86rem;margin:0 0 14px}
+  .score{font-size:.8rem;color:var(--muted);font-weight:500;margin-left:8px}
+  .item{padding:12px 0;border-top:1px dashed var(--line)}
+  .prompt{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:8px}
+  .py{font-size:1.18rem;font-weight:600;color:var(--accent)}
+  .zh{font-size:1.32rem;font-weight:600}
+  .en{color:var(--muted);font-size:.86rem}
+  .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  input[type=text]{font:inherit;font-size:1.05rem;padding:7px 10px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--ink);min-width:170px}
+  input[type=text]:focus{outline:2px solid var(--accent);outline-offset:1px}
+  select{font:inherit;padding:7px 10px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+  button.chk{font:inherit;font-size:.9rem;padding:7px 12px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+  button.chk:hover{border-color:var(--accent)}
+  input.wide{width:100%;min-width:0;font-size:1.12rem}
+  .py.sent{font-size:1.02rem;line-height:1.5}
+  a.reveal{font-size:.82rem;color:var(--muted);cursor:pointer;text-decoration:underline}
+  .fb{font-size:.9rem;margin-top:6px;min-height:1.2em}
+  .fb.ok{color:var(--ok)} .fb.bad{color:var(--bad)} .fb.warn{color:var(--accent)}
+  .item.done-ok input, .item.done-ok select{border-color:var(--ok);background:var(--ok-soft)}
+  .item.done-bad input, .item.done-bad select{border-color:var(--bad);background:var(--bad-soft)}
+  .tile{font:inherit;padding:6px 12px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+  .tile:hover{border-color:var(--accent)}
+  .tile.used{opacity:.25;pointer-events:none}
+  .ansbox{display:flex;flex-wrap:wrap;gap:6px;min-height:42px;padding:8px;border:1px solid var(--line);border-radius:9px;background:var(--bg);margin-bottom:8px}
+  .ansbox .tile{border-color:var(--accent)}
+  .ansbox:empty::before{content:"tap the words in order…";color:var(--muted);font-size:.85rem;padding:2px 4px}
+  .opts{display:flex;flex-direction:column;gap:8px}
+  .opt{font:inherit;text-align:left;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+  .opt:hover{border-color:var(--accent)}
+  .opt.right{border-color:var(--ok);background:var(--ok-soft)}
+  .opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+  .buddy{display:flex;justify-content:space-between;align-items:center;margin-top:24px;font-size:.85rem;color:var(--muted)}
+  .buddy button{font:inherit;font-size:.85rem;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:6px 10px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>新HSK教程 1 · 练习</h1>
+  <p class="sub">Companion drills for Lessons 1–11 — type it, check it, try again. Everything stays in this page; your scores are saved in this browser.</p>
+  <div class="tabs" id="tabs"></div>
+  <main id="app"></main>
+  <div class="buddy"><span id="overall"></span><button id="reset" title="Clear saved answers">Reset progress</button></div>
+</div>
+<script>
+const DATA = {
+  "1": {
+    "title": "Lesson 1 — AI小语，你好! (Hello, AI Xiaoyu!)",
+    "sections": [
+      {
+        "id": "L1-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "nǐ hǎo",
+            "en": "hello",
+            "ans": "你好"
+          },
+          {
+            "py": "dà jiā",
+            "en": "everybody",
+            "ans": "大家"
+          },
+          {
+            "py": "hǎo",
+            "en": "good",
+            "ans": "好"
+          },
+          {
+            "py": "xué shēng",
+            "en": "student",
+            "ans": "学生"
+          },
+          {
+            "py": "men",
+            "en": "(plural suffix)",
+            "ans": "们"
+          },
+          {
+            "py": "lǎo shī",
+            "en": "teacher",
+            "ans": "老师"
+          },
+          {
+            "py": "nín",
+            "en": "you (honorific)",
+            "ans": "您"
+          },
+          {
+            "py": "nǐ men",
+            "en": "you (plural)",
+            "ans": "你们"
+          },
+          {
+            "py": "xiè xie",
+            "en": "thank you",
+            "ans": "谢谢"
+          },
+          {
+            "py": "bú kè qi",
+            "en": "you're welcome",
+            "ans": "不客气"
+          },
+          {
+            "py": "tóng xué",
+            "en": "classmate",
+            "ans": "同学"
+          },
+          {
+            "py": "zài jiàn",
+            "en": "goodbye",
+            "ans": "再见"
+          }
+        ]
+      },
+      {
+        "id": "L1-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "wáng lǎo shī, nǐ hǎo!",
+            "en": "Hello, Teacher Wang!",
+            "ans": "王老师，你好！",
+            "alts": [
+              "王老师，您好！",
+              "王老师你好！"
+            ]
+          },
+          {
+            "py": "dà jiā hǎo!",
+            "en": "Hello, everyone!",
+            "ans": "大家好！",
+            "alts": []
+          },
+          {
+            "py": "lǎo shī, nín hǎo!",
+            "en": "Hello, teacher! (polite)",
+            "ans": "老师，您好！",
+            "alts": [
+              "老师，你好！"
+            ]
+          },
+          {
+            "py": "nǐ men hǎo!",
+            "en": "Hello, everyone! (to a group)",
+            "ans": "你们好！",
+            "alts": []
+          },
+          {
+            "py": "xiè xie!",
+            "en": "Thank you!",
+            "ans": "谢谢！",
+            "alts": [
+              "谢谢你！",
+              "谢谢您！"
+            ]
+          },
+          {
+            "py": "bú kè qi!",
+            "en": "You're welcome!",
+            "ans": "不客气！",
+            "alts": []
+          },
+          {
+            "py": "tóng xué men, zài jiàn!",
+            "en": "Goodbye, classmates!",
+            "ans": "同学们，再见！",
+            "alts": []
+          },
+          {
+            "py": "xué shēng, nǐ men hǎo!",
+            "en": "Hello, students!",
+            "ans": "学生，你们好！",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L1-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "你好",
+            "en": "hello",
+            "ans": "nǐ hǎo"
+          },
+          {
+            "zh": "大家",
+            "en": "everybody",
+            "ans": "dà jiā"
+          },
+          {
+            "zh": "老师",
+            "en": "teacher",
+            "ans": "lǎo shī"
+          },
+          {
+            "zh": "同学",
+            "en": "classmate",
+            "ans": "tóng xué"
+          },
+          {
+            "zh": "您",
+            "en": "you (polite)",
+            "ans": "nín"
+          },
+          {
+            "zh": "谢谢",
+            "en": "thank you",
+            "ans": "xiè xie"
+          },
+          {
+            "zh": "再见",
+            "en": "goodbye",
+            "ans": "zài jiàn"
+          }
+        ]
+      },
+      {
+        "id": "L1-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "您",
+          "们",
+          "同学",
+          "不客气",
+          "再见",
+          "老师"
+        ],
+        "items": [
+          {
+            "s": "老师，___好！",
+            "en": "Hello, teacher!",
+            "ans": "您"
+          },
+          {
+            "s": "你___好！",
+            "en": "Hello (to a group)!",
+            "ans": "们"
+          },
+          {
+            "s": "___们好！",
+            "en": "Hello, class!",
+            "ans": "同学"
+          },
+          {
+            "s": "谢谢！——___！",
+            "en": "Thank you! — You're welcome.",
+            "ans": "不客气"
+          },
+          {
+            "s": "___！",
+            "en": "Goodbye!",
+            "ans": "再见"
+          },
+          {
+            "s": "___，你好！",
+            "en": "Hello, teacher!",
+            "ans": "老师"
+          }
+        ]
+      },
+      {
+        "id": "L1-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "Hello, teacher!",
+            "ans": "老师您好！",
+            "tokens": [
+              "老师",
+              "您",
+              "好",
+              "！"
+            ]
+          },
+          {
+            "en": "Hello, classmates!",
+            "ans": "同学们好！",
+            "tokens": [
+              "同学",
+              "们",
+              "好",
+              "！"
+            ]
+          },
+          {
+            "en": "Thank you, teacher!",
+            "ans": "谢谢老师！",
+            "tokens": [
+              "谢谢",
+              "老师",
+              "！"
+            ]
+          },
+          {
+            "en": "Goodbye, teacher!",
+            "ans": "老师再见！",
+            "tokens": [
+              "老师",
+              "再见",
+              "！"
+            ]
+          },
+          {
+            "en": "Hello, everyone!",
+            "ans": "大家好！",
+            "tokens": [
+              "大家",
+              "好",
+              "！"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L1-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "你好！",
+            "en": "Hello!  (What do you say back?)",
+            "opts": [
+              "你好！",
+              "谢谢！",
+              "再见！"
+            ],
+            "ans": 0,
+            "why": "Greet back the same way."
+          },
+          {
+            "q": "谢谢你！",
+            "en": "Thank you!  (How do you reply?)",
+            "opts": [
+              "不客气。",
+              "再见。",
+              "您好。"
+            ],
+            "ans": 0,
+            "why": "不客气 is the standard reply to thanks."
+          },
+          {
+            "q": "再见！",
+            "en": "Goodbye!",
+            "opts": [
+              "再见！",
+              "你好！",
+              "谢谢！"
+            ],
+            "ans": 0,
+            "why": "Say goodbye back."
+          },
+          {
+            "q": "同学们好！",
+            "en": "Hello, students!  (You're a student.)",
+            "opts": [
+              "老师好！",
+              "谢谢！",
+              "不客气。"
+            ],
+            "ans": 0,
+            "why": "Address the teacher with 老师好."
+          },
+          {
+            "q": "你们好！",
+            "en": "Hello, everyone!",
+            "opts": [
+              "您好！",
+              "再见！",
+              "谢谢！"
+            ],
+            "ans": 0,
+            "why": "Greet back politely with 您好！"
+          }
+        ]
+      }
+    ]
+  },
+  "2": {
+    "title": "Lesson 2 — 我叫李文 (My name is Li Wen)",
+    "sections": [
+      {
+        "id": "L2-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin. (Use your Chinese keyboard.)",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "qǐng wèn",
+            "en": "excuse me",
+            "ans": "请问"
+          },
+          {
+            "py": "nǐ",
+            "en": "you (singular)",
+            "ans": "你"
+          },
+          {
+            "py": "jiào",
+            "en": "be called as",
+            "ans": "叫"
+          },
+          {
+            "py": "shén me",
+            "en": "what",
+            "ans": "什么"
+          },
+          {
+            "py": "míng zi",
+            "en": "name",
+            "ans": "名字"
+          },
+          {
+            "py": "wǒ",
+            "en": "I",
+            "ans": "我"
+          },
+          {
+            "py": "bù",
+            "en": "not",
+            "ans": "不"
+          },
+          {
+            "py": "shì",
+            "en": "be",
+            "ans": "是"
+          },
+          {
+            "py": "duì bu qǐ",
+            "en": "sorry",
+            "ans": "对不起"
+          },
+          {
+            "py": "méi guān xi",
+            "en": "that's all right",
+            "ans": "没关系"
+          },
+          {
+            "py": "méi shì",
+            "en": "it doesn't matter",
+            "ans": "没事"
+          },
+          {
+            "py": "hěn",
+            "en": "very",
+            "ans": "很"
+          },
+          {
+            "py": "gāo xìng",
+            "en": "glad",
+            "ans": "高兴"
+          },
+          {
+            "py": "rèn shi",
+            "en": "know",
+            "ans": "认识"
+          },
+          {
+            "py": "yě",
+            "en": "also",
+            "ans": "也"
+          }
+        ]
+      },
+      {
+        "id": "L2-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "qǐng wèn, nǐ jiào shén me míng zi?",
+            "en": "Excuse me, what's your name?",
+            "ans": "请问，你叫什么名字？",
+            "alts": [
+              "你叫什么名字？"
+            ]
+          },
+          {
+            "py": "wǒ jiào chén tiān zhōng.",
+            "en": "My name is Chen Tianzhong.",
+            "ans": "我叫陈天中。",
+            "alts": []
+          },
+          {
+            "py": "duì bu qǐ!",
+            "en": "Sorry!",
+            "ans": "对不起！",
+            "alts": []
+          },
+          {
+            "py": "méi guān xi!",
+            "en": "It's all right!",
+            "ans": "没关系！",
+            "alts": []
+          },
+          {
+            "py": "nǐ hǎo! wǒ jiào lǐ wén.",
+            "en": "Hello! My name is Li Wen.",
+            "ans": "你好！我叫李文。",
+            "alts": []
+          },
+          {
+            "py": "hěn gāo xìng rèn shi nǐ.",
+            "en": "Very glad to meet you.",
+            "ans": "很高兴认识你。",
+            "alts": []
+          },
+          {
+            "py": "rèn shi nǐ wǒ yě hěn gāo xìng.",
+            "en": "Glad to meet you too.",
+            "ans": "认识你我也很高兴。",
+            "alts": [
+              "我也很高兴认识你。"
+            ]
+          },
+          {
+            "py": "wǒ méi shì.",
+            "en": "It's nothing — I'm fine.",
+            "ans": "我没事。",
+            "alts": [
+              "没事。",
+              "我没事！"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L2-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "请问",
+            "en": "excuse me",
+            "ans": "qǐng wèn"
+          },
+          {
+            "zh": "名字",
+            "en": "name",
+            "ans": "míng zi"
+          },
+          {
+            "zh": "对不起",
+            "en": "sorry",
+            "ans": "duì bu qǐ"
+          },
+          {
+            "zh": "没关系",
+            "en": "no problem",
+            "ans": "méi guān xi"
+          },
+          {
+            "zh": "高兴",
+            "en": "happy",
+            "ans": "gāo xìng"
+          },
+          {
+            "zh": "认识",
+            "en": "to know (someone)",
+            "ans": "rèn shi"
+          },
+          {
+            "zh": "谢谢",
+            "en": "thank you",
+            "ans": "xiè xie"
+          }
+        ]
+      },
+      {
+        "id": "L2-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "什么",
+          "叫",
+          "是",
+          "不",
+          "也",
+          "没关系",
+          "高兴",
+          "认识"
+        ],
+        "items": [
+          {
+            "s": "请问，你叫___名字？",
+            "en": "Excuse me, what is your name?",
+            "ans": "什么"
+          },
+          {
+            "s": "对不起！——___。",
+            "en": "Sorry! — It's all right.",
+            "ans": "没关系"
+          },
+          {
+            "s": "我___李文，我是学生。",
+            "en": "My name is Li Wen; I'm a student.",
+            "ans": "叫"
+          },
+          {
+            "s": "我___是老师。",
+            "en": "I am not a teacher.",
+            "ans": "不"
+          },
+          {
+            "s": "很___认识你。",
+            "en": "Very glad to meet you.",
+            "ans": "高兴"
+          },
+          {
+            "s": "认识你，我___很高兴。",
+            "en": "Glad to meet you too.",
+            "ans": "也"
+          },
+          {
+            "s": "她___学生。",
+            "en": "She is a student.",
+            "ans": "是"
+          }
+        ]
+      },
+      {
+        "id": "L2-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "What's your name?",
+            "ans": "你叫什么名字？",
+            "tokens": [
+              "你",
+              "叫",
+              "什么",
+              "名字",
+              "？"
+            ]
+          },
+          {
+            "en": "My name is Li Wen.",
+            "ans": "我叫李文。",
+            "tokens": [
+              "我",
+              "叫",
+              "李文",
+              "。"
+            ]
+          },
+          {
+            "en": "Very glad to meet you.",
+            "ans": "很高兴认识你。",
+            "tokens": [
+              "很",
+              "高兴",
+              "认识",
+              "你",
+              "。"
+            ]
+          },
+          {
+            "en": "I'm glad too.",
+            "ans": "我也很高兴。",
+            "tokens": [
+              "我",
+              "也",
+              "很",
+              "高兴",
+              "。"
+            ]
+          },
+          {
+            "en": "I am not a teacher.",
+            "ans": "我不是老师。",
+            "tokens": [
+              "我",
+              "不",
+              "是",
+              "老师",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L2-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "请问，你叫什么名字？",
+            "en": "Excuse me, what's your name?",
+            "opts": [
+              "我叫白家月。",
+              "我很好。",
+              "谢谢！"
+            ],
+            "ans": 0,
+            "why": "我叫… is how you give your name."
+          },
+          {
+            "q": "对不起！",
+            "en": "Sorry!",
+            "opts": [
+              "没关系。",
+              "再见！",
+              "请问。"
+            ],
+            "ans": 0,
+            "why": "The standard reply to an apology is 没关系。"
+          },
+          {
+            "q": "很高兴认识你。",
+            "en": "Very glad to meet you.",
+            "opts": [
+              "认识你我也很高兴。",
+              "我叫李文。",
+              "我不是老师。"
+            ],
+            "ans": 0,
+            "why": "Echo it back with 也 (also)."
+          },
+          {
+            "q": "你好！我叫李文。",
+            "en": "Hello! My name is Li Wen.",
+            "opts": [
+              "你好！我叫白家月。",
+              "对不起！",
+              "没关系。"
+            ],
+            "ans": 0,
+            "why": "Greet back, then give your own name."
+          },
+          {
+            "q": "谢谢！",
+            "en": "Thank you!",
+            "opts": [
+              "不客气。",
+              "对不起。",
+              "我叫李文。"
+            ],
+            "ans": 0,
+            "why": "The standard reply to thanks is 不客气。"
+          }
+        ]
+      }
+    ]
+  },
+  "3": {
+    "title": "Lesson 3 — 我是中国人 (I'm Chinese)",
+    "sections": [
+      {
+        "id": "L3-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "rén",
+            "en": "human",
+            "ans": "人"
+          },
+          {
+            "py": "de",
+            "en": "(structural particle)",
+            "ans": "的"
+          },
+          {
+            "py": "zhè",
+            "en": "this",
+            "ans": "这"
+          },
+          {
+            "py": "shéi",
+            "en": "who",
+            "ans": "谁"
+          },
+          {
+            "py": "nǚ péng you",
+            "en": "girlfriend",
+            "ans": "女朋友"
+          },
+          {
+            "py": "nǎ",
+            "en": "which",
+            "ans": "哪"
+          },
+          {
+            "py": "guó",
+            "en": "country",
+            "ans": "国"
+          },
+          {
+            "py": "tā",
+            "en": "she",
+            "ans": "她"
+          },
+          {
+            "py": "wèi",
+            "en": "hello",
+            "ans": "喂"
+          },
+          {
+            "py": "jiě jie",
+            "en": "elder sister",
+            "ans": "姐姐"
+          },
+          {
+            "py": "gōng zuò",
+            "en": "job",
+            "ans": "工作"
+          },
+          {
+            "py": "hái",
+            "en": "still",
+            "ans": "还"
+          },
+          {
+            "py": "máng",
+            "en": "busy",
+            "ans": "忙"
+          },
+          {
+            "py": "ma",
+            "en": "(question particle)",
+            "ans": "吗"
+          },
+          {
+            "py": "duì",
+            "en": "right",
+            "ans": "对"
+          },
+          {
+            "py": "tài",
+            "en": "too",
+            "ans": "太"
+          },
+          {
+            "py": "wǒ men",
+            "en": "we",
+            "ans": "我们"
+          },
+          {
+            "py": "xiǎng",
+            "en": "miss",
+            "ans": "想"
+          }
+        ]
+      },
+      {
+        "id": "L3-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the whole sentence in Chinese. Punctuation and spaces are optional.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "wǒ shì zhōng guó rén.",
+            "en": "I'm Chinese.",
+            "ans": "我是中国人。",
+            "alts": []
+          },
+          {
+            "py": "zhè shì shéi?",
+            "en": "Who is this?",
+            "ans": "这是谁？",
+            "alts": []
+          },
+          {
+            "py": "zhè shì wǒ nǚ péng you.",
+            "en": "This is my girlfriend.",
+            "ans": "这是我女朋友。",
+            "alts": []
+          },
+          {
+            "py": "nǐ nǚ péng you shì nǎ guó rén?",
+            "en": "Which country is your girlfriend from?",
+            "ans": "你女朋友是哪国人？",
+            "alts": []
+          },
+          {
+            "py": "tā yě shì tài guó rén.",
+            "en": "She is Thai, too.",
+            "ans": "她也是泰国人。",
+            "alts": []
+          },
+          {
+            "py": "nǐ gōng zuò hái máng ma?",
+            "en": "Are you still busy with work?",
+            "ans": "你工作还忙吗？",
+            "alts": []
+          },
+          {
+            "py": "wǒ yě xiǎng nǐ men.",
+            "en": "I miss you all too.",
+            "ans": "我也想你们。",
+            "alts": []
+          },
+          {
+            "py": "wèi, yī fēi!",
+            "en": "Hello, Yifei! (on the phone)",
+            "ans": "喂，一飞！",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L3-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "姐姐",
+            "en": "older sister",
+            "ans": "jiě jie"
+          },
+          {
+            "zh": "女朋友",
+            "en": "girlfriend",
+            "ans": "nǚ péng you"
+          },
+          {
+            "zh": "工作",
+            "en": "work, job",
+            "ans": "gōng zuò"
+          },
+          {
+            "zh": "中国人",
+            "en": "Chinese person",
+            "ans": "zhōng guó rén"
+          },
+          {
+            "zh": "谁",
+            "en": "who",
+            "ans": "shéi"
+          },
+          {
+            "zh": "忙",
+            "en": "busy",
+            "ans": "máng"
+          },
+          {
+            "zh": "我们",
+            "en": "we, us",
+            "ans": "wǒ men"
+          }
+        ]
+      },
+      {
+        "id": "L3-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "的",
+          "是",
+          "吗",
+          "哪",
+          "也",
+          "很",
+          "谁",
+          "想"
+        ],
+        "items": [
+          {
+            "s": "这___我姐姐。",
+            "en": "This is my older sister.",
+            "ans": "是"
+          },
+          {
+            "s": "她是我___女朋友。",
+            "en": "She is my girlfriend.",
+            "ans": "的"
+          },
+          {
+            "s": "这是___？",
+            "en": "Who is this?",
+            "ans": "谁"
+          },
+          {
+            "s": "你女朋友是___国人？",
+            "en": "Which country is your girlfriend from?",
+            "ans": "哪"
+          },
+          {
+            "s": "你姐姐工作还忙___？",
+            "en": "Is your older sister still busy with work?",
+            "ans": "吗"
+          },
+          {
+            "s": "我们___想你。",
+            "en": "We miss you a lot.",
+            "ans": "很"
+          },
+          {
+            "s": "我___很想你。",
+            "en": "I miss you too.",
+            "ans": "也"
+          }
+        ]
+      },
+      {
+        "id": "L3-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "This is my girlfriend.",
+            "ans": "这是我女朋友。",
+            "tokens": [
+              "这",
+              "是",
+              "我",
+              "女朋友",
+              "。"
+            ]
+          },
+          {
+            "en": "Which country are you from?",
+            "ans": "你是哪国人？",
+            "tokens": [
+              "你",
+              "是",
+              "哪",
+              "国",
+              "人",
+              "？"
+            ]
+          },
+          {
+            "en": "Is your older sister busy at work?",
+            "ans": "你姐姐工作忙吗？",
+            "tokens": [
+              "你",
+              "姐姐",
+              "工作",
+              "忙",
+              "吗",
+              "？"
+            ]
+          },
+          {
+            "en": "I'm Chinese.",
+            "ans": "我是中国人。",
+            "tokens": [
+              "我",
+              "是",
+              "中国人",
+              "。"
+            ]
+          },
+          {
+            "en": "She is my teacher.",
+            "ans": "她是我的老师。",
+            "tokens": [
+              "她",
+              "是",
+              "我",
+              "的",
+              "老师",
+              "。"
+            ]
+          },
+          {
+            "en": "I miss you too.",
+            "ans": "我也很想你。",
+            "tokens": [
+              "我",
+              "也",
+              "很",
+              "想",
+              "你",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L3-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "这是谁？",
+            "en": "Who is this?",
+            "opts": [
+              "这是我姐姐。",
+              "我叫李文。",
+              "我是中国人。"
+            ],
+            "ans": 0,
+            "why": "这是… answers 'who is this'."
+          },
+          {
+            "q": "你女朋友是哪国人？",
+            "en": "Which country is your girlfriend from?",
+            "opts": [
+              "她也是泰国人。",
+              "她很忙。",
+              "这是谁？"
+            ],
+            "ans": 0,
+            "why": "Answer with a country + 人."
+          },
+          {
+            "q": "喂，一飞！",
+            "en": "Hey, Yifei! (on the phone)",
+            "opts": [
+              "姐姐！",
+              "对不起！",
+              "没关系。"
+            ],
+            "ans": 0,
+            "why": "喂 opens a phone call; reply by addressing the caller."
+          },
+          {
+            "q": "你工作还忙吗？",
+            "en": "Are you still busy with work?",
+            "opts": [
+              "对，还很忙。",
+              "我是老师。",
+              "我是中国人。"
+            ],
+            "ans": 0,
+            "why": "Answer the 吗 question with 对… or 不…"
+          },
+          {
+            "q": "你是哪国人？",
+            "en": "Which country are you from?",
+            "opts": [
+              "我是中国人。",
+              "我是学生。",
+              "很高兴认识你。"
+            ],
+            "ans": 0,
+            "why": "哪国人 asks for a nationality."
+          },
+          {
+            "q": "你姐姐工作忙吗？",
+            "en": "Is your older sister busy at work?",
+            "opts": [
+              "不太忙。",
+              "我叫李文。",
+              "这是谁？"
+            ],
+            "ans": 0,
+            "why": "不太忙 = not too busy."
+          }
+        ]
+      }
+    ]
+  },
+  "4": {
+    "title": "Lesson 4 — 我有两个孩子 (I have two children)",
+    "sections": [
+      {
+        "id": "L4-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "yǒu",
+            "en": "have",
+            "ans": "有"
+          },
+          {
+            "py": "duō shao",
+            "en": "how many/much",
+            "ans": "多少"
+          },
+          {
+            "py": "gè",
+            "en": "(general measure word)",
+            "ans": "个"
+          },
+          {
+            "py": "gē ge",
+            "en": "elder brother",
+            "ans": "哥哥"
+          },
+          {
+            "py": "ne",
+            "en": "(question particle)",
+            "ans": "呢"
+          },
+          {
+            "py": "méi yǒu",
+            "en": "not have",
+            "ans": "没有"
+          },
+          {
+            "py": "jiā",
+            "en": "family",
+            "ans": "家"
+          },
+          {
+            "py": "jǐ",
+            "en": "how many",
+            "ans": "几"
+          },
+          {
+            "py": "kǒu",
+            "en": "(measure word for family members)",
+            "ans": "口"
+          },
+          {
+            "py": "bà ba",
+            "en": "father",
+            "ans": "爸爸"
+          },
+          {
+            "py": "mā ma",
+            "en": "mother",
+            "ans": "妈妈"
+          },
+          {
+            "py": "mèi mei",
+            "en": "younger sister",
+            "ans": "妹妹"
+          },
+          {
+            "py": "hé",
+            "en": "and",
+            "ans": "和"
+          },
+          {
+            "py": "ér zi",
+            "en": "son",
+            "ans": "儿子"
+          },
+          {
+            "py": "hái zi",
+            "en": "children",
+            "ans": "孩子"
+          },
+          {
+            "py": "nǚ ér",
+            "en": "daughter",
+            "ans": "女儿"
+          },
+          {
+            "py": "suì",
+            "en": "year (of age)",
+            "ans": "岁"
+          },
+          {
+            "py": "tā",
+            "en": "he",
+            "ans": "他"
+          },
+          {
+            "py": "jīn nián",
+            "en": "this year",
+            "ans": "今年"
+          },
+          {
+            "py": "duō",
+            "en": "how",
+            "ans": "多"
+          },
+          {
+            "py": "dà",
+            "en": "(of age) old",
+            "ans": "大"
+          }
+        ]
+      },
+      {
+        "id": "L4-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "nǐ jiā yǒu jǐ kǒu rén?",
+            "en": "How many people are in your family?",
+            "ans": "你家有几口人？",
+            "alts": []
+          },
+          {
+            "py": "wǒ jiā yǒu sì kǒu rén.",
+            "en": "There are four people in my family.",
+            "ans": "我家有四口人。",
+            "alts": []
+          },
+          {
+            "py": "wǒ yǒu liǎng gè gē ge, nǐ ne?",
+            "en": "I have two older brothers. And you?",
+            "ans": "我有两个哥哥，你呢？",
+            "alts": []
+          },
+          {
+            "py": "wǒ méi yǒu gē ge.",
+            "en": "I don't have an older brother.",
+            "ans": "我没有哥哥。",
+            "alts": []
+          },
+          {
+            "py": "nín ér zi jǐ suì?",
+            "en": "How old is your son?",
+            "ans": "您儿子几岁？",
+            "alts": [
+              "你儿子几岁？"
+            ]
+          },
+          {
+            "py": "tā jīn nián wǔ suì.",
+            "en": "He is five this year.",
+            "ans": "他今年五岁。",
+            "alts": [
+              "今年他五岁。"
+            ]
+          },
+          {
+            "py": "wǒ yǒu liǎng gè hái zi, yí gè ér zi, yí gè nǚ ér.",
+            "en": "I have two children: a son and a daughter.",
+            "ans": "我有两个孩子，一个儿子，一个女儿。",
+            "alts": [
+              "我有两个孩子，一个儿子和一个女儿。"
+            ]
+          },
+          {
+            "py": "wǒ yǒu yí gè gē ge hé yí gè mèi mei.",
+            "en": "I have an older brother and a younger sister.",
+            "ans": "我有一个哥哥和一个妹妹。",
+            "alts": []
+          },
+          {
+            "py": "nǐ nǚ ér duō dà?",
+            "en": "How old is your daughter?",
+            "ans": "你女儿多大？",
+            "alts": [
+              "您女儿多大？"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L4-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "多少",
+            "en": "how many",
+            "ans": "duō shao"
+          },
+          {
+            "zh": "哥哥",
+            "en": "older brother",
+            "ans": "gē ge"
+          },
+          {
+            "zh": "爸爸",
+            "en": "dad",
+            "ans": "bà ba"
+          },
+          {
+            "zh": "妈妈",
+            "en": "mom",
+            "ans": "mā ma"
+          },
+          {
+            "zh": "女儿",
+            "en": "daughter",
+            "ans": "nǚ ér"
+          },
+          {
+            "zh": "孩子",
+            "en": "child",
+            "ans": "hái zi"
+          },
+          {
+            "zh": "今年",
+            "en": "this year",
+            "ans": "jīn nián"
+          }
+        ]
+      },
+      {
+        "id": "L4-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "几",
+          "有",
+          "没有",
+          "个",
+          "口",
+          "岁",
+          "呢"
+        ],
+        "items": [
+          {
+            "s": "你家有___口人？",
+            "en": "How many people are in your family?",
+            "ans": "几"
+          },
+          {
+            "s": "我___两个哥哥。",
+            "en": "I have two older brothers.",
+            "ans": "有"
+          },
+          {
+            "s": "我___姐姐。",
+            "en": "I don't have an older sister.",
+            "ans": "没有"
+          },
+          {
+            "s": "我有两___女儿。",
+            "en": "I have two daughters.",
+            "ans": "个"
+          },
+          {
+            "s": "我家有四___人。",
+            "en": "There are four people in my family.",
+            "ans": "口"
+          },
+          {
+            "s": "他今年十二___。",
+            "en": "He is twelve years old.",
+            "ans": "岁"
+          },
+          {
+            "s": "我有一个哥哥，你___？",
+            "en": "I have an older brother. And you?",
+            "ans": "呢"
+          }
+        ]
+      },
+      {
+        "id": "L4-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "I have two older brothers.",
+            "ans": "我有两个哥哥。",
+            "tokens": [
+              "我",
+              "有",
+              "两",
+              "个",
+              "哥哥",
+              "。"
+            ]
+          },
+          {
+            "en": "How many people are in your family?",
+            "ans": "你家有几口人？",
+            "tokens": [
+              "你",
+              "家",
+              "有",
+              "几",
+              "口",
+              "人",
+              "？"
+            ]
+          },
+          {
+            "en": "I don't have a younger sister.",
+            "ans": "我没有妹妹。",
+            "tokens": [
+              "我",
+              "没有",
+              "妹妹",
+              "。"
+            ]
+          },
+          {
+            "en": "He is twenty this year.",
+            "ans": "他今年二十岁。",
+            "tokens": [
+              "他",
+              "今年",
+              "二十",
+              "岁",
+              "。"
+            ]
+          },
+          {
+            "en": "I have two children.",
+            "ans": "我有两个孩子。",
+            "tokens": [
+              "我",
+              "有",
+              "两",
+              "个",
+              "孩子",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L4-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "你家有几口人？",
+            "en": "How many people are in your family?",
+            "opts": [
+              "我家有四口人。",
+              "我今年二十岁。",
+              "我有一个哥哥。"
+            ],
+            "ans": 0,
+            "why": "Answer with a number + 口人."
+          },
+          {
+            "q": "你今年多大？",
+            "en": "How old are you this year?",
+            "opts": [
+              "我今年二十岁。",
+              "我家有四口人。",
+              "我有一个妹妹。"
+            ],
+            "ans": 0,
+            "why": "多大 asks about age."
+          },
+          {
+            "q": "你有哥哥吗？",
+            "en": "Do you have an older brother?",
+            "opts": [
+              "我有一个哥哥。",
+              "我今年二十岁。",
+              "她是我妹妹。"
+            ],
+            "ans": 0,
+            "why": "Answer 有… or 没有."
+          },
+          {
+            "q": "你妹妹几岁？",
+            "en": "How old is your younger sister?",
+            "opts": [
+              "她今年五岁。",
+              "我有两个孩子。",
+              "我没有妹妹。"
+            ],
+            "ans": 0,
+            "why": "几岁 asks a child's age."
+          },
+          {
+            "q": "你妈妈是老师吗？",
+            "en": "Is your mom a teacher?",
+            "opts": [
+              "是，她是老师。",
+              "我有一个妹妹。",
+              "我家有四口人。"
+            ],
+            "ans": 0,
+            "why": "Answer the 吗 question with 是/不是."
+          }
+        ]
+      }
+    ]
+  },
+  "5": {
+    "title": "Lesson 5 — 今天我休息 (I'm off today)",
+    "sections": [
+      {
+        "id": "L5-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "jīn tiān",
+            "en": "today",
+            "ans": "今天"
+          },
+          {
+            "py": "hào",
+            "en": "date",
+            "ans": "号"
+          },
+          {
+            "py": "yuè",
+            "en": "month",
+            "ans": "月"
+          },
+          {
+            "py": "rì",
+            "en": "day",
+            "ans": "日"
+          },
+          {
+            "py": "xīng qī",
+            "en": "week",
+            "ans": "星期"
+          },
+          {
+            "py": "xīng qī rì",
+            "en": "Sunday",
+            "ans": "星期日"
+          },
+          {
+            "py": "xīng qī tiān",
+            "en": "Sunday",
+            "ans": "星期天"
+          },
+          {
+            "py": "xiū xi",
+            "en": "have a rest",
+            "ans": "休息"
+          },
+          {
+            "py": "huì",
+            "en": "can",
+            "ans": "会"
+          },
+          {
+            "py": "zuò fàn",
+            "en": "cook",
+            "ans": "做饭"
+          },
+          {
+            "py": "zuò",
+            "en": "make",
+            "ans": "做"
+          },
+          {
+            "py": "miàn tiáor",
+            "en": "noodles",
+            "ans": "面条儿"
+          },
+          {
+            "py": "jiǎo zi",
+            "en": "jiaozi",
+            "ans": "饺子"
+          },
+          {
+            "py": "yì xiē",
+            "en": "some",
+            "ans": "一些"
+          },
+          {
+            "py": "cài",
+            "en": "dish",
+            "ans": "菜"
+          },
+          {
+            "py": "xià bān",
+            "en": "get off work",
+            "ans": "下班"
+          },
+          {
+            "py": "xīn",
+            "en": "new",
+            "ans": "新"
+          },
+          {
+            "py": "diàn nǎo",
+            "en": "computer",
+            "ans": "电脑"
+          },
+          {
+            "py": "zhēn",
+            "en": "really",
+            "ans": "真"
+          },
+          {
+            "py": "hǎo kàn",
+            "en": "good-looking",
+            "ans": "好看"
+          },
+          {
+            "py": "xǐ huan",
+            "en": "like",
+            "ans": "喜欢"
+          },
+          {
+            "py": "tā",
+            "en": "it",
+            "ans": "它"
+          }
+        ]
+      },
+      {
+        "id": "L5-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "jīn tiān jǐ hào?",
+            "en": "What's the date today?",
+            "ans": "今天几号？",
+            "alts": []
+          },
+          {
+            "py": "jīn tiān 9 yuè 8 hào.",
+            "en": "Today is September 8th.",
+            "ans": "今天9月8号。",
+            "alts": [
+              "今天九月八号。",
+              "今天是九月八号。",
+              "今天是9月8号。",
+              "今天是9月8号",
+              "今天是九月8号。"
+            ]
+          },
+          {
+            "py": "jīn tiān wǒ xiū xi.",
+            "en": "I'm off today.",
+            "ans": "今天我休息。",
+            "alts": [
+              "我今天休息。"
+            ]
+          },
+          {
+            "py": "nǐ huì zuò fàn ma?",
+            "en": "Do you know how to cook?",
+            "ans": "你会做饭吗？",
+            "alts": []
+          },
+          {
+            "py": "nǐ huì zuò shén me?",
+            "en": "What can you cook?",
+            "ans": "你会做什么？",
+            "alts": []
+          },
+          {
+            "py": "zhè shì nǐ de xīn diàn nǎo ma?",
+            "en": "Is this your new computer?",
+            "ans": "这是你的新电脑吗？",
+            "alts": []
+          },
+          {
+            "py": "wǒ yě hěn xǐ huan tā.",
+            "en": "I like it a lot too.",
+            "ans": "我也很喜欢它。",
+            "alts": [
+              "我也很喜欢它。"
+            ]
+          },
+          {
+            "py": "xīng qī tiān wǒ yě zuò fàn.",
+            "en": "I also cook on Sundays.",
+            "ans": "星期天我也做饭。",
+            "alts": [
+              "我星期天也做饭。"
+            ]
+          },
+          {
+            "py": "wǒ huì zuò yì xiē cài.",
+            "en": "I can cook some dishes.",
+            "ans": "我会做一些菜。",
+            "alts": []
+          },
+          {
+            "py": "nǐ huì zuò shén me cài?",
+            "en": "What dishes can you cook?",
+            "ans": "你会做什么菜？",
+            "alts": []
+          },
+          {
+            "py": "nǐ xià bān ma?",
+            "en": "Are you getting off work?",
+            "ans": "你下班吗？",
+            "alts": [
+              "下班吗？"
+            ]
+          },
+          {
+            "py": "zhè ge diàn nǎo zhēn hǎo kàn!",
+            "en": "This computer is really nice-looking!",
+            "ans": "这个电脑真好看！",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L5-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "今天",
+            "en": "today",
+            "ans": "jīn tiān"
+          },
+          {
+            "zh": "星期日",
+            "en": "Sunday",
+            "ans": "xīng qī rì"
+          },
+          {
+            "zh": "休息",
+            "en": "rest",
+            "ans": "xiū xi"
+          },
+          {
+            "zh": "饺子",
+            "en": "jiaozi",
+            "ans": "jiǎo zi"
+          },
+          {
+            "zh": "电脑",
+            "en": "computer",
+            "ans": "diàn nǎo"
+          },
+          {
+            "zh": "喜欢",
+            "en": "like",
+            "ans": "xǐ huan"
+          },
+          {
+            "zh": "好看",
+            "en": "good-looking",
+            "ans": "hǎo kàn"
+          }
+        ]
+      },
+      {
+        "id": "L5-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "号",
+          "月",
+          "星期",
+          "做",
+          "会",
+          "喜欢",
+          "休息",
+          "好看"
+        ],
+        "items": [
+          {
+            "s": "今天几___？",
+            "en": "What is the date today?",
+            "ans": "号"
+          },
+          {
+            "s": "今天5___1号。",
+            "en": "Today is May 1st.",
+            "ans": "月"
+          },
+          {
+            "s": "今天___几？",
+            "en": "What day of the week is it today?",
+            "ans": "星期"
+          },
+          {
+            "s": "你会___饭吗？",
+            "en": "Do you know how to cook?",
+            "ans": "做"
+          },
+          {
+            "s": "我___做面条儿。",
+            "en": "I can make noodles.",
+            "ans": "会"
+          },
+          {
+            "s": "我___吃饺子。",
+            "en": "I like eating jiaozi.",
+            "ans": "喜欢"
+          },
+          {
+            "s": "今天我___。",
+            "en": "I'm off today.",
+            "ans": "休息"
+          }
+        ]
+      },
+      {
+        "id": "L5-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "What day is it today?",
+            "ans": "今天星期几？",
+            "tokens": [
+              "今天",
+              "星期",
+              "几",
+              "？"
+            ]
+          },
+          {
+            "en": "Today is May 1st.",
+            "ans": "今天五月一号。",
+            "tokens": [
+              "今天",
+              "五月",
+              "一号",
+              "。"
+            ]
+          },
+          {
+            "en": "I can make jiaozi.",
+            "ans": "我会做饺子。",
+            "tokens": [
+              "我",
+              "会",
+              "做",
+              "饺子",
+              "。"
+            ]
+          },
+          {
+            "en": "Do you know how to cook?",
+            "ans": "你会做饭吗？",
+            "tokens": [
+              "你",
+              "会",
+              "做",
+              "饭",
+              "吗",
+              "？"
+            ]
+          },
+          {
+            "en": "I'm off today.",
+            "ans": "今天我休息。",
+            "tokens": [
+              "今天",
+              "我",
+              "休息",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L5-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "今天几号？",
+            "en": "What's the date today?",
+            "opts": [
+              "今天5月1号。",
+              "今天星期二。",
+              "今天我休息。"
+            ],
+            "ans": 0,
+            "why": "几号 asks the date."
+          },
+          {
+            "q": "今天星期几？",
+            "en": "What day of the week is it?",
+            "opts": [
+              "今天星期二。",
+              "今天5月1号。",
+              "我喜欢吃饺子。"
+            ],
+            "ans": 0,
+            "why": "星期几 asks the weekday."
+          },
+          {
+            "q": "你会做饭吗？",
+            "en": "Do you know how to cook?",
+            "opts": [
+              "我会做面条儿。",
+              "我喜欢电脑。",
+              "今天我休息。"
+            ],
+            "ans": 0,
+            "why": "Answer with 会 + a dish."
+          },
+          {
+            "q": "你喜欢这个电脑吗？",
+            "en": "Do you like this computer?",
+            "opts": [
+              "我很喜欢。",
+              "今天星期日。",
+              "我明天休息。"
+            ],
+            "ans": 0,
+            "why": "回答喜欢或不喜欢."
+          },
+          {
+            "q": "今天你休息吗？",
+            "en": "Are you off today?",
+            "opts": [
+              "对，今天我休息。",
+              "今天5月1号。",
+              "我会做饺子。"
+            ],
+            "ans": 0,
+            "why": "Answer the 吗 question."
+          }
+        ]
+      }
+    ]
+  },
+  "6": {
+    "title": "Lesson 6 — 你的手机号是多少？ (What is your mobile phone number?)",
+    "sections": [
+      {
+        "id": "L6-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "shǒu jī",
+            "en": "cell phone",
+            "ans": "手机"
+          },
+          {
+            "py": "diàn huà",
+            "en": "telephone",
+            "ans": "电话"
+          },
+          {
+            "py": "hào",
+            "en": "number",
+            "ans": "号"
+          },
+          {
+            "py": "míng tiān",
+            "en": "tomorrow",
+            "ans": "明天"
+          },
+          {
+            "py": "qù",
+            "en": "go to",
+            "ans": "去"
+          },
+          {
+            "py": "nǎr",
+            "en": "where",
+            "ans": "哪儿"
+          },
+          {
+            "py": "xiǎng",
+            "en": "want",
+            "ans": "想"
+          },
+          {
+            "py": "chāo shì",
+            "en": "supermarket",
+            "ans": "超市"
+          },
+          {
+            "py": "mǎi",
+            "en": "buy",
+            "ans": "买"
+          },
+          {
+            "py": "dōng xi",
+            "en": "thing",
+            "ans": "东西"
+          },
+          {
+            "py": "xiē",
+            "en": "some",
+            "ans": "些"
+          },
+          {
+            "py": "niú nǎi",
+            "en": "milk",
+            "ans": "牛奶"
+          },
+          {
+            "py": "chī",
+            "en": "eat",
+            "ans": "吃"
+          },
+          {
+            "py": "wǎn fàn",
+            "en": "dinner",
+            "ans": "晚饭"
+          },
+          {
+            "py": "nà biān",
+            "en": "there",
+            "ans": "那边"
+          },
+          {
+            "py": "bāo zi",
+            "en": "steamed stuffed bun",
+            "ans": "包子"
+          },
+          {
+            "py": "fēi cháng",
+            "en": "very",
+            "ans": "非常"
+          },
+          {
+            "py": "hǎo chī",
+            "en": "tasty",
+            "ans": "好吃"
+          },
+          {
+            "py": "mǐ fàn",
+            "en": "(cooked) rice",
+            "ans": "米饭"
+          },
+          {
+            "py": "zěn me",
+            "en": "how",
+            "ans": "怎么"
+          },
+          {
+            "py": "zuò",
+            "en": "take",
+            "ans": "坐"
+          },
+          {
+            "py": "chū zū chē",
+            "en": "taxi",
+            "ans": "出租车"
+          }
+        ]
+      },
+      {
+        "id": "L6-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "lǐ wén, nǐ de shǒu jī hào shì duō shao?",
+            "en": "Li Wen, what's your phone number?",
+            "ans": "李文，你的手机号是多少？",
+            "alts": [
+              "李文，你的手机号码是多少？"
+            ]
+          },
+          {
+            "py": "nǐ xiǎng qù chāo shì ma?",
+            "en": "Do you want to go to the supermarket?",
+            "ans": "你想去超市吗？",
+            "alts": []
+          },
+          {
+            "py": "chāo shì zài nǎr?",
+            "en": "Where is the supermarket?",
+            "ans": "超市在哪儿？",
+            "alts": [
+              "超市在哪里？"
+            ]
+          },
+          {
+            "py": "wǒ men zǒu lù qù ba.",
+            "en": "Let's walk there.",
+            "ans": "我们走路去吧。",
+            "alts": []
+          },
+          {
+            "py": "hǎo de! jǐ diǎn qù?",
+            "en": "OK! What time shall we go?",
+            "ans": "好的！几点去？",
+            "alts": [
+              "好！几点去？"
+            ]
+          },
+          {
+            "py": "liù diǎn bàn, zěn me yàng?",
+            "en": "6:30 — how's that?",
+            "ans": "六点半，怎么样？",
+            "alts": []
+          },
+          {
+            "py": "jīn tiān wǎn shang nǐ yǒu shí jiān ma?",
+            "en": "Do you have time this evening?",
+            "ans": "今天晚上你有时间吗？",
+            "alts": [
+              "今天晚上你有空吗？",
+              "你今天晚上有时间吗？"
+            ]
+          },
+          {
+            "py": "wǒ xǐ huan chī mǐ fàn.",
+            "en": "I like eating rice.",
+            "ans": "我喜欢吃米饭。",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L6-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "手机",
+            "en": "cell phone",
+            "ans": "shǒu jī"
+          },
+          {
+            "zh": "超市",
+            "en": "supermarket",
+            "ans": "chāo shì"
+          },
+          {
+            "zh": "牛奶",
+            "en": "milk",
+            "ans": "niú nǎi"
+          },
+          {
+            "zh": "晚饭",
+            "en": "dinner",
+            "ans": "wǎn fàn"
+          },
+          {
+            "zh": "好吃",
+            "en": "tasty",
+            "ans": "hǎo chī"
+          },
+          {
+            "zh": "出租车",
+            "en": "taxi",
+            "ans": "chū zū chē"
+          },
+          {
+            "zh": "明天",
+            "en": "tomorrow",
+            "ans": "míng tiān"
+          }
+        ]
+      },
+      {
+        "id": "L6-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "想",
+          "去",
+          "哪儿",
+          "买",
+          "怎么",
+          "坐",
+          "些",
+          "非常"
+        ],
+        "items": [
+          {
+            "s": "你___去哪儿？",
+            "en": "Where do you want to go?",
+            "ans": "想"
+          },
+          {
+            "s": "我___超市买东西。",
+            "en": "I'm going to the supermarket to buy things.",
+            "ans": "去"
+          },
+          {
+            "s": "明天你想去___？",
+            "en": "Where do you want to go tomorrow?",
+            "ans": "哪儿"
+          },
+          {
+            "s": "我想买___牛奶。",
+            "en": "I want to buy some milk.",
+            "ans": "些"
+          },
+          {
+            "s": "你___去超市？",
+            "en": "How do you get to the supermarket?",
+            "ans": "怎么"
+          },
+          {
+            "s": "我___出租车去。",
+            "en": "I'll go by taxi.",
+            "ans": "坐"
+          },
+          {
+            "s": "那边的包子___好吃。",
+            "en": "The baozi over there are very tasty.",
+            "ans": "非常"
+          }
+        ]
+      },
+      {
+        "id": "L6-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "I want to go to the supermarket to buy things.",
+            "ans": "我想去超市买东西。",
+            "tokens": [
+              "我",
+              "想",
+              "去",
+              "超市",
+              "买",
+              "东西",
+              "。"
+            ]
+          },
+          {
+            "en": "What do you want to eat?",
+            "ans": "你想吃什么？",
+            "tokens": [
+              "你",
+              "想",
+              "吃",
+              "什么",
+              "？"
+            ]
+          },
+          {
+            "en": "How are you going tomorrow?",
+            "ans": "你明天怎么去？",
+            "tokens": [
+              "你",
+              "明天",
+              "怎么",
+              "去",
+              "？"
+            ]
+          },
+          {
+            "en": "I'll go by taxi.",
+            "ans": "我坐出租车去。",
+            "tokens": [
+              "我",
+              "坐",
+              "出租车",
+              "去",
+              "。"
+            ]
+          },
+          {
+            "en": "The baozi over there are very tasty.",
+            "ans": "那边的包子非常好吃。",
+            "tokens": [
+              "那边",
+              "的",
+              "包子",
+              "非常",
+              "好吃",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L6-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "明天你想去哪儿？",
+            "en": "Where do you want to go tomorrow?",
+            "opts": [
+              "我想去超市。",
+              "我坐出租车去。",
+              "我非常好吃。"
+            ],
+            "ans": 0,
+            "why": "Answer with 我想去…"
+          },
+          {
+            "q": "你怎么去超市？",
+            "en": "How do you get to the supermarket?",
+            "opts": [
+              "我坐出租车去。",
+              "我想买牛奶。",
+              "我想去。"
+            ],
+            "ans": 0,
+            "why": "怎么 asks the method."
+          },
+          {
+            "q": "你想买什么？",
+            "en": "What do you want to buy?",
+            "opts": [
+              "我想买些牛奶。",
+              "我坐出租车去。",
+              "很好吃。"
+            ],
+            "ans": 0,
+            "why": "Answer with 我想买…"
+          },
+          {
+            "q": "那边的包子好吃吗？",
+            "en": "Are the baozi over there tasty?",
+            "opts": [
+              "非常好吃。",
+              "我想去超市。",
+              "明天。"
+            ],
+            "ans": 0,
+            "why": "Answer the 吗 question."
+          },
+          {
+            "q": "你的手机号是多少？",
+            "en": "What is your phone number?",
+            "opts": [
+              "我的电话是13812345678。",
+              "我坐出租车去。",
+              "我想买牛奶。"
+            ],
+            "ans": 0,
+            "why": "Answer with 我的电话是…"
+          }
+        ]
+      }
+    ]
+  },
+  "7": {
+    "title": "Lesson 7 — 我晚上六点半下班 (I get off work at 6:30 in the evening)",
+    "sections": [
+      {
+        "id": "L7-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "xiàn zài",
+            "en": "now",
+            "ans": "现在"
+          },
+          {
+            "py": "diǎn",
+            "en": "o'clock",
+            "ans": "点"
+          },
+          {
+            "py": "zǎo shang",
+            "en": "(early) morning",
+            "ans": "早上"
+          },
+          {
+            "py": "shàng wǔ",
+            "en": "morning",
+            "ans": "上午"
+          },
+          {
+            "py": "fēn",
+            "en": "minute",
+            "ans": "分"
+          },
+          {
+            "py": "kè",
+            "en": "class",
+            "ans": "课"
+          },
+          {
+            "py": "xià wǔ",
+            "en": "afternoon",
+            "ans": "下午"
+          },
+          {
+            "py": "jiàn",
+            "en": "meet",
+            "ans": "见"
+          },
+          {
+            "py": "ba",
+            "en": "(suggestion particle)",
+            "ans": "吧"
+          },
+          {
+            "py": "diàn yǐng yuàn",
+            "en": "cinema",
+            "ans": "电影院"
+          },
+          {
+            "py": "kàn",
+            "en": "watch",
+            "ans": "看"
+          },
+          {
+            "py": "diàn yǐng",
+            "en": "movie",
+            "ans": "电影"
+          },
+          {
+            "py": "shì",
+            "en": "thing",
+            "ans": "事"
+          },
+          {
+            "py": "shàng kè",
+            "en": "attend a class",
+            "ans": "上课"
+          },
+          {
+            "py": "ne",
+            "en": "(declarative marker)",
+            "ans": "呢"
+          },
+          {
+            "py": "bàn",
+            "en": "half",
+            "ans": "半"
+          },
+          {
+            "py": "xià kè",
+            "en": "dismiss a class",
+            "ans": "下课"
+          },
+          {
+            "py": "zài",
+            "en": "be at/in/on",
+            "ans": "在"
+          },
+          {
+            "py": "jiā",
+            "en": "home",
+            "ans": "家"
+          },
+          {
+            "py": "lǐ",
+            "en": "inner",
+            "ans": "里"
+          },
+          {
+            "py": "wǎn shang",
+            "en": "evening",
+            "ans": "晚上"
+          },
+          {
+            "py": "yī yuàn",
+            "en": "hospital",
+            "ans": "医院"
+          },
+          {
+            "py": "shàng bān",
+            "en": "go to work",
+            "ans": "上班"
+          },
+          {
+            "py": "diàn",
+            "en": "shop",
+            "ans": "店"
+          },
+          {
+            "py": "cài",
+            "en": "vegetable",
+            "ans": "菜"
+          },
+          {
+            "py": "fēn zhōng",
+            "en": "minute",
+            "ans": "分钟"
+          },
+          {
+            "py": "hòu",
+            "en": "after",
+            "ans": "后"
+          }
+        ]
+      },
+      {
+        "id": "L7-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "lǐ wén, nǐ jīn tiān jǐ diǎn shàng kè?",
+            "en": "Li Wen, what time do you have class today?",
+            "ans": "李文，你今天几点上课？",
+            "alts": [
+              "李文，今天你几点上课？"
+            ]
+          },
+          {
+            "py": "wǒ xià wǔ liǎng diǎn shàng kè, wǔ diǎn xià kè.",
+            "en": "I have class at 2 pm and finish at 5.",
+            "ans": "我下午两点上课，五点下课。",
+            "alts": [
+              "下午两点我上课，五点下课。"
+            ]
+          },
+          {
+            "py": "wǒ men qù kàn diàn yǐng ba!",
+            "en": "Let's go see a movie!",
+            "ans": "我们去看电影吧！",
+            "alts": []
+          },
+          {
+            "py": "nǐ xiàn zài zài nǎr?",
+            "en": "Where are you now?",
+            "ans": "你现在在哪儿？",
+            "alts": [
+              "你现在在哪里？"
+            ]
+          },
+          {
+            "py": "wǒ zài xué xiào ne.",
+            "en": "I'm at school.",
+            "ans": "我在学校呢。",
+            "alts": [
+              "我在学校。"
+            ]
+          },
+          {
+            "py": "wǒ wǎn shang liù diǎn bàn xià bān.",
+            "en": "I get off work at 6:30 in the evening.",
+            "ans": "我晚上六点半下班。",
+            "alts": [
+              "晚上六点半我下班。"
+            ]
+          },
+          {
+            "py": "qī diǎn jiàn!",
+            "en": "See you at seven!",
+            "ans": "七点见！",
+            "alts": []
+          },
+          {
+            "py": "wǒ zǎo shang bā diǎn shàng kè.",
+            "en": "I have class at eight in the morning.",
+            "ans": "我早上八点上课。",
+            "alts": [
+              "早上八点我上课。"
+            ]
+          },
+          {
+            "py": "nǐ yǒu shén me shì?",
+            "en": "What's the matter?",
+            "ans": "你有什么事？",
+            "alts": []
+          },
+          {
+            "py": "wǒ zài jiā lǐ ne.",
+            "en": "I'm at home.",
+            "ans": "我在家里呢。",
+            "alts": [
+              "我在家里。"
+            ]
+          },
+          {
+            "py": "nǐ jǐ diǎn shàng bān?",
+            "en": "What time do you start work?",
+            "ans": "你几点上班？",
+            "alts": []
+          },
+          {
+            "py": "zhè ge diàn zhēn dà.",
+            "en": "This shop is really big.",
+            "ans": "这个店真大。",
+            "alts": []
+          },
+          {
+            "py": "zhè ge cài zhēn hǎo chī!",
+            "en": "This dish is really tasty!",
+            "ans": "这个菜真好吃！",
+            "alts": []
+          },
+          {
+            "py": "wǒ xià bān hòu qù chāo shì.",
+            "en": "I go to the supermarket after work.",
+            "ans": "我下班后去超市。",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L7-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "现在",
+            "en": "now",
+            "ans": "xiàn zài"
+          },
+          {
+            "zh": "上午",
+            "en": "morning",
+            "ans": "shàng wǔ"
+          },
+          {
+            "zh": "下午",
+            "en": "afternoon",
+            "ans": "xià wǔ"
+          },
+          {
+            "zh": "电影院",
+            "en": "cinema",
+            "ans": "diàn yǐng yuàn"
+          },
+          {
+            "zh": "上课",
+            "en": "attend class",
+            "ans": "shàng kè"
+          },
+          {
+            "zh": "医院",
+            "en": "hospital",
+            "ans": "yī yuàn"
+          },
+          {
+            "zh": "分钟",
+            "en": "minute",
+            "ans": "fēn zhōng"
+          }
+        ]
+      },
+      {
+        "id": "L7-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "点",
+          "分",
+          "半",
+          "吧",
+          "见",
+          "呢",
+          "下班",
+          "电影院"
+        ],
+        "items": [
+          {
+            "s": "现在几___？",
+            "en": "What time is it now?",
+            "ans": "点"
+          },
+          {
+            "s": "现在八点三十___。",
+            "en": "It's 8:30 now.",
+            "ans": "分"
+          },
+          {
+            "s": "现在九点___了。",
+            "en": "It's 9:30 now.",
+            "ans": "半"
+          },
+          {
+            "s": "我们去看电影___！",
+            "en": "Let's go see a movie!",
+            "ans": "吧"
+          },
+          {
+            "s": "我们在学校___。",
+            "en": "Let's meet at school.",
+            "ans": "见"
+          },
+          {
+            "s": "我下午五点___。",
+            "en": "I get off work at 5 pm.",
+            "ans": "下班"
+          },
+          {
+            "s": "她在___看电影呢。",
+            "en": "She is watching a movie at the cinema.",
+            "ans": "电影院"
+          }
+        ]
+      },
+      {
+        "id": "L7-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "What time is it now?",
+            "ans": "现在几点？",
+            "tokens": [
+              "现在",
+              "几点",
+              "？"
+            ]
+          },
+          {
+            "en": "I have class at eight.",
+            "ans": "我八点上课。",
+            "tokens": [
+              "我",
+              "八点",
+              "上课",
+              "。"
+            ]
+          },
+          {
+            "en": "She gets off work at 3:30 pm.",
+            "ans": "她下午三点半下班。",
+            "tokens": [
+              "她",
+              "下午",
+              "三点半",
+              "下班",
+              "。"
+            ]
+          },
+          {
+            "en": "Let's go see a movie.",
+            "ans": "我们去看电影吧。",
+            "tokens": [
+              "我们",
+              "去",
+              "看",
+              "电影",
+              "吧",
+              "。"
+            ]
+          },
+          {
+            "en": "I'm at home.",
+            "ans": "我在家呢。",
+            "tokens": [
+              "我",
+              "在",
+              "家",
+              "呢",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L7-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "现在几点？",
+            "en": "What time is it now?",
+            "opts": [
+              "现在八点半。",
+              "现在星期五。",
+              "我在电影院呢。"
+            ],
+            "ans": 0,
+            "why": "Answer with 点 and 分/半."
+          },
+          {
+            "q": "你几点下班？",
+            "en": "What time do you get off work?",
+            "opts": [
+              "我下午五点下班。",
+              "我在医院呢。",
+              "我们去看电影吧。"
+            ],
+            "ans": 0,
+            "why": "Answer with a time + 下班."
+          },
+          {
+            "q": "我们去看电影吧！",
+            "en": "Let's go see a movie!",
+            "opts": [
+              "好，我们去吧！",
+              "现在八点。",
+              "我在家呢。"
+            ],
+            "ans": 0,
+            "why": "Accept the suggestion with 好…吧."
+          },
+          {
+            "q": "你上午有课吗？",
+            "en": "Do you have class in the morning?",
+            "opts": [
+              "有，我八点上课。",
+              "我在电影院呢。",
+              "我们去吧！"
+            ],
+            "ans": 0,
+            "why": "Answer the 吗 question with 有/没有."
+          },
+          {
+            "q": "你现在在哪儿呢？",
+            "en": "Where are you right now?",
+            "opts": [
+              "我在电影院呢。",
+              "我下午五点下班。",
+              "现在八点半。"
+            ],
+            "ans": 0,
+            "why": "Answer with 在 + place + 呢."
+          }
+        ]
+      }
+    ]
+  },
+  "8": {
+    "title": "Lesson 8 — 我爸爸也在医院工作 (My father also works at the hospital)",
+    "sections": [
+      {
+        "id": "L8-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "fáng jiān",
+            "en": "room",
+            "ans": "房间"
+          },
+          {
+            "py": "wài",
+            "en": "outside",
+            "ans": "外"
+          },
+          {
+            "py": "zhī",
+            "en": "(measure word for animals)",
+            "ans": "只"
+          },
+          {
+            "py": "xiǎo",
+            "en": "small",
+            "ans": "小"
+          },
+          {
+            "py": "māo",
+            "en": "cat",
+            "ans": "猫"
+          },
+          {
+            "py": "méi",
+            "en": "not (have)",
+            "ans": "没"
+          },
+          {
+            "py": "kàn jiàn",
+            "en": "see",
+            "ans": "看见"
+          },
+          {
+            "py": "zhuō zi",
+            "en": "table",
+            "ans": "桌子"
+          },
+          {
+            "py": "xià",
+            "en": "down; under (position word)",
+            "ans": "下"
+          },
+          {
+            "py": "piào liang",
+            "en": "pretty",
+            "ans": "漂亮"
+          },
+          {
+            "py": "zài",
+            "en": "at/in (preposition)",
+            "ans": "在"
+          },
+          {
+            "py": "xué xiào",
+            "en": "school",
+            "ans": "学校"
+          },
+          {
+            "py": "shū diàn",
+            "en": "bookstore",
+            "ans": "书店"
+          },
+          {
+            "py": "qián",
+            "en": "front",
+            "ans": "前"
+          },
+          {
+            "py": "néng",
+            "en": "can",
+            "ans": "能"
+          },
+          {
+            "py": "dào",
+            "en": "arrive",
+            "ans": "到"
+          },
+          {
+            "py": "wǔ fàn",
+            "en": "lunch",
+            "ans": "午饭"
+          },
+          {
+            "py": "fàn",
+            "en": "meal",
+            "ans": "饭"
+          },
+          {
+            "py": "dà",
+            "en": "big",
+            "ans": "大"
+          },
+          {
+            "py": "bìng rén",
+            "en": "patient",
+            "ans": "病人"
+          },
+          {
+            "py": "duō",
+            "en": "many",
+            "ans": "多"
+          },
+          {
+            "py": "yī shēng",
+            "en": "doctor",
+            "ans": "医生"
+          },
+          {
+            "py": "gōng zuò",
+            "en": "work",
+            "ans": "工作"
+          }
+        ]
+      },
+      {
+        "id": "L8-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "fáng jiān wài yǒu yì zhī xiǎo māo.",
+            "en": "There's a kitten outside the room.",
+            "ans": "房间外有一只小猫。",
+            "alts": []
+          },
+          {
+            "py": "tā zài zhuō zi xià ne.",
+            "en": "It's under the table.",
+            "ans": "它在桌子下呢。",
+            "alts": [
+              "它在桌子下。",
+              "它在桌子下面呢。"
+            ]
+          },
+          {
+            "py": "zhè zhī xiǎo māo zhēn piào liang!",
+            "en": "This kitten is so pretty!",
+            "ans": "这只小猫真漂亮！",
+            "alts": []
+          },
+          {
+            "py": "zài xué xiào shū diàn qián jiàn ba.",
+            "en": "Let's meet in front of the school bookstore.",
+            "ans": "在学校书店前见吧。",
+            "alts": [
+              "在学校书店前面见吧。"
+            ]
+          },
+          {
+            "py": "xià wǔ liǎng diǎn nǐ néng dào ma?",
+            "en": "Can you get there by 2 pm?",
+            "ans": "下午两点你能到吗？",
+            "alts": [
+              "你下午两点能到吗？"
+            ]
+          },
+          {
+            "py": "wǒ zài xué xiào chī wǔ fàn.",
+            "en": "I have lunch at school.",
+            "ans": "我在学校吃午饭。",
+            "alts": []
+          },
+          {
+            "py": "wǒ bà ba yě zài yī yuàn gōng zuò.",
+            "en": "My dad also works at the hospital.",
+            "ans": "我爸爸也在医院工作。",
+            "alts": [
+              "我的爸爸也在医院工作。"
+            ]
+          },
+          {
+            "py": "zhè ge yī yuàn hěn dà.",
+            "en": "This hospital is big.",
+            "ans": "这个医院很大。",
+            "alts": []
+          },
+          {
+            "py": "yī yuàn lǐ bìng rén hěn duō.",
+            "en": "There are many patients in the hospital.",
+            "ans": "医院里病人很多。",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L8-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "房间",
+            "en": "room",
+            "ans": "fáng jiān"
+          },
+          {
+            "zh": "桌子",
+            "en": "table",
+            "ans": "zhuō zi"
+          },
+          {
+            "zh": "漂亮",
+            "en": "pretty",
+            "ans": "piào liang"
+          },
+          {
+            "zh": "学校",
+            "en": "school",
+            "ans": "xué xiào"
+          },
+          {
+            "zh": "书店",
+            "en": "bookstore",
+            "ans": "shū diàn"
+          },
+          {
+            "zh": "医生",
+            "en": "doctor",
+            "ans": "yī shēng"
+          },
+          {
+            "zh": "病人",
+            "en": "patient",
+            "ans": "bìng rén"
+          }
+        ]
+      },
+      {
+        "id": "L8-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "下",
+          "有",
+          "没",
+          "上",
+          "外",
+          "前",
+          "到",
+          "能"
+        ],
+        "items": [
+          {
+            "s": "小猫在桌子___。",
+            "en": "The kitten is under the table.",
+            "ans": "下"
+          },
+          {
+            "s": "房间里___一只小猫。",
+            "en": "There is a kitten in the room.",
+            "ans": "有"
+          },
+          {
+            "s": "我___看见小猫。",
+            "en": "I didn't see the kitten.",
+            "ans": "没"
+          },
+          {
+            "s": "手机在桌子___。",
+            "en": "The phone is on the table.",
+            "ans": "上"
+          },
+          {
+            "s": "我们在书店___见吧。",
+            "en": "Let's meet outside the bookstore.",
+            "ans": "外",
+            "alts": [
+              "前"
+            ]
+          },
+          {
+            "s": "学校___有一个书店。",
+            "en": "There is a bookstore in front of the school.",
+            "ans": "前"
+          },
+          {
+            "s": "你明天能___吗？",
+            "en": "Can you arrive tomorrow?",
+            "ans": "到"
+          }
+        ]
+      },
+      {
+        "id": "L8-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "There is a kitten in the room.",
+            "ans": "房间里有一只小猫。",
+            "tokens": [
+              "房间",
+              "里",
+              "有",
+              "一只",
+              "小猫",
+              "。"
+            ]
+          },
+          {
+            "en": "The phone is on the table.",
+            "ans": "手机在桌子上呢。",
+            "tokens": [
+              "手机",
+              "在",
+              "桌子",
+              "上",
+              "呢",
+              "。"
+            ]
+          },
+          {
+            "en": "His father works at the hospital.",
+            "ans": "他爸爸在医院工作。",
+            "tokens": [
+              "他",
+              "爸爸",
+              "在",
+              "医院",
+              "工作",
+              "。"
+            ]
+          },
+          {
+            "en": "I have lunch at school.",
+            "ans": "我在学校吃午饭。",
+            "tokens": [
+              "我",
+              "在",
+              "学校",
+              "吃",
+              "午饭",
+              "。"
+            ]
+          },
+          {
+            "en": "Where do you buy food?",
+            "ans": "你在哪儿买菜？",
+            "tokens": [
+              "你",
+              "在",
+              "哪儿",
+              "买",
+              "菜",
+              "？"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L8-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "小猫在哪儿？",
+            "en": "Where is the kitten?",
+            "opts": [
+              "在桌子下。",
+              "在学校。",
+              "我很喜欢。"
+            ],
+            "ans": 0,
+            "why": "Answer with a position word: 上/下/里/外/前."
+          },
+          {
+            "q": "你爸爸在哪儿工作？",
+            "en": "Where does your dad work?",
+            "opts": [
+              "他在医院工作。",
+              "他在桌子上。",
+              "他是一名病人。"
+            ],
+            "ans": 0,
+            "why": "Answer with 在 + place + 工作."
+          },
+          {
+            "q": "下午两点你能到吗？",
+            "en": "Can you arrive at 2 pm?",
+            "opts": [
+              "能，我能到。",
+              "我在学校吃饭。",
+              "小猫在房间里。"
+            ],
+            "ans": 0,
+            "why": "Answer with 能/不能."
+          },
+          {
+            "q": "你在哪儿吃午饭？",
+            "en": "Where do you have lunch?",
+            "opts": [
+              "我在学校吃午饭。",
+              "我坐出租车去。",
+              "我下午两点到。"
+            ],
+            "ans": 0,
+            "why": "Answer with 在 + place + verb."
+          },
+          {
+            "q": "你看见她的手机了吗？",
+            "en": "Did you see her phone?",
+            "opts": [
+              "没看见。",
+              "在书店。",
+              "很漂亮。"
+            ],
+            "ans": 0,
+            "why": "Answer 看见了 or 没看见."
+          }
+        ]
+      }
+    ]
+  },
+  "9": {
+    "title": "Lesson 9 — 我明天上午在学校学习 (I'll study at school tomorrow morning)",
+    "label": "Lesson 9",
+    "sections": [
+      {
+        "id": "L9-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "qián bian",
+            "en": "front",
+            "ans": "前边"
+          },
+          {
+            "py": "bian",
+            "en": "(locality suffix)",
+            "ans": "边"
+          },
+          {
+            "py": "jiā",
+            "en": "(measure word for families/enterprises)",
+            "ans": "家"
+          },
+          {
+            "py": "nà ge",
+            "en": "that",
+            "ans": "那个"
+          },
+          {
+            "py": "wài bian",
+            "en": "outside",
+            "ans": "外边"
+          },
+          {
+            "py": "yǐ zi",
+            "en": "chair",
+            "ans": "椅子"
+          },
+          {
+            "py": "shang",
+            "en": "(positional word) upper position",
+            "ans": "上"
+          },
+          {
+            "py": "běn",
+            "en": "(measure word for books)",
+            "ans": "本"
+          },
+          {
+            "py": "shū",
+            "en": "book",
+            "ans": "书"
+          },
+          {
+            "py": "nà",
+            "en": "that",
+            "ans": "那"
+          },
+          {
+            "py": "dì",
+            "en": "(ordinal number marker)",
+            "ans": "第"
+          },
+          {
+            "py": "xué xí",
+            "en": "study",
+            "ans": "学习"
+          },
+          {
+            "py": "zuò",
+            "en": "do",
+            "ans": "做"
+          },
+          {
+            "py": "bái tiān",
+            "en": "day",
+            "ans": "白天"
+          },
+          {
+            "py": "dú shū",
+            "en": "read a book",
+            "ans": "读书"
+          },
+          {
+            "py": "hé",
+            "en": "with (preposition)",
+            "ans": "和"
+          },
+          {
+            "py": "péng you",
+            "en": "friend",
+            "ans": "朋友"
+          },
+          {
+            "py": "chàng",
+            "en": "sing",
+            "ans": "唱"
+          },
+          {
+            "py": "gē",
+            "en": "song",
+            "ans": "歌"
+          },
+          {
+            "py": "hǎo tīng",
+            "en": "pleasant to hear",
+            "ans": "好听"
+          },
+          {
+            "py": "diàn shì",
+            "en": "television",
+            "ans": "电视"
+          },
+          {
+            "py": "gǒu",
+            "en": "dog",
+            "ans": "狗"
+          },
+          {
+            "py": "wán",
+            "en": "play",
+            "ans": "玩"
+          }
+        ]
+      },
+      {
+        "id": "L9-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "xué xiào qián bian yǒu yī jiā diàn yǐng yuàn.",
+            "en": "There is a cinema in front of the school.",
+            "ans": "学校前边有一家电影院。",
+            "alts": []
+          },
+          {
+            "py": "wǒ men qī diǎn zài diàn yǐng yuàn wài bian jiàn.",
+            "en": "We'll meet outside the cinema at seven.",
+            "ans": "我们七点在电影院外边见。",
+            "alts": [
+              "我们七点在电影院外边见吧。"
+            ]
+          },
+          {
+            "py": "yǐ zi shàng yǒu yì běn shū.",
+            "en": "There is a book on the chair.",
+            "ans": "椅子上有一本书。",
+            "alts": [
+              "椅子上有一本书，那是谁的？"
+            ]
+          },
+          {
+            "py": "zhè shì wǒ de dì èr běn shū.",
+            "en": "This is my second book.",
+            "ans": "这是我的第二本书。",
+            "alts": [
+              "这是我的第二本中文书。"
+            ]
+          },
+          {
+            "py": "wǒ míng tiān shàng wǔ zài xué xiào xué xí.",
+            "en": "I'll study at school tomorrow morning.",
+            "ans": "我明天上午在学校学习。",
+            "alts": [
+              "明天上午我在学校学习。"
+            ]
+          },
+          {
+            "py": "míng tiān xīng qī liù, nǐ zuò shén me?",
+            "en": "Tomorrow is Saturday — what are you going to do?",
+            "ans": "明天星期六，你做什么？",
+            "alts": [
+              "明天是星期六，你做什么？"
+            ]
+          },
+          {
+            "py": "wǒ bái tiān zài jiā lǐ dú shū.",
+            "en": "I read books at home during the day.",
+            "ans": "我白天在家里读书。",
+            "alts": [
+              "白天我在家里读书。"
+            ]
+          },
+          {
+            "py": "xīng qī liù wǒ hé péng you qù wài bian chàng gē.",
+            "en": "On Saturday I go out singing with my friends.",
+            "ans": "星期六我和朋友去外边唱歌。",
+            "alts": [
+              "我星期六和朋友去外边唱歌。"
+            ]
+          },
+          {
+            "py": "nǐ chàng gē hěn hǎo tīng.",
+            "en": "You sing very well.",
+            "ans": "你唱歌很好听。",
+            "alts": [
+              "你的歌很好听。"
+            ]
+          },
+          {
+            "py": "wǒ zài jiā kàn diàn shì, hé xiǎo gǒu wán.",
+            "en": "I watch TV at home and play with the little dog.",
+            "ans": "我在家看电视，和小狗玩。",
+            "alts": [
+              "我在家看电视，和小狗一起玩。"
+            ]
+          },
+          {
+            "py": "nà ge diàn yǐng yuàn zài nǎr?",
+            "en": "Where is that cinema?",
+            "ans": "那个电影院在哪儿？",
+            "alts": []
+          },
+          {
+            "py": "nà běn shū shì shéi de?",
+            "en": "Whose book is that?",
+            "ans": "那本书是谁的？",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L9-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "前边",
+            "en": "front",
+            "ans": "qián bian"
+          },
+          {
+            "zh": "椅子",
+            "en": "chair",
+            "ans": "yǐ zi"
+          },
+          {
+            "zh": "学习",
+            "en": "study",
+            "ans": "xué xí"
+          },
+          {
+            "zh": "读书",
+            "en": "read a book",
+            "ans": "dú shū"
+          },
+          {
+            "zh": "朋友",
+            "en": "friend",
+            "ans": "péng you"
+          },
+          {
+            "zh": "唱歌",
+            "en": "sing",
+            "ans": "chàng gē"
+          },
+          {
+            "zh": "电视",
+            "en": "television",
+            "ans": "diàn shì"
+          }
+        ]
+      },
+      {
+        "id": "L9-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "前边",
+          "外边",
+          "本",
+          "第",
+          "学习",
+          "和",
+          "玩",
+          "椅子"
+        ],
+        "items": [
+          {
+            "s": "电影院___有一家超市。",
+            "en": "There is a supermarket in front of the cinema.",
+            "ans": "前边"
+          },
+          {
+            "s": "我们在电影院___见吧。",
+            "en": "Let's meet outside the cinema.",
+            "ans": "外边"
+          },
+          {
+            "s": "椅子上有一___书。",
+            "en": "There is a book on the chair.",
+            "ans": "本"
+          },
+          {
+            "s": "这是我的___二本书。",
+            "en": "This is my second book.",
+            "ans": "第"
+          },
+          {
+            "s": "我明天在学校___中文。",
+            "en": "I'll study Chinese at school tomorrow.",
+            "ans": "学习"
+          },
+          {
+            "s": "我___朋友们唱歌。",
+            "en": "I sing with my friends.",
+            "ans": "和"
+          },
+          {
+            "s": "我在家和小狗___。",
+            "en": "I play with the little dog at home.",
+            "ans": "玩"
+          }
+        ]
+      },
+      {
+        "id": "L9-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "There is a cinema in front of the school.",
+            "ans": "学校前边有一家电影院。",
+            "tokens": [
+              "学校",
+              "前边",
+              "有",
+              "一家",
+              "电影院",
+              "。"
+            ]
+          },
+          {
+            "en": "We'll meet outside the cinema at seven.",
+            "ans": "我们七点在电影院外边见。",
+            "tokens": [
+              "我们",
+              "七点",
+              "在",
+              "电影院",
+              "外边",
+              "见",
+              "。"
+            ]
+          },
+          {
+            "en": "There is a book on the chair.",
+            "ans": "椅子上有一本书。",
+            "tokens": [
+              "椅子",
+              "上",
+              "有",
+              "一本",
+              "书",
+              "。"
+            ]
+          },
+          {
+            "en": "This is my second book.",
+            "ans": "这是我的第二本书。",
+            "tokens": [
+              "这",
+              "是",
+              "我",
+              "的",
+              "第二本",
+              "书",
+              "。"
+            ]
+          },
+          {
+            "en": "I read books at home during the day.",
+            "ans": "我白天在家里读书。",
+            "tokens": [
+              "我",
+              "白天",
+              "在",
+              "家里",
+              "读书",
+              "。"
+            ]
+          },
+          {
+            "en": "You sing very well.",
+            "ans": "你唱歌很好听。",
+            "tokens": [
+              "你",
+              "唱歌",
+              "很",
+              "好听",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L9-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "电影院在哪儿？",
+            "en": "Where is the cinema?",
+            "opts": [
+              "在学校前边。",
+              "在椅子上。",
+              "我听唱歌。"
+            ],
+            "ans": 0,
+            "why": "Answer with 在 + place + 前边/后边."
+          },
+          {
+            "q": "你在哪儿见朋友？",
+            "en": "Where do you meet your friend?",
+            "opts": [
+              "在电影院外边。",
+              "是在学校学习。",
+              "是一本书。"
+            ],
+            "ans": 0,
+            "why": "Answer with 在…外边."
+          },
+          {
+            "q": "椅子上是什么？",
+            "en": "What is on the chair?",
+            "opts": [
+              "是一本书。",
+              "在电影院外边见。",
+              "我白天读书。"
+            ],
+            "ans": 0,
+            "why": "椅子上有什么 asks what's there."
+          },
+          {
+            "q": "明天星期六，你做什么？",
+            "en": "Tomorrow is Saturday — what are you doing?",
+            "opts": [
+              "我白天在家里读书。",
+              "是一本书。",
+              "在电影院外边。"
+            ],
+            "ans": 0,
+            "why": "Answer with what you do."
+          },
+          {
+            "q": "他唱歌好听吗？",
+            "en": "Does he sing well?",
+            "opts": [
+              "很好听。",
+              "他是大学生。",
+              "在椅子上。"
+            ],
+            "ans": 0,
+            "why": "Answer the 吗 question."
+          },
+          {
+            "q": "这是谁的书？",
+            "en": "Whose book is this?",
+            "opts": [
+              "是我朋友的书。",
+              "在椅子上。",
+              "好听。"
+            ],
+            "ans": 0,
+            "why": "Answer with 是…的书."
+          }
+        ]
+      }
+    ]
+  },
+  "10": {
+    "title": "Lesson 10 — 这儿的苹果真便宜！ (The apples here are really cheap!)",
+    "label": "Lesson 10",
+    "sections": [
+      {
+        "id": "L10-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "bēi zi",
+            "en": "cup",
+            "ans": "杯子"
+          },
+          {
+            "py": "shòu huò yuán",
+            "en": "shop assistant",
+            "ans": "售货员"
+          },
+          {
+            "py": "zhè biān",
+            "en": "here",
+            "ans": "这边"
+          },
+          {
+            "py": "qián",
+            "en": "money",
+            "ans": "钱"
+          },
+          {
+            "py": "zhè xiē",
+            "en": "these",
+            "ans": "这些"
+          },
+          {
+            "py": "kuài",
+            "en": "(measure word for money)",
+            "ans": "块"
+          },
+          {
+            "py": "nà xiē",
+            "en": "those",
+            "ans": "那些"
+          },
+          {
+            "py": "zhèr",
+            "en": "here",
+            "ans": "这儿"
+          },
+          {
+            "py": "shuǐ guǒ",
+            "en": "fruit",
+            "ans": "水果"
+          },
+          {
+            "py": "shǎo",
+            "en": "few",
+            "ans": "少"
+          },
+          {
+            "py": "jīn",
+            "en": "jin (unit of weight)",
+            "ans": "斤"
+          },
+          {
+            "py": "píng guǒ",
+            "en": "apple",
+            "ans": "苹果"
+          },
+          {
+            "py": "pián yi",
+            "en": "cheap",
+            "ans": "便宜"
+          },
+          {
+            "py": "shāng diàn",
+            "en": "shop",
+            "ans": "商店"
+          },
+          {
+            "py": "yī fu",
+            "en": "clothes",
+            "ans": "衣服"
+          },
+          {
+            "py": "jiàn",
+            "en": "piece (measure word)",
+            "ans": "件"
+          },
+          {
+            "py": "yuán",
+            "en": "yuan",
+            "ans": "元"
+          },
+          {
+            "py": "zěn me yàng",
+            "en": "how (about)",
+            "ans": "怎么样"
+          },
+          {
+            "py": "guì",
+            "en": "expensive",
+            "ans": "贵"
+          },
+          {
+            "py": "chuān",
+            "en": "wear",
+            "ans": "穿"
+          },
+          {
+            "py": "nǚ",
+            "en": "female",
+            "ans": "女"
+          },
+          {
+            "py": "nán",
+            "en": "male",
+            "ans": "男"
+          },
+          {
+            "py": "nàr",
+            "en": "there",
+            "ans": "那儿"
+          }
+        ]
+      },
+      {
+        "id": "L10-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "qǐng wèn, yǒu bēi zi ma?",
+            "en": "Excuse me, do you have cups?",
+            "ans": "请问，有杯子吗？",
+            "alts": []
+          },
+          {
+            "py": "bēi zi zài zhè biān.",
+            "en": "The cups are over here.",
+            "ans": "杯子在这边。",
+            "alts": []
+          },
+          {
+            "py": "duō shao qián yí gè?",
+            "en": "How much is it for one?",
+            "ans": "多少钱一个？",
+            "alts": [
+              "一个多少钱？"
+            ]
+          },
+          {
+            "py": "zhè xiē wǔ kuài qián yí gè, nà xiē shí kuài qián yí gè.",
+            "en": "These are five yuan each; those are ten yuan each.",
+            "ans": "这些五块钱一个，那些十块钱一个。",
+            "alts": []
+          },
+          {
+            "py": "zhèr de shuǐ guǒ zhēn bù shǎo!",
+            "en": "There's really a lot of fruit here!",
+            "ans": "这儿的水果真不少！",
+            "alts": []
+          },
+          {
+            "py": "wǒ xiǎng mǎi liǎng jīn píng guǒ.",
+            "en": "I want to buy two jin of apples.",
+            "ans": "我想买两斤苹果。",
+            "alts": []
+          },
+          {
+            "py": "zhèr de píng guǒ zhēn pián yi!",
+            "en": "The apples here are really cheap!",
+            "ans": "这儿的苹果真便宜！",
+            "alts": []
+          },
+          {
+            "py": "zhè jiàn yī fu duō shao qián?",
+            "en": "How much is this piece of clothing?",
+            "ans": "这件衣服多少钱？",
+            "alts": []
+          },
+          {
+            "py": "zhè jiàn yī fu zhēn guì.",
+            "en": "This piece of clothing is really expensive.",
+            "ans": "这件衣服真贵。",
+            "alts": []
+          },
+          {
+            "py": "tā shì zhè jiā shāng diàn de shòu huò yuán.",
+            "en": "She is a shop assistant at this store.",
+            "ans": "她是这家商店的售货员。",
+            "alts": []
+          },
+          {
+            "py": "wǒ chuān zhè ge, zěn me yàng?",
+            "en": "I'll wear this — how does it look?",
+            "ans": "我穿这个，怎么样？",
+            "alts": []
+          },
+          {
+            "py": "nǚ hái zi de yī fu zài zhè biān, nán hái zi de zài nàr.",
+            "en": "The girls' clothes are over here; the boys' are over there.",
+            "ans": "女孩子的衣服在这边，男孩子的在那儿。",
+            "alts": []
+          },
+          {
+            "py": "zhè jiàn yī fu yì bǎi yuán.",
+            "en": "This piece of clothing is one hundred yuan.",
+            "ans": "这件衣服一百元。",
+            "alts": [
+              "这件衣服一百元，怎么样？"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L10-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "杯子",
+            "en": "cup",
+            "ans": "bēi zi"
+          },
+          {
+            "zh": "售货员",
+            "en": "shop assistant",
+            "ans": "shòu huò yuán"
+          },
+          {
+            "zh": "水果",
+            "en": "fruit",
+            "ans": "shuǐ guǒ"
+          },
+          {
+            "zh": "苹果",
+            "en": "apple",
+            "ans": "píng guǒ"
+          },
+          {
+            "zh": "便宜",
+            "en": "cheap",
+            "ans": "pián yi"
+          },
+          {
+            "zh": "衣服",
+            "en": "clothes",
+            "ans": "yī fu"
+          },
+          {
+            "zh": "商店",
+            "en": "shop",
+            "ans": "shāng diàn"
+          }
+        ]
+      },
+      {
+        "id": "L10-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "多少钱",
+          "斤",
+          "便宜",
+          "件",
+          "贵",
+          "穿",
+          "售货员",
+          "块"
+        ],
+        "items": [
+          {
+            "s": "苹果___一斤？",
+            "en": "How much are apples per jin?",
+            "ans": "多少钱"
+          },
+          {
+            "s": "我想买两___苹果。",
+            "en": "I want to buy two jin of apples.",
+            "ans": "斤"
+          },
+          {
+            "s": "这儿的苹果真___！",
+            "en": "The apples here are really cheap!",
+            "ans": "便宜"
+          },
+          {
+            "s": "这___衣服很好看。",
+            "en": "This piece of clothing looks nice.",
+            "ans": "件"
+          },
+          {
+            "s": "那个商店的衣服很___。",
+            "en": "The clothes at that shop are expensive.",
+            "ans": "贵"
+          },
+          {
+            "s": "你___哪件衣服？",
+            "en": "Which piece of clothing will you wear?",
+            "ans": "穿"
+          },
+          {
+            "s": "她是这家商店的___。",
+            "en": "She is a shop assistant at this store.",
+            "ans": "售货员"
+          }
+        ]
+      },
+      {
+        "id": "L10-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "These apples are five yuan a jin.",
+            "ans": "这些苹果五块钱一斤。",
+            "tokens": [
+              "这些",
+              "苹果",
+              "五块钱",
+              "一斤",
+              "。"
+            ]
+          },
+          {
+            "en": "I want to buy two jin of apples.",
+            "ans": "我想买两斤苹果。",
+            "tokens": [
+              "我",
+              "想",
+              "买",
+              "两斤",
+              "苹果",
+              "。"
+            ]
+          },
+          {
+            "en": "How much is this piece of clothing?",
+            "ans": "这件衣服多少钱？",
+            "tokens": [
+              "这",
+              "件",
+              "衣服",
+              "多少钱",
+              "？"
+            ]
+          },
+          {
+            "en": "The apples here are really cheap!",
+            "ans": "这儿的苹果真便宜！",
+            "tokens": [
+              "这儿",
+              "的",
+              "苹果",
+              "真",
+              "便宜",
+              "！"
+            ]
+          },
+          {
+            "en": "The girls' clothes are over here.",
+            "ans": "女孩子的衣服在这边。",
+            "tokens": [
+              "女孩子",
+              "的",
+              "衣服",
+              "在",
+              "这边",
+              "。"
+            ]
+          },
+          {
+            "en": "Can you wear this piece of clothing?",
+            "ans": "你能穿这件衣服吗？",
+            "tokens": [
+              "你",
+              "能",
+              "穿",
+              "这件",
+              "衣服",
+              "吗",
+              "？"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L10-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "请问，有杯子吗？",
+            "en": "Excuse me, do you have cups?",
+            "opts": [
+              "有，杯子在这边。",
+              "三块五一斤。",
+              "我想买苹果。"
+            ],
+            "ans": 0,
+            "why": "Answer 有 + where."
+          },
+          {
+            "q": "苹果多少钱一斤？",
+            "en": "How much are apples per jin?",
+            "opts": [
+              "三块五一斤。",
+              "有，杯子在这边。",
+              "不贵，很便宜。"
+            ],
+            "ans": 0,
+            "why": "多少钱 asks the price."
+          },
+          {
+            "q": "这件衣服怎么样？",
+            "en": "How is this piece of clothing?",
+            "opts": [
+              "好看，也不贵。",
+              "有，杯子在这边。",
+              "在学校前边。"
+            ],
+            "ans": 0,
+            "why": "怎么样 asks for an opinion."
+          },
+          {
+            "q": "你想买什么？",
+            "en": "What do you want to buy?",
+            "opts": [
+              "我想买两斤苹果。",
+              "好看，也不贵。",
+              "在这儿呢。"
+            ],
+            "ans": 0,
+            "why": "Answer with 我想买…"
+          },
+          {
+            "q": "这个商店的衣服贵吗？",
+            "en": "Are the clothes at this shop expensive?",
+            "opts": [
+              "不贵，很便宜。",
+              "我想买两斤苹果。",
+              "有，杯子在这边。"
+            ],
+            "ans": 0,
+            "why": "Answer the 吗 question."
+          },
+          {
+            "q": "男孩子能穿这件衣服吗？",
+            "en": "Can boys wear this piece of clothing?",
+            "opts": [
+              "不能，这是女孩子穿的衣服。",
+              "能，五块钱。",
+              "好看，也不贵。"
+            ],
+            "ans": 0,
+            "why": "Answer 能/不能 with a reason."
+          }
+        ]
+      }
+    ]
+  },
+  "11": {
+    "title": "Lesson 11 — 我读大学呢 (I am studying at university)",
+    "label": "Lesson 11",
+    "sections": [
+      {
+        "id": "L11-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "shí hou",
+            "en": "(a point in) time",
+            "ans": "时候"
+          },
+          {
+            "py": "fàn diàn",
+            "en": "restaurant",
+            "ans": "饭店"
+          },
+          {
+            "py": "zhī dào",
+            "en": "know",
+            "ans": "知道"
+          },
+          {
+            "py": "zhèng zài",
+            "en": "in the process of",
+            "ans": "正在"
+          },
+          {
+            "py": "zhǎo",
+            "en": "look for",
+            "ans": "找"
+          },
+          {
+            "py": "kāi chē",
+            "en": "drive (a vehicle)",
+            "ans": "开车"
+          },
+          {
+            "py": "chē",
+            "en": "vehicle",
+            "ans": "车"
+          },
+          {
+            "py": "zài",
+            "en": "(progressive aspect marker)",
+            "ans": "在"
+          },
+          {
+            "py": "dú",
+            "en": "attend school",
+            "ans": "读"
+          },
+          {
+            "py": "dà xué",
+            "en": "university",
+            "ans": "大学"
+          },
+          {
+            "py": "dà xué shēng",
+            "en": "college/university student",
+            "ans": "大学生"
+          },
+          {
+            "py": "xué",
+            "en": "study",
+            "ans": "学"
+          },
+          {
+            "py": "yī",
+            "en": "medicine",
+            "ans": "医"
+          },
+          {
+            "py": "dì di",
+            "en": "younger brother",
+            "ans": "弟弟"
+          },
+          {
+            "py": "qǐ chuáng",
+            "en": "get up",
+            "ans": "起床"
+          },
+          {
+            "py": "shuì jiào",
+            "en": "sleep",
+            "ans": "睡觉"
+          },
+          {
+            "py": "shuì",
+            "en": "sleep",
+            "ans": "睡"
+          },
+          {
+            "py": "nà lǐ",
+            "en": "there",
+            "ans": "那里"
+          },
+          {
+            "py": "nǎ lǐ",
+            "en": "where",
+            "ans": "哪里"
+          },
+          {
+            "py": "zuó tiān",
+            "en": "yesterday",
+            "ans": "昨天"
+          },
+          {
+            "py": "wèn",
+            "en": "ask",
+            "ans": "问"
+          },
+          {
+            "py": "duì",
+            "en": "to",
+            "ans": "对"
+          },
+          {
+            "py": "shuō",
+            "en": "speak",
+            "ans": "说"
+          },
+          {
+            "py": "yào",
+            "en": "want",
+            "ans": "要"
+          },
+          {
+            "py": "xiǎo péng yǒu",
+            "en": "child",
+            "ans": "小朋友"
+          }
+        ]
+      },
+      {
+        "id": "L11-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "wèi, lǐ wén, nǐ shén me shí hou néng dào fàn diàn?",
+            "en": "Hello, Li Wen — when can you get to the restaurant?",
+            "ans": "喂，李文，你什么时候能到饭店？",
+            "alts": [
+              "李文，你什么时候能到饭店？"
+            ]
+          },
+          {
+            "py": "hái bù zhī dào, zhèng zài zhǎo ne.",
+            "en": "I don't know yet — I'm still looking for it.",
+            "ans": "还不知道，正在找呢。",
+            "alts": []
+          },
+          {
+            "py": "jīn tiān nǐ kāi chē ma?",
+            "en": "Are you driving today?",
+            "ans": "今天你开车吗？",
+            "alts": []
+          },
+          {
+            "py": "wǒ méi kāi chē, zuò chē ne.",
+            "en": "I'm not driving — I'm on the bus.",
+            "ans": "我没开车，坐车呢。",
+            "alts": []
+          },
+          {
+            "py": "nǐ hái zài dú dà xué ma?",
+            "en": "Are you still studying at university?",
+            "ans": "你还在读大学吗？",
+            "alts": []
+          },
+          {
+            "py": "wǒ dú dà xué, shì dà xué shēng.",
+            "en": "I'm at university — I'm a college student.",
+            "ans": "我读大学，是大学生。",
+            "alts": [
+              "我读大学呢，是大学生。"
+            ]
+          },
+          {
+            "py": "wǒ xué yī.",
+            "en": "I study medicine.",
+            "ans": "我学医。",
+            "alts": []
+          },
+          {
+            "py": "dì di qǐ chuáng le ma?",
+            "en": "Has your little brother got up?",
+            "ans": "弟弟起床了吗？",
+            "alts": []
+          },
+          {
+            "py": "tā hái zài shuì jiào.",
+            "en": "He is still asleep.",
+            "ans": "他还在睡觉。",
+            "alts": [
+              "他还在睡觉呢。"
+            ]
+          },
+          {
+            "py": "chāo shì zài nà lǐ.",
+            "en": "The supermarket is over there.",
+            "ans": "超市在那里。",
+            "alts": [
+              "超市在那儿。"
+            ]
+          },
+          {
+            "py": "nǐ qù nǎ lǐ?",
+            "en": "Where are you going?",
+            "ans": "你去哪里？",
+            "alts": []
+          },
+          {
+            "py": "nǐ duì tā shuō shén me?",
+            "en": "What did you say to him?",
+            "ans": "你对他说什么？",
+            "alts": []
+          },
+          {
+            "py": "zuó tiān wǒ wèn tā, tā shuō bù zhī dào.",
+            "en": "Yesterday I asked him, and he said he didn't know.",
+            "ans": "昨天我问他，他说不知道。",
+            "alts": []
+          },
+          {
+            "py": "jīn tiān tā yào hé xiǎo péng you wán.",
+            "en": "Today he is going to play with the kids.",
+            "ans": "今天他要和小朋友玩。",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L11-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "时候",
+            "en": "time (when)",
+            "ans": "shí hou"
+          },
+          {
+            "zh": "饭店",
+            "en": "restaurant",
+            "ans": "fàn diàn"
+          },
+          {
+            "zh": "知道",
+            "en": "know",
+            "ans": "zhī dào"
+          },
+          {
+            "zh": "正在",
+            "en": "in the process of",
+            "ans": "zhèng zài"
+          },
+          {
+            "zh": "大学生",
+            "en": "college student",
+            "ans": "dà xué shēng"
+          },
+          {
+            "zh": "起床",
+            "en": "get up",
+            "ans": "qǐ chuáng"
+          },
+          {
+            "zh": "睡觉",
+            "en": "sleep",
+            "ans": "shuì jiào"
+          }
+        ]
+      },
+      {
+        "id": "L11-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "时候",
+          "正在",
+          "找",
+          "开车",
+          "起床",
+          "睡觉",
+          "要",
+          "小朋友"
+        ],
+        "items": [
+          {
+            "s": "你什么___能到饭店？",
+            "en": "When can you get to the restaurant?",
+            "ans": "时候"
+          },
+          {
+            "s": "我___找我的手机。",
+            "en": "I'm looking for my phone right now.",
+            "ans": "正在"
+          },
+          {
+            "s": "你在___什么？",
+            "en": "What are you looking for?",
+            "ans": "找"
+          },
+          {
+            "s": "今天你___吗？",
+            "en": "Are you driving today?",
+            "ans": "开车"
+          },
+          {
+            "s": "弟弟几点___？",
+            "en": "What time does little brother get up?",
+            "ans": "起床"
+          },
+          {
+            "s": "他还在___呢。",
+            "en": "He's still asleep.",
+            "ans": "睡觉"
+          },
+          {
+            "s": "今天他___和小朋友玩。",
+            "en": "Today he's going to play with the kids.",
+            "ans": "要"
+          }
+        ]
+      },
+      {
+        "id": "L11-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "When can you get to the restaurant?",
+            "ans": "你什么时候能到饭店？",
+            "tokens": [
+              "你",
+              "什么时候",
+              "能",
+              "到",
+              "饭店",
+              "？"
+            ]
+          },
+          {
+            "en": "I'm still studying at university.",
+            "ans": "我还在读大学。",
+            "tokens": [
+              "我",
+              "还",
+              "在",
+              "读",
+              "大学",
+              "。"
+            ]
+          },
+          {
+            "en": "My little brother is sleeping.",
+            "ans": "我弟弟正在睡觉。",
+            "tokens": [
+              "我",
+              "弟弟",
+              "正在",
+              "睡觉",
+              "。"
+            ]
+          },
+          {
+            "en": "Where are you going?",
+            "ans": "你去哪里？",
+            "tokens": [
+              "你",
+              "去",
+              "哪里",
+              "？"
+            ]
+          },
+          {
+            "en": "Yesterday I asked the teacher.",
+            "ans": "昨天我问老师。",
+            "tokens": [
+              "昨天",
+              "我",
+              "问",
+              "老师",
+              "。"
+            ]
+          },
+          {
+            "en": "There is a restaurant over there.",
+            "ans": "那里有一家饭店。",
+            "tokens": [
+              "那里",
+              "有",
+              "一家",
+              "饭店",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L11-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "你什么时候能到？",
+            "en": "When can you get there?",
+            "opts": [
+              "下午两点能到。",
+              "我是大学生。",
+              "我在找手机。"
+            ],
+            "ans": 0,
+            "why": "Answer with a time + 能到."
+          },
+          {
+            "q": "你还在读大学吗？",
+            "en": "Are you still studying at university?",
+            "opts": [
+              "对，我是大学生。",
+              "他还在睡觉。",
+              "在饭店后边。"
+            ],
+            "ans": 0,
+            "why": "Answer the 吗 question."
+          },
+          {
+            "q": "你弟弟起床了吗？",
+            "en": "Has your little brother got up?",
+            "opts": [
+              "没起床呢，还在睡觉。",
+              "我是大学生。",
+              "下午两点能到。"
+            ],
+            "ans": 0,
+            "why": "Answer 起床了 or 没起床."
+          },
+          {
+            "q": "你在找什么？",
+            "en": "What are you looking for?",
+            "opts": [
+              "我在找我的手机。",
+              "我是大学生。",
+              "他在睡觉。"
+            ],
+            "ans": 0,
+            "why": "找什么 asks what you're looking for."
+          },
+          {
+            "q": "超市在哪里？",
+            "en": "Where is the supermarket?",
+            "opts": [
+              "在饭店后边。",
+              "没起床呢。",
+              "我学医。"
+            ],
+            "ans": 0,
+            "why": "Answer with 在 + place."
+          },
+          {
+            "q": "他今天要做什么？",
+            "en": "What is he going to do today?",
+            "opts": [
+              "他要和小朋友玩。",
+              "他没开车。",
+              "我学医。"
+            ],
+            "ans": 0,
+            "why": "要 + verb = plans to do something."
+          }
+        ]
+      }
+    ]
+  },
+  "R": {
+    "title": "Review — Lessons 1–8",
+    "label": "Review",
+    "sections": [
+      {
+        "id": "R-pyc",
+        "title": "看汉字选拼音",
+        "instr": "Pick the correct pinyin for each word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "姐姐",
+            "en": "older sister",
+            "opts": [
+              "jiě jie",
+              "jiě jiè",
+              "jiè jie"
+            ],
+            "ans": 0,
+            "why": "jiě jie — 姐 is jiě (3rd tone); the second syllable is neutral (轻声)."
+          },
+          {
+            "q": "超市",
+            "en": "supermarket",
+            "opts": [
+              "chāo shì",
+              "chǎo shì",
+              "chāo shí"
+            ],
+            "ans": 0,
+            "why": "chāo shì — chāo is tone 1, 市 is shì."
+          },
+          {
+            "q": "桌子",
+            "en": "table",
+            "opts": [
+              "zuō zi",
+              "zhuō zi",
+              "zhuō zǐ"
+            ],
+            "ans": 1,
+            "why": "zhuō zi — 桌 is zhuō (zh, not z); 子 is neutral."
+          },
+          {
+            "q": "出租车",
+            "en": "taxi",
+            "opts": [
+              "chū zū chē",
+              "chū zhū cē",
+              "cū zū chē"
+            ],
+            "ans": 0,
+            "why": "chū zū chē — 出 chū, 租 zū, 车 chē."
+          },
+          {
+            "q": "电影院",
+            "en": "cinema",
+            "opts": [
+              "diàn yǐn yuàn",
+              "diān yǐng yuàn",
+              "diàn yǐng yuàn"
+            ],
+            "ans": 2,
+            "why": "diàn yǐng yuàn — 影 is yǐng (with -ng)."
+          },
+          {
+            "q": "病人",
+            "en": "patient",
+            "opts": [
+              "bìng rén",
+              "bìn rén",
+              "bìng rěn"
+            ],
+            "ans": 0,
+            "why": "bìng rén — 病 bìng (-ng), 人 rén."
+          },
+          {
+            "q": "饺子",
+            "en": "jiaozi",
+            "opts": [
+              "jiāo zi",
+              "jiǎo zǐ",
+              "jiǎo zi"
+            ],
+            "ans": 2,
+            "why": "jiǎo zi — 饺 is jiǎo (third tone), 子 is neutral."
+          },
+          {
+            "q": "医院",
+            "en": "hospital",
+            "opts": [
+              "yī yuàn",
+              "yí yuàn",
+              "yī yuán"
+            ],
+            "ans": 0,
+            "why": "yī yuàn — 医 yī (tone 1), 院 yuàn (tone 4)."
+          },
+          {
+            "q": "牛奶",
+            "en": "milk",
+            "opts": [
+              "niú nài",
+              "niú nǎi",
+              "niǔ nǎi"
+            ],
+            "ans": 1,
+            "why": "niú nǎi — 牛 niú (tone 2), 奶 nǎi (tone 3)."
+          },
+          {
+            "q": "面条儿",
+            "en": "noodles",
+            "opts": [
+              "miàn tiāo ér",
+              "miàn tiáor",
+              "miǎn tiáor"
+            ],
+            "ans": 1,
+            "why": "miàn tiáor — 面 miàn (tone 4), 条儿 tiáor."
+          }
+        ]
+      },
+      {
+        "id": "R-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits. Mixed sentences from Lessons 1–8.",
+        "type": "fill",
+        "bank": [
+          "想",
+          "后",
+          "有",
+          "半",
+          "好看",
+          "去",
+          "哪",
+          "她",
+          "好吃",
+          "明天",
+          "坐",
+          "大"
+        ],
+        "items": [
+          {
+            "s": "我___明天去超市买牛奶。",
+            "en": "I want to go to the supermarket tomorrow to buy milk.",
+            "ans": "想"
+          },
+          {
+            "s": "妈妈下班___做饭。",
+            "en": "Mom cooks after getting off work.",
+            "ans": "后"
+          },
+          {
+            "s": "学校前___一个书店。",
+            "en": "There is a bookstore in front of the school.",
+            "ans": "有"
+          },
+          {
+            "s": "我们下午三点___上课。",
+            "en": "We have class at 3:30 in the afternoon.",
+            "ans": "半"
+          },
+          {
+            "s": "这个电影真___。",
+            "en": "This movie is really good.",
+            "ans": "好看"
+          },
+          {
+            "s": "我坐出租车___学校。",
+            "en": "I take a taxi to school.",
+            "ans": "去"
+          },
+          {
+            "s": "你姐姐是___国人？",
+            "en": "Which country is your older sister from?",
+            "ans": "哪"
+          },
+          {
+            "s": "我姐姐在医院工作，___是医生。",
+            "en": "My older sister works at the hospital; she is a doctor.",
+            "ans": "她"
+          },
+          {
+            "s": "这个包子非常___。",
+            "en": "This baozi is very tasty.",
+            "ans": "好吃"
+          },
+          {
+            "s": "我们___去电影院吧。",
+            "en": "Let's go to the cinema tomorrow.",
+            "ans": "明天"
+          }
+        ]
+      },
+      {
+        "id": "R-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "I want to go to the supermarket to buy some milk.",
+            "ans": "我想去超市买些牛奶。",
+            "tokens": [
+              "我",
+              "想",
+              "去",
+              "超市",
+              "买",
+              "些",
+              "牛奶",
+              "。"
+            ]
+          },
+          {
+            "en": "Where does your dad work?",
+            "ans": "你爸爸在哪儿工作？",
+            "tokens": [
+              "你",
+              "爸爸",
+              "在",
+              "哪儿",
+              "工作",
+              "？"
+            ]
+          },
+          {
+            "en": "Let's go see a movie tomorrow afternoon.",
+            "ans": "我们明天下午去看电影吧。",
+            "tokens": [
+              "我们",
+              "明天",
+              "下午",
+              "去",
+              "看",
+              "电影",
+              "吧",
+              "。"
+            ]
+          },
+          {
+            "en": "My older sister really likes this computer.",
+            "ans": "我姐姐非常喜欢这个电脑。",
+            "tokens": [
+              "我",
+              "姐姐",
+              "非常",
+              "喜欢",
+              "这个",
+              "电脑",
+              "。"
+            ]
+          },
+          {
+            "en": "His dad is a doctor too.",
+            "ans": "他爸爸也是医生。",
+            "tokens": [
+              "他",
+              "爸爸",
+              "也",
+              "是",
+              "医生",
+              "。"
+            ]
+          },
+          {
+            "en": "This dish is really tasty.",
+            "ans": "这个菜非常好吃。",
+            "tokens": [
+              "这个",
+              "菜",
+              "非常",
+              "好吃",
+              "。"
+            ]
+          },
+          {
+            "en": "There are four people in his family.",
+            "ans": "他家有四口人。",
+            "tokens": [
+              "他",
+              "家",
+              "有",
+              "四",
+              "口",
+              "人",
+              "。"
+            ]
+          },
+          {
+            "en": "We don't go to school on Sunday.",
+            "ans": "我们星期天不去学校。",
+            "tokens": [
+              "我们",
+              "星期天",
+              "不",
+              "去",
+              "学校",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R-sentence",
+        "title": "看英文写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "wǒ mā ma zài chāo shì gōng zuò.",
+            "en": "My mom works at the supermarket.",
+            "ans": "我妈妈在超市工作。",
+            "alts": [
+              "我的妈妈在超市工作。",
+              "我妈妈在超市上班。"
+            ]
+          },
+          {
+            "py": "xīng qī tiān wǒ bà ba zuò fàn.",
+            "en": "My dad cooks on Sundays.",
+            "ans": "星期天我爸爸做饭。",
+            "alts": [
+              "我爸爸星期天做饭。"
+            ]
+          },
+          {
+            "py": "wǒ men xià wǔ sān diǎn bàn xià kè.",
+            "en": "We finish class at 3:30 in the afternoon.",
+            "ans": "我们下午三点半下课。",
+            "alts": [
+              "我们下午三点半下课！",
+              "下午三点半我们下课。"
+            ]
+          },
+          {
+            "py": "wǒ jiě jie míng tiān qù yī yuàn.",
+            "en": "My older sister is going to the hospital tomorrow.",
+            "ans": "我姐姐明天去医院。",
+            "alts": [
+              "明天我姐姐去医院。",
+              "明天姐姐去医院。"
+            ]
+          },
+          {
+            "py": "wǒ xiǎng mǎi xiē bāo zi.",
+            "en": "I want to buy some baozi.",
+            "ans": "我想买些包子。",
+            "alts": [
+              "我想买一些包子。"
+            ]
+          },
+          {
+            "py": "nǐ de diàn nǎo zhēn hǎo kàn!",
+            "en": "Your computer is really nice-looking!",
+            "ans": "你的电脑真好看！",
+            "alts": []
+          },
+          {
+            "py": "wǒ jīn nián èr shí suì.",
+            "en": "I am twenty years old this year.",
+            "ans": "我今年二十岁。",
+            "alts": [
+              "我今年20岁。",
+              "我今年二十。",
+              "今年我二十岁。"
+            ]
+          },
+          {
+            "py": "shū diàn lǐ yǒu hěn duō rén.",
+            "en": "There are many people in the bookstore.",
+            "ans": "书店里有很多人。",
+            "alts": [
+              "书店里有很多人！"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "R2": {
+    "title": "Review 2 — Lessons 1–11",
+    "label": "Review 2",
+    "sections": [
+      {
+        "id": "R2-pyc",
+        "title": "看汉字选拼音",
+        "instr": "Pick the correct pinyin for each word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "椅子",
+            "en": "chair",
+            "opts": [
+              "yǐ zi",
+              "yī zi",
+              "yǐ zǐ"
+            ],
+            "ans": 0,
+            "why": "yǐ zi — 椅 is yǐ (3rd tone), 子 is neutral."
+          },
+          {
+            "q": "苹果",
+            "en": "apple",
+            "opts": [
+              "píng guō",
+              "píng guǒ",
+              "pín guǒ"
+            ],
+            "ans": 1,
+            "why": "píng guǒ — 苹 píng, 果 guǒ (3rd tone)."
+          },
+          {
+            "q": "售货员",
+            "en": "shop assistant",
+            "opts": [
+              "shòu huò yuán",
+              "shōu huò yuán",
+              "shòu huò yán"
+            ],
+            "ans": 0,
+            "why": "shòu huò yuán — 售 shòu (4th tone)."
+          },
+          {
+            "q": "大学生",
+            "en": "college student",
+            "opts": [
+              "dà xué shèn",
+              "dà xué shēng",
+              "dà xüé shēng"
+            ],
+            "ans": 1,
+            "why": "dà xué shēng — 生 shēng with -ng."
+          },
+          {
+            "q": "起床",
+            "en": "get up",
+            "opts": [
+              "qǐ chuáng",
+              "qí chuáng",
+              "qǐ chuāng"
+            ],
+            "ans": 0,
+            "why": "qǐ chuáng — 起 qǐ (3rd tone), 床 chuáng."
+          },
+          {
+            "q": "便宜",
+            "en": "cheap",
+            "opts": [
+              "biàn yi",
+              "pián yi",
+              "pián yì"
+            ],
+            "ans": 1,
+            "why": "pián yi — 便 is read pián here, 宜 is neutral."
+          },
+          {
+            "q": "睡觉",
+            "en": "sleep",
+            "opts": [
+              "shuì jiào",
+              "shuì jiāo",
+              "shuǐ jiào"
+            ],
+            "ans": 0,
+            "why": "shuì jiào — 睡 shuì (4th tone)."
+          },
+          {
+            "q": "唱歌",
+            "en": "sing",
+            "opts": [
+              "cāng gē",
+              "chàng gē",
+              "chàng gě"
+            ],
+            "ans": 1,
+            "why": "chàng gē — 唱 chàng, 歌 gē."
+          },
+          {
+            "q": "朋友",
+            "en": "friend",
+            "opts": [
+              "péng you",
+              "péng yǒu",
+              "pén you"
+            ],
+            "ans": 0,
+            "why": "péng you — 友 is neutral here."
+          },
+          {
+            "q": "正在",
+            "en": "in the process of",
+            "opts": [
+              "zhèn zài",
+              "zhèng zài",
+              "zhèng zhài"
+            ],
+            "ans": 1,
+            "why": "zhèng zài — 正 zhèng with -ng."
+          }
+        ]
+      },
+      {
+        "id": "R2-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "有",
+          "本",
+          "个",
+          "钱",
+          "块",
+          "在",
+          "睡觉",
+          "到",
+          "和",
+          "正在",
+          "穿",
+          "贵"
+        ],
+        "items": [
+          {
+            "s": "学校前边___一家电影院。",
+            "en": "There is a cinema in front of the school.",
+            "ans": "有"
+          },
+          {
+            "s": "我在书店买了两___中文书。",
+            "en": "I bought two Chinese books at the bookstore.",
+            "ans": "本"
+          },
+          {
+            "s": "那___电影好看吗？",
+            "en": "Is that movie good?",
+            "ans": "个"
+          },
+          {
+            "s": "这件衣服多少___？",
+            "en": "How much is this piece of clothing?",
+            "ans": "钱"
+          },
+          {
+            "s": "苹果三___五一斤。",
+            "en": "Apples are three yuan fifty a jin.",
+            "ans": "块"
+          },
+          {
+            "s": "我们___饭店见吧。",
+            "en": "Let's meet at the restaurant.",
+            "ans": "在"
+          },
+          {
+            "s": "弟弟还在___呢。",
+            "en": "Little brother is still asleep.",
+            "ans": "睡觉"
+          },
+          {
+            "s": "你什么时候能___饭店？",
+            "en": "When can you get to the restaurant?",
+            "ans": "到"
+          },
+          {
+            "s": "我___朋友去书店。",
+            "en": "I go to the bookstore with my friend.",
+            "ans": "和"
+          },
+          {
+            "s": "他___看电视呢。",
+            "en": "He is watching TV right now.",
+            "ans": "正在"
+          }
+        ]
+      },
+      {
+        "id": "R2-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "I'm reading on the chair.",
+            "ans": "我在椅子上看书。",
+            "tokens": [
+              "我",
+              "在",
+              "椅子",
+              "上",
+              "看书",
+              "。"
+            ]
+          },
+          {
+            "en": "The clothes at this shop are really cheap.",
+            "ans": "这家商店的衣服真便宜。",
+            "tokens": [
+              "这家",
+              "商店",
+              "的",
+              "衣服",
+              "真",
+              "便宜",
+              "。"
+            ]
+          },
+          {
+            "en": "How much is this fruit?",
+            "ans": "这些水果多少钱？",
+            "tokens": [
+              "这些",
+              "水果",
+              "多少钱",
+              "？"
+            ]
+          },
+          {
+            "en": "What do you want to buy?",
+            "ans": "你想买些什么？",
+            "tokens": [
+              "你",
+              "想",
+              "买",
+              "些",
+              "什么",
+              "？"
+            ]
+          },
+          {
+            "en": "Little brother is sleeping in the room.",
+            "ans": "弟弟正在房间里睡觉。",
+            "tokens": [
+              "弟弟",
+              "正在",
+              "房间",
+              "里",
+              "睡觉",
+              "。"
+            ]
+          },
+          {
+            "en": "I went to eat jiaozi with friends yesterday.",
+            "ans": "我昨天和朋友去吃饺子。",
+            "tokens": [
+              "我",
+              "昨天",
+              "和",
+              "朋友",
+              "去",
+              "吃",
+              "饺子",
+              "。"
+            ]
+          },
+          {
+            "en": "Let's go play outside on Saturday.",
+            "ans": "星期六我们去外边玩吧。",
+            "tokens": [
+              "星期六",
+              "我们",
+              "去",
+              "外边",
+              "玩",
+              "吧",
+              "。"
+            ]
+          },
+          {
+            "en": "The kids want to play with the little dog.",
+            "ans": "小朋友要和小狗玩。",
+            "tokens": [
+              "小朋友",
+              "要",
+              "和",
+              "小狗",
+              "玩",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R2-sentence",
+        "title": "看英文写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "wǒ zài shū diàn mǎi le liǎng běn shū.",
+            "en": "I bought two books at the bookstore.",
+            "ans": "我在书店买了两本书。",
+            "alts": [
+              "我在书店买了两本中文书。"
+            ]
+          },
+          {
+            "py": "zhuō zi shàng de bēi zi shì bà ba de.",
+            "en": "The cup on the table is Dad's.",
+            "ans": "桌子上的杯子是爸爸的。",
+            "alts": []
+          },
+          {
+            "py": "zhè jiàn yī fu hěn pián yi, wǒ xiǎng mǎi yí jiàn.",
+            "en": "This piece of clothing is very cheap — I want to buy one.",
+            "ans": "这件衣服很便宜，我想买一件。",
+            "alts": []
+          },
+          {
+            "py": "fàn diàn qián bian yǒu yí gè chāo shì.",
+            "en": "There is a supermarket in front of the restaurant.",
+            "ans": "饭店前边有一个超市。",
+            "alts": []
+          },
+          {
+            "py": "nǐ jīn tiān jǐ diǎn qǐ chuáng?",
+            "en": "What time did you get up today?",
+            "ans": "你今天几点起床？",
+            "alts": []
+          },
+          {
+            "py": "wǒ zhèng zài chī wǎn fàn ne.",
+            "en": "I'm having dinner right now.",
+            "ans": "我正在吃晚饭呢。",
+            "alts": []
+          },
+          {
+            "py": "nǐ men xué xiào yǒu duō shao gè dà xué shēng?",
+            "en": "How many college students are at your school?",
+            "ans": "你们学校有多少个大学生？",
+            "alts": []
+          },
+          {
+            "py": "wǒ yào mǎi yì xiē shuǐ guǒ.",
+            "en": "I want to buy some fruit.",
+            "ans": "我要买一些水果。",
+            "alts": [
+              "我要买些水果。"
+            ]
+          },
+          {
+            "py": "zuó tiān nǐ shén me shí hou huí jiā?",
+            "en": "What time did you get home yesterday?",
+            "ans": "昨天你什么时候回家？",
+            "alts": []
+          },
+          {
+            "py": "nǐ jiě jie xué shén me?",
+            "en": "What does your older sister study?",
+            "ans": "你姐姐学什么？",
+            "alts": []
+          }
+        ]
+      }
+    ]
+  }
+};
+
+const KEY = "hsk1-drills-v1";
+try { history.scrollRestoration = "manual"; } catch(e){}
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e) { saved = {}; }
+let current = 2;
+
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e){} }
+function el(tag, cls, text){ const n=document.createElement(tag); if(cls) n.className=cls; if(text!=null) n.textContent=text; return n; }
+function esc(s){ return s; }
+
+/* ---------- pinyin helpers ---------- */
+const MARKS = { a:["ā","á","ǎ","à"], e:["ē","é","ě","è"], i:["ī","í","ǐ","ì"], o:["ō","ó","ǒ","ò"], u:["ū","ú","ǔ","ù"], "ü":["ǖ","ǘ","ǚ","ǜ"] };
+
+function toneOne(tok){
+  const m = tok.match(/^([a-zü]+)([0-5])$/);
+  if(!m) return tok;
+  const syl = m[1], tone = parseInt(m[2],10);
+  if(tone === 0 || tone === 5) return syl;
+  let idx = -1;
+  if(syl.includes("a")) idx = syl.indexOf("a");
+  else if(syl.includes("o")) idx = syl.indexOf("o");
+  else if(syl.includes("e")) idx = syl.indexOf("e");
+  else if(syl.includes("iu")) idx = syl.indexOf("u");
+  else if(syl.includes("ui")) idx = syl.indexOf("i");
+  else if(syl.includes("ü")) idx = syl.indexOf("ü");
+  else { for(let i=syl.length-1;i>=0;i--){ if("iuü".includes(syl[i])){ idx=i; break; } } }
+  if(idx < 0 || !MARKS[syl[idx]]) return syl;
+  return syl.slice(0,idx) + MARKS[syl[idx]][tone-1] + syl.slice(idx+1);
+}
+function numToPinyin(input){
+  let s = input.trim().toLowerCase().replace(/u:/g,"ü").replace(/v/g,"ü").replace(/[\u2019']/g," ");
+  if(!/[0-5]/.test(s)) return s;
+  const toks = [];
+  let cur = "";
+  for(const ch of s){
+    if(ch === " " || ch === "'"){ if(cur){ toks.push(cur); cur=""; } continue; }
+    cur += ch;
+    if(/[0-5]/.test(ch)){ toks.push(cur); cur=""; }
+  }
+  if(cur) toks.push(cur);
+  return toks.map(toneOne).join(" ");
+}
+function normPy(s){ return s.toLowerCase().replace(/[\u2019']/g," ").replace(/[.,!?;:。，？！；：]/g," ").replace(/\s+/g," ").trim(); }
+function basePy(s){ return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ü/g,"u").replace(/v/g,"u").replace(/\s+/g,""); }
+function checkPinyin(user, ans){
+  const u = normPy(numToPinyin(user)), a = normPy(ans);
+  if(u === a) return "ok";
+  if(user.toLowerCase().includes("ü") === false && /[ǖǘǚǜ]/.test(a) && u === a) return "ok";
+  if(basePy(numToPinyin(user)) === basePy(ans)) return "tones";
+  return "wrong";
+}
+
+/* ---------- rendering ---------- */
+function keyOf(sec, i){ return sec.id + ":" + i; }
+
+function renderTabs(){
+  const t = document.getElementById("tabs");
+  t.innerHTML = "";
+  [1,2,3,4,5,6,7,8,9,10,11,"R","R2"].forEach(n => {
+    const b = el("button", n === current ? "active" : "", DATA[n].title);
+    b.onclick = () => { current = n; renderAll(); window.scrollTo(0, 0); };
+    t.appendChild(b);
+  });
+}
+
+function renderAll(){
+  renderTabs();
+  const app = document.getElementById("app");
+  app.innerHTML = "";
+  const lesson = DATA[current];
+  lesson.sections.forEach(sec => app.appendChild(renderSection(sec)));
+  updateOverall();
+}
+
+function renderSection(sec){
+  const card = el("section","card");
+  const h = el("h2", null, sec.title);
+  const score = el("span","score");
+  h.appendChild(score);
+  card.appendChild(h);
+  card.appendChild(el("p","instr", sec.instr));
+  const body = el("div");
+  sec.items.forEach((item, i) => body.appendChild(renderItem(sec, item, i)));
+  card.appendChild(body);
+  const refresh = () => {
+    let ok=0, done=0;
+    sec.items.forEach((_,i)=>{ const v=saved[keyOf(sec,i)]; if(v) done++; if(v===true) ok++; });
+    score.textContent = ok + " / " + sec.items.length + " correct";
+  };
+  body._refresh = refresh;
+  refresh();
+  card.refreshScore = refresh;
+  return card;
+}
+
+function renderItem(sec, item, i){
+  const key = keyOf(sec, i);
+  const wrap = el("div","item");
+  wrap.dataset.key = key;
+
+  const fb = el("div","fb");
+
+  const finish = (ok, msg, cls) => {
+    saved[key] = ok; save();
+    wrap.classList.toggle("done-ok", ok === true);
+    wrap.classList.toggle("done-bad", ok === false);
+    fb.className = "fb " + (cls || (ok ? "ok" : "bad"));
+    fb.textContent = msg;
+    const card = wrap.closest("section");
+    if(card && card.refreshScore) card.refreshScore();
+    updateOverall();
+  };
+
+  if(sec.type === "sentence"){
+    const p = el("div","prompt");
+    p.appendChild(el("span","zh","\u201c" + item.en + "\u201d"));
+    wrap.appendChild(p);
+    const hintRow = el("div","row");
+    const hintLink = el("a","reveal","show pinyin hint");
+    const hintSpan = el("span","py sent", item.py);
+    hintSpan.style.display = "none";
+    hintLink.onclick = () => {
+      const hidden = hintSpan.style.display === "none";
+      hintSpan.style.display = hidden ? "" : "none";
+      hintLink.textContent = hidden ? "hide pinyin hint" : "show pinyin hint";
+    };
+    hintRow.appendChild(hintLink); hintRow.appendChild(hintSpan);
+    wrap.appendChild(hintRow);
+    const row = el("div","row");
+    const inp = el("input","wide"); inp.type = "text"; inp.autocomplete="off"; inp.autocapitalize="off"; inp.spellcheck=false;
+    inp.setAttribute("lang","zh-Hans");
+    inp.placeholder = "type the whole sentence in \u6c49\u5b57\u2026";
+    const btn = el("button","chk","Check");
+    const rev = el("a","reveal","show answer");
+    const clean = s => s.replace(/[\s\uff0c\u3002\uff1f\uff01\u3001,.?!;\uff1b:\uff1a\uff02'\u201c\u201d\u2018\u2019]/g,"");
+    const doCheck = () => {
+      if(!clean(inp.value)) return;
+      const ok = [item.ans].concat(item.alts || []).some(a => clean(a) === clean(inp.value));
+      if(ok) finish(true, "\u2713 " + item.ans);
+      else finish(false, "\u2717 Not quite. Answer: " + item.ans);
+    };
+    btn.onclick = doCheck;
+    inp.addEventListener("keydown", e => { if(e.key === "Enter") doCheck(); });
+    rev.onclick = () => { fb.className = "fb warn"; fb.textContent = "Answer: " + item.ans; };
+    row.appendChild(inp); row.appendChild(btn); row.appendChild(rev);
+    wrap.appendChild(row); wrap.appendChild(fb);
+    return wrap;
+  }
+
+  if(sec.type === "hanzi" || sec.type === "pinyin"){
+    const p = el("div","prompt");
+    if(sec.type === "hanzi"){
+      p.appendChild(el("span","py", item.py));
+      p.appendChild(el("span","en","— " + item.en));
+    } else {
+      p.appendChild(el("span","zh", item.zh));
+      p.appendChild(el("span","en","— " + item.en));
+    }
+    wrap.appendChild(p);
+    const row = el("div","row");
+    const inp = el("input"); inp.type = "text"; inp.autocomplete="off"; inp.autocapitalize="off"; inp.spellcheck=false;
+    inp.setAttribute("lang", sec.type === "hanzi" ? "zh-Hans" : "en");
+    inp.placeholder = sec.type === "hanzi" ? "type 汉字…" : "e.g. nǐ hǎo or ni3hao3";
+    const btn = el("button","chk","Check");
+    const rev = el("a","reveal","show answer");
+    const doCheck = () => {
+      const v = inp.value.trim(); if(!v) return;
+      if(v === item.ans || v.replace(/\s+/g,"") === item.ans.replace(/\s+/g,"")){
+        finish(true, "✓ 对了 — " + item.ans);
+      } else if(sec.type === "pinyin"){
+        const r = checkPinyin(v, item.ans);
+        if(r === "ok") finish(true, "✓ 对了 — " + item.ans);
+        else if(r === "tones") finish(false, "Almost — letters are right, check the tones: " + item.ans, "warn");
+        else finish(false, "✗ Not quite. Answer: " + item.ans);
+      } else {
+        finish(false, "✗ Not quite. Answer: " + item.ans);
+      }
+    };
+    btn.onclick = doCheck;
+    inp.addEventListener("keydown", e => { if(e.key === "Enter") doCheck(); });
+    rev.onclick = () => { fb.className = "fb warn"; fb.textContent = "Answer: " + item.ans; };
+    row.appendChild(inp); row.appendChild(btn); row.appendChild(rev);
+    wrap.appendChild(row); wrap.appendChild(fb);
+    return wrap;
+  }
+
+  if(sec.type === "fill"){
+    const p = el("div","prompt");
+    p.appendChild(el("span","zh", item.s));
+    p.appendChild(el("span","en","— " + item.en));
+    wrap.appendChild(p);
+    const row = el("div","row");
+    const sel = el("select");
+    const ph = document.createElement("option"); ph.value=""; ph.textContent="choose…"; sel.appendChild(ph);
+    sec.bank.slice().sort(()=>Math.random()-0.5).forEach(w => {
+      const o = document.createElement("option"); o.value=w; o.textContent=w; sel.appendChild(o);
+    });
+    const btn = el("button","chk","Check");
+    const doCheck = () => {
+      if(!sel.value) return;
+      if(sel.value === item.ans) finish(true, "✓ 对了 — " + item.s.replace("___", item.ans));
+      else if((item.alts || []).indexOf(sel.value) >= 0) finish(true, "✓ 对了 — " + item.s.replace("___", sel.value) + " works too (the key answer is " + item.ans + ").");
+      else finish(false, "✗ Not quite. Answer: " + item.ans + " → " + item.s.replace("___", item.ans));
+    };
+    btn.onclick = doCheck;
+    sel.addEventListener("change", doCheck);
+    row.appendChild(sel); row.appendChild(btn);
+    wrap.appendChild(row); wrap.appendChild(fb);
+    return wrap;
+  }
+
+  if(sec.type === "order"){
+    const p = el("div","prompt");
+    p.appendChild(el("span","en","“" + item.en + "”"));
+    wrap.appendChild(p);
+    const ansBox = el("div","ansbox");
+    const bank = el("div","row");
+    const chosen = [];
+    const tiles = item.tokens.map((t, ti) => ({ t, ti }));
+    const shuffled = tiles.slice().sort(()=>Math.random()-0.5);
+    function redraw(){
+      ansBox.innerHTML = "";
+      chosen.forEach((c, ci) => {
+        const b = el("button","tile", c.t);
+        b.onclick = () => { chosen.splice(ci,1); redraw(); };
+        ansBox.appendChild(b);
+      });
+      bank.innerHTML = "";
+      shuffled.forEach(s => {
+        const used = chosen.some(c => c.ti === s.ti);
+        const b = el("button", "tile" + (used ? " used" : ""), s.t);
+        b.onclick = () => { if(chosen.length < item.tokens.length){ chosen.push(s); redraw(); } };
+        bank.appendChild(b);
+      });
+    }
+    redraw();
+    const row = el("div","row");
+    const btn = el("button","chk","Check");
+    btn.onclick = () => {
+      const attempt = chosen.map(c => c.t).join("");
+      if(attempt === item.ans) finish(true, "✓ " + item.ans);
+      else finish(false, "✗ Not quite. Correct: " + item.ans);
+    };
+    row.appendChild(btn);
+    wrap.appendChild(ansBox); wrap.appendChild(bank); wrap.appendChild(row); wrap.appendChild(fb);
+    return wrap;
+  }
+
+  if(sec.type === "choice"){
+    const p = el("div","prompt");
+    p.appendChild(el("span","zh", item.q));
+    p.appendChild(el("span","en","— " + item.en));
+    wrap.appendChild(p);
+    const opts = el("div","opts");
+    item.opts.forEach((o, oi) => {
+      const b = el("button","opt", o);
+      b.onclick = () => {
+        opts.querySelectorAll(".opt").forEach(x => x.classList.remove("right","wrong"));
+        if(oi === item.ans){ b.classList.add("right"); finish(true, "✓ 对了 — " + item.why); }
+        else { b.classList.add("wrong"); opts.children[item.ans].classList.add("right"); finish(false, "✗ " + item.why); }
+      };
+      opts.appendChild(b);
+    });
+    wrap.appendChild(opts); wrap.appendChild(fb);
+    return wrap;
+  }
+  return wrap;
+}
+
+function updateOverall(){
+  let total = 0, ok = 0, done = 0;
+  DATA[current].sections.forEach(sec => sec.items.forEach((_, i) => {
+    total++; const v = saved[keyOf(sec, i)]; if(v !== undefined) done++; if(v === true) ok++;
+  }));
+  document.getElementById("overall").textContent = (DATA[current].label || ("Lesson " + current)) + ": " + ok + " / " + total + " correct · " + done + " attempted";
+}
+
+document.getElementById("reset").onclick = () => {
+  if(!confirm("Clear all saved answers for every lesson?")) return;
+  saved = {}; save(); renderAll();
+};
+
+renderAll();
+</script>
+</body>
+</html>
