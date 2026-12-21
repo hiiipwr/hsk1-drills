@@ -357,22 +357,22 @@ const DATA = {
             "q": "你好！",
             "en": "Hello!  (What do you say back?)",
             "opts": [
-              "你好！",
+              "再见！",
               "谢谢！",
-              "再见！"
+              "你好！"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Greet back the same way."
           },
           {
             "q": "谢谢你！",
             "en": "Thank you!  (How do you reply?)",
             "opts": [
-              "不客气。",
               "再见。",
+              "不客气。",
               "您好。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "不客气 is the standard reply to thanks."
           },
           {
@@ -380,8 +380,8 @@ const DATA = {
             "en": "Goodbye!",
             "opts": [
               "再见！",
-              "你好！",
-              "谢谢！"
+              "谢谢！",
+              "你好！"
             ],
             "ans": 0,
             "why": "Say goodbye back."
@@ -390,11 +390,11 @@ const DATA = {
             "q": "同学们好！",
             "en": "Hello, students!  (You're a student.)",
             "opts": [
+              "不客气。",
               "老师好！",
-              "谢谢！",
-              "不客气。"
+              "谢谢！"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Address the teacher with 老师好."
           },
           {
@@ -729,33 +729,33 @@ const DATA = {
             "q": "请问，你叫什么名字？",
             "en": "Excuse me, what's your name?",
             "opts": [
-              "我叫白家月。",
+              "谢谢！",
               "我很好。",
-              "谢谢！"
+              "我叫白家月。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "我叫… is how you give your name."
           },
           {
             "q": "对不起！",
             "en": "Sorry!",
             "opts": [
+              "请问。",
               "没关系。",
-              "再见！",
-              "请问。"
+              "再见！"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "The standard reply to an apology is 没关系。"
           },
           {
             "q": "很高兴认识你。",
             "en": "Very glad to meet you.",
             "opts": [
-              "认识你我也很高兴。",
+              "我不是老师。",
               "我叫李文。",
-              "我不是老师。"
+              "认识你我也很高兴。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Echo it back with 也 (also)."
           },
           {
@@ -763,8 +763,8 @@ const DATA = {
             "en": "Hello! My name is Li Wen.",
             "opts": [
               "你好！我叫白家月。",
-              "对不起！",
-              "没关系。"
+              "没关系。",
+              "对不起！"
             ],
             "ans": 0,
             "why": "Greet back, then give your own name."
@@ -773,11 +773,11 @@ const DATA = {
             "q": "谢谢！",
             "en": "Thank you!",
             "opts": [
-              "不客气。",
               "对不起。",
+              "不客气。",
               "我叫李文。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "The standard reply to thanks is 不客气。"
           }
         ]
@@ -1135,22 +1135,22 @@ const DATA = {
             "q": "你女朋友是哪国人？",
             "en": "Which country is your girlfriend from?",
             "opts": [
+              "这是谁？",
               "她也是泰国人。",
-              "她很忙。",
-              "这是谁？"
+              "她很忙。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Answer with a country + 人."
           },
           {
             "q": "喂，一飞！",
             "en": "Hey, Yifei! (on the phone)",
             "opts": [
-              "姐姐！",
               "对不起！",
-              "没关系。"
+              "没关系。",
+              "姐姐！"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "喂 opens a phone call; reply by addressing the caller."
           },
           {
@@ -1168,22 +1168,22 @@ const DATA = {
             "q": "你是哪国人？",
             "en": "Which country are you from?",
             "opts": [
-              "我是中国人。",
               "我是学生。",
+              "我是中国人。",
               "很高兴认识你。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "哪国人 asks for a nationality."
           },
           {
             "q": "你姐姐工作忙吗？",
             "en": "Is your older sister busy at work?",
             "opts": [
-              "不太忙。",
               "我叫李文。",
-              "这是谁？"
+              "这是谁？",
+              "不太忙。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "不太忙 = not too busy."
           }
         ]
@@ -1547,11 +1547,11 @@ const DATA = {
             "q": "你家有几口人？",
             "en": "How many people are in your family?",
             "opts": [
+              "我有一个哥哥。",
               "我家有四口人。",
-              "我今年二十岁。",
-              "我有一个哥哥。"
+              "我今年二十岁。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Answer with a number + 口人."
           },
           {
@@ -1569,33 +1569,33 @@ const DATA = {
             "q": "你有哥哥吗？",
             "en": "Do you have an older brother?",
             "opts": [
-              "我有一个哥哥。",
+              "她是我妹妹。",
               "我今年二十岁。",
-              "她是我妹妹。"
+              "我有一个哥哥。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer 有… or 没有."
           },
           {
             "q": "你妹妹几岁？",
             "en": "How old is your younger sister?",
             "opts": [
-              "她今年五岁。",
               "我有两个孩子。",
+              "她今年五岁。",
               "我没有妹妹。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "几岁 asks a child's age."
           },
           {
             "q": "你妈妈是老师吗？",
             "en": "Is your mom a teacher?",
             "opts": [
-              "是，她是老师。",
+              "我家有四口人。",
               "我有一个妹妹。",
-              "我家有四口人。"
+              "是，她是老师。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer the 吗 question with 是/不是."
           }
         ]
@@ -1984,11 +1984,11 @@ const DATA = {
             "q": "今天几号？",
             "en": "What's the date today?",
             "opts": [
-              "今天5月1号。",
               "今天星期二。",
-              "今天我休息。"
+              "今天我休息。",
+              "今天5月1号。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "几号 asks the date."
           },
           {
@@ -2006,33 +2006,33 @@ const DATA = {
             "q": "你会做饭吗？",
             "en": "Do you know how to cook?",
             "opts": [
-              "我会做面条儿。",
               "我喜欢电脑。",
+              "我会做面条儿。",
               "今天我休息。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Answer with 会 + a dish."
           },
           {
             "q": "你喜欢这个电脑吗？",
             "en": "Do you like this computer?",
             "opts": [
-              "我很喜欢。",
               "今天星期日。",
-              "我明天休息。"
+              "我明天休息。",
+              "我很喜欢。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "回答喜欢或不喜欢."
           },
           {
             "q": "今天你休息吗？",
             "en": "Are you off today?",
             "opts": [
-              "对，今天我休息。",
               "今天5月1号。",
+              "对，今天我休息。",
               "我会做饺子。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Answer the 吗 question."
           }
         ]
@@ -2398,8 +2398,8 @@ const DATA = {
             "en": "Where do you want to go tomorrow?",
             "opts": [
               "我想去超市。",
-              "我坐出租车去。",
-              "我非常好吃。"
+              "我非常好吃。",
+              "我坐出租车去。"
             ],
             "ans": 0,
             "why": "Answer with 我想去…"
@@ -2408,11 +2408,11 @@ const DATA = {
             "q": "你怎么去超市？",
             "en": "How do you get to the supermarket?",
             "opts": [
+              "我想去。",
               "我坐出租车去。",
-              "我想买牛奶。",
-              "我想去。"
+              "我想买牛奶。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "怎么 asks the method."
           },
           {
@@ -2430,11 +2430,11 @@ const DATA = {
             "q": "那边的包子好吃吗？",
             "en": "Are the baozi over there tasty?",
             "opts": [
-              "非常好吃。",
               "我想去超市。",
-              "明天。"
+              "明天。",
+              "非常好吃。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer the 吗 question."
           },
           {
@@ -2882,33 +2882,33 @@ const DATA = {
             "q": "你几点下班？",
             "en": "What time do you get off work?",
             "opts": [
-              "我下午五点下班。",
+              "我们去看电影吧。",
               "我在医院呢。",
-              "我们去看电影吧。"
+              "我下午五点下班。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer with a time + 下班."
           },
           {
             "q": "我们去看电影吧！",
             "en": "Let's go see a movie!",
             "opts": [
+              "我在家呢。",
               "好，我们去吧！",
-              "现在八点。",
-              "我在家呢。"
+              "现在八点。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Accept the suggestion with 好…吧."
           },
           {
             "q": "你上午有课吗？",
             "en": "Do you have class in the morning?",
             "opts": [
-              "有，我八点上课。",
+              "我们去吧！",
               "我在电影院呢。",
-              "我们去吧！"
+              "有，我八点上课。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer the 吗 question with 有/没有."
           },
           {
@@ -2916,8 +2916,8 @@ const DATA = {
             "en": "Where are you right now?",
             "opts": [
               "我在电影院呢。",
-              "我下午五点下班。",
-              "现在八点半。"
+              "现在八点半。",
+              "我下午五点下班。"
             ],
             "ans": 0,
             "why": "Answer with 在 + place + 呢."
@@ -3301,8 +3301,8 @@ const DATA = {
             "en": "Where is the kitten?",
             "opts": [
               "在桌子下。",
-              "在学校。",
-              "我很喜欢。"
+              "我很喜欢。",
+              "在学校。"
             ],
             "ans": 0,
             "why": "Answer with a position word: 上/下/里/外/前."
@@ -3311,22 +3311,22 @@ const DATA = {
             "q": "你爸爸在哪儿工作？",
             "en": "Where does your dad work?",
             "opts": [
+              "他是一名病人。",
               "他在医院工作。",
-              "他在桌子上。",
-              "他是一名病人。"
+              "他在桌子上。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Answer with 在 + place + 工作."
           },
           {
             "q": "下午两点你能到吗？",
             "en": "Can you arrive at 2 pm?",
             "opts": [
-              "能，我能到。",
+              "小猫在房间里。",
               "我在学校吃饭。",
-              "小猫在房间里。"
+              "能，我能到。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer with 能/不能."
           },
           {
@@ -3334,8 +3334,8 @@ const DATA = {
             "en": "Where do you have lunch?",
             "opts": [
               "我在学校吃午饭。",
-              "我坐出租车去。",
-              "我下午两点到。"
+              "我下午两点到。",
+              "我坐出租车去。"
             ],
             "ans": 0,
             "why": "Answer with 在 + place + verb."
@@ -3344,11 +3344,11 @@ const DATA = {
             "q": "你看见她的手机了吗？",
             "en": "Did you see her phone?",
             "opts": [
-              "没看见。",
+              "很漂亮。",
               "在书店。",
-              "很漂亮。"
+              "没看见。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer 看见了 or 没看见."
           }
         ]
@@ -3483,6 +3483,206 @@ const DATA = {
         ]
       },
       {
+        "id": "L9-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "前边",
+            "en": "qián bian",
+            "opts": [
+              "inside",
+              "behind",
+              "in front / the front part",
+              "outside"
+            ],
+            "ans": 2,
+            "why": "qián bian — in front / the front part"
+          },
+          {
+            "q": "外边",
+            "en": "wài bian",
+            "opts": [
+              "here",
+              "in front",
+              "inside",
+              "outside"
+            ],
+            "ans": 3,
+            "why": "wài bian — outside"
+          },
+          {
+            "q": "椅子",
+            "en": "yǐ zi",
+            "opts": [
+              "table",
+              "book",
+              "chair",
+              "cup"
+            ],
+            "ans": 2,
+            "why": "yǐ zi — chair"
+          },
+          {
+            "q": "书",
+            "en": "shū",
+            "opts": [
+              "song",
+              "book",
+              "chair",
+              "money"
+            ],
+            "ans": 1,
+            "why": "shū — book"
+          },
+          {
+            "q": "白天",
+            "en": "bái tiān",
+            "opts": [
+              "night",
+              "yesterday",
+              "morning",
+              "daytime"
+            ],
+            "ans": 3,
+            "why": "bái tiān — daytime"
+          },
+          {
+            "q": "读书",
+            "en": "dú shū",
+            "opts": [
+              "to watch TV",
+              "to play",
+              "to read (a book)",
+              "to sing"
+            ],
+            "ans": 2,
+            "why": "dú shū — to read (a book)"
+          },
+          {
+            "q": "朋友",
+            "en": "péng you",
+            "opts": [
+              "family",
+              "friend",
+              "teacher",
+              "classmate"
+            ],
+            "ans": 1,
+            "why": "péng you — friend"
+          },
+          {
+            "q": "唱",
+            "en": "chàng",
+            "opts": [
+              "to dance",
+              "to listen",
+              "to play",
+              "to sing"
+            ],
+            "ans": 3,
+            "why": "chàng — to sing"
+          },
+          {
+            "q": "好听",
+            "en": "hǎo tīng",
+            "opts": [
+              "easy to learn",
+              "good-looking",
+              "pleasant to hear",
+              "delicious"
+            ],
+            "ans": 2,
+            "why": "hǎo tīng — pleasant to hear"
+          },
+          {
+            "q": "电视",
+            "en": "diàn shì",
+            "opts": [
+              "television",
+              "radio",
+              "phone",
+              "computer"
+            ],
+            "ans": 0,
+            "why": "diàn shì — television"
+          },
+          {
+            "q": "狗",
+            "en": "gǒu",
+            "opts": [
+              "pig",
+              "cat",
+              "dog",
+              "bird"
+            ],
+            "ans": 2,
+            "why": "gǒu — dog"
+          },
+          {
+            "q": "玩",
+            "en": "wán",
+            "opts": [
+              "to play",
+              "to sleep",
+              "to work",
+              "to walk"
+            ],
+            "ans": 0,
+            "why": "wán — to play"
+          },
+          {
+            "q": "学习",
+            "en": "xué xí",
+            "opts": [
+              "to answer",
+              "to teach",
+              "to study",
+              "to write"
+            ],
+            "ans": 2,
+            "why": "xué xí — to study"
+          },
+          {
+            "q": "to sing",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "玩",
+              "做",
+              "读",
+              "唱"
+            ],
+            "ans": 3,
+            "why": "→ 唱 — to sing"
+          },
+          {
+            "q": "to play",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "学",
+              "玩",
+              "读",
+              "唱"
+            ],
+            "ans": 1,
+            "why": "→ 玩 — to play"
+          },
+          {
+            "q": "friend",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "朋友",
+              "老师",
+              "同学",
+              "医生"
+            ],
+            "ans": 0,
+            "why": "→ 朋友 — friend"
+          }
+        ]
+      },
+      {
         "id": "L9-sentence",
         "title": "看拼音写句子",
         "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
@@ -3544,10 +3744,12 @@ const DATA = {
           },
           {
             "py": "xīng qī liù wǒ hé péng you qù wài bian chàng gē.",
-            "en": "On Saturday I go out singing with my friends.",
+            "en": "On Saturday I go outside to sing with my friends.",
             "ans": "星期六我和朋友去外边唱歌。",
             "alts": [
-              "我星期六和朋友去外边唱歌。"
+              "我星期六和朋友去外边唱歌。",
+              "星期六我和朋友出去唱歌。",
+              "我星期六和朋友出去唱歌。"
             ]
           },
           {
@@ -3778,11 +3980,11 @@ const DATA = {
             "q": "你在哪儿见朋友？",
             "en": "Where do you meet your friend?",
             "opts": [
-              "在电影院外边。",
+              "是一本书。",
               "是在学校学习。",
-              "是一本书。"
+              "在电影院外边。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer with 在…外边."
           },
           {
@@ -3790,8 +3992,8 @@ const DATA = {
             "en": "What is on the chair?",
             "opts": [
               "是一本书。",
-              "在电影院外边见。",
-              "我白天读书。"
+              "我白天读书。",
+              "在电影院外边见。"
             ],
             "ans": 0,
             "why": "椅子上有什么 asks what's there."
@@ -3800,11 +4002,11 @@ const DATA = {
             "q": "明天星期六，你做什么？",
             "en": "Tomorrow is Saturday — what are you doing?",
             "opts": [
-              "我白天在家里读书。",
+              "在电影院外边。",
               "是一本书。",
-              "在电影院外边。"
+              "我白天在家里读书。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer with what you do."
           },
           {
@@ -3822,11 +4024,11 @@ const DATA = {
             "q": "这是谁的书？",
             "en": "Whose book is this?",
             "opts": [
+              "好听。",
               "是我朋友的书。",
-              "在椅子上。",
-              "好听。"
+              "在椅子上。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Answer with 是…的书."
           }
         ]
@@ -3957,6 +4159,254 @@ const DATA = {
             "py": "nàr",
             "en": "there",
             "ans": "那儿"
+          }
+        ]
+      },
+      {
+        "id": "L10-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "杯子",
+            "en": "bēi zi",
+            "opts": [
+              "cup",
+              "shop",
+              "apple",
+              "money"
+            ],
+            "ans": 0,
+            "why": "bēi zi — cup"
+          },
+          {
+            "q": "售货员",
+            "en": "shòu huò yuán",
+            "opts": [
+              "teacher",
+              "driver",
+              "student",
+              "shop assistant"
+            ],
+            "ans": 3,
+            "why": "shòu huò yuán — shop assistant"
+          },
+          {
+            "q": "这边",
+            "en": "zhè biān",
+            "opts": [
+              "that side / there",
+              "this side / here",
+              "outside",
+              "everywhere"
+            ],
+            "ans": 1,
+            "why": "zhè biān — this side / here"
+          },
+          {
+            "q": "钱",
+            "en": "qián",
+            "opts": [
+              "money",
+              "water",
+              "time",
+              "fruit"
+            ],
+            "ans": 0,
+            "why": "qián — money"
+          },
+          {
+            "q": "这些",
+            "en": "zhè xiē",
+            "opts": [
+              "that",
+              "those",
+              "these",
+              "this"
+            ],
+            "ans": 2,
+            "why": "zhè xiē — these"
+          },
+          {
+            "q": "块",
+            "en": "kuài",
+            "opts": [
+              "piece (measure word for clothes)",
+              "yuan (measure word for money)",
+              "jin (a unit of weight)",
+              "shop"
+            ],
+            "ans": 1,
+            "why": "kuài — yuan (measure word for money)"
+          },
+          {
+            "q": "那些",
+            "en": "nà xiē",
+            "opts": [
+              "those",
+              "here",
+              "these",
+              "that"
+            ],
+            "ans": 0,
+            "why": "nà xiē — those"
+          },
+          {
+            "q": "水果",
+            "en": "shuǐ guǒ",
+            "opts": [
+              "vegetables",
+              "water",
+              "apple",
+              "fruit"
+            ],
+            "ans": 3,
+            "why": "shuǐ guǒ — fruit"
+          },
+          {
+            "q": "少",
+            "en": "shǎo",
+            "opts": [
+              "few / little",
+              "expensive",
+              "cheap",
+              "many"
+            ],
+            "ans": 0,
+            "why": "shǎo — few / little"
+          },
+          {
+            "q": "斤",
+            "en": "jīn",
+            "opts": [
+              "yuan (money)",
+              "piece (measure word)",
+              "kilogram",
+              "jin (a unit of weight)"
+            ],
+            "ans": 3,
+            "why": "jīn — jin (a unit of weight)"
+          },
+          {
+            "q": "苹果",
+            "en": "píng guǒ",
+            "opts": [
+              "fruit",
+              "apple",
+              "banana",
+              "orange"
+            ],
+            "ans": 1,
+            "why": "píng guǒ — apple"
+          },
+          {
+            "q": "便宜",
+            "en": "pián yi",
+            "opts": [
+              "cheap",
+              "how about",
+              "expensive",
+              "good"
+            ],
+            "ans": 0,
+            "why": "pián yi — cheap"
+          },
+          {
+            "q": "商店",
+            "en": "shāng diàn",
+            "opts": [
+              "home",
+              "school",
+              "restaurant",
+              "shop"
+            ],
+            "ans": 3,
+            "why": "shāng diàn — shop"
+          },
+          {
+            "q": "衣服",
+            "en": "yī fu",
+            "opts": [
+              "clothes",
+              "chair",
+              "shoes",
+              "hat"
+            ],
+            "ans": 0,
+            "why": "yī fu — clothes"
+          },
+          {
+            "q": "怎么样",
+            "en": "zěn me yàng",
+            "opts": [
+              "very good",
+              "how about…? / how…?",
+              "what is it?",
+              "why?"
+            ],
+            "ans": 1,
+            "why": "zěn me yàng — how about…? / how…?"
+          },
+          {
+            "q": "贵",
+            "en": "guì",
+            "opts": [
+              "cheap",
+              "few",
+              "expensive",
+              "tall"
+            ],
+            "ans": 2,
+            "why": "guì — expensive"
+          },
+          {
+            "q": "穿",
+            "en": "chuān",
+            "opts": [
+              "to sell",
+              "to buy",
+              "to wash",
+              "to wear"
+            ],
+            "ans": 3,
+            "why": "chuān — to wear"
+          },
+          {
+            "q": "shop assistant",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "衣服",
+              "售货员",
+              "杯子",
+              "商店"
+            ],
+            "ans": 1,
+            "why": "→ 售货员 — shop assistant"
+          },
+          {
+            "q": "cheap",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "少",
+              "贵",
+              "钱",
+              "便宜"
+            ],
+            "ans": 3,
+            "why": "→ 便宜 — cheap"
+          },
+          {
+            "q": "to wear",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "穿",
+              "洗",
+              "买",
+              "卖"
+            ],
+            "ans": 0,
+            "why": "→ 穿 — to wear"
           }
         ]
       },
@@ -4235,66 +4685,66 @@ const DATA = {
             "q": "请问，有杯子吗？",
             "en": "Excuse me, do you have cups?",
             "opts": [
-              "有，杯子在这边。",
               "三块五一斤。",
+              "有，杯子在这边。",
               "我想买苹果。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Answer 有 + where."
           },
           {
             "q": "苹果多少钱一斤？",
             "en": "How much are apples per jin?",
             "opts": [
-              "三块五一斤。",
               "有，杯子在这边。",
-              "不贵，很便宜。"
+              "不贵，很便宜。",
+              "三块五一斤。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "多少钱 asks the price."
           },
           {
             "q": "这件衣服怎么样？",
             "en": "How is this piece of clothing?",
             "opts": [
-              "好看，也不贵。",
               "有，杯子在这边。",
+              "好看，也不贵。",
               "在学校前边。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "怎么样 asks for an opinion."
           },
           {
             "q": "你想买什么？",
             "en": "What do you want to buy?",
             "opts": [
-              "我想买两斤苹果。",
               "好看，也不贵。",
-              "在这儿呢。"
+              "在这儿呢。",
+              "我想买两斤苹果。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer with 我想买…"
           },
           {
             "q": "这个商店的衣服贵吗？",
             "en": "Are the clothes at this shop expensive?",
             "opts": [
+              "有，杯子在这边。",
               "不贵，很便宜。",
-              "我想买两斤苹果。",
-              "有，杯子在这边。"
+              "我想买两斤苹果。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Answer the 吗 question."
           },
           {
             "q": "男孩子能穿这件衣服吗？",
             "en": "Can boys wear this piece of clothing?",
             "opts": [
-              "不能，这是女孩子穿的衣服。",
+              "好看，也不贵。",
               "能，五块钱。",
-              "好看，也不贵。"
+              "不能，这是女孩子穿的衣服。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer 能/不能 with a reason."
           }
         ]
@@ -4435,6 +4885,254 @@ const DATA = {
             "py": "xiǎo péng yǒu",
             "en": "child",
             "ans": "小朋友"
+          }
+        ]
+      },
+      {
+        "id": "L11-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "时候",
+            "en": "shí hou",
+            "opts": [
+              "(a point in) time — when",
+              "moon",
+              "wait",
+              "hour"
+            ],
+            "ans": 0,
+            "why": "shí hou — (a point in) time — when"
+          },
+          {
+            "q": "饭店",
+            "en": "fàn diàn",
+            "opts": [
+              "shop",
+              "home",
+              "hotel",
+              "restaurant"
+            ],
+            "ans": 3,
+            "why": "fàn diàn — restaurant"
+          },
+          {
+            "q": "知道",
+            "en": "zhī dào",
+            "opts": [
+              "to know",
+              "to think",
+              "to ask",
+              "to see"
+            ],
+            "ans": 0,
+            "why": "zhī dào — to know"
+          },
+          {
+            "q": "正在",
+            "en": "zhèng zài",
+            "opts": [
+              "soon",
+              "yesterday",
+              "in the middle of (doing)",
+              "again"
+            ],
+            "ans": 2,
+            "why": "zhèng zài — in the middle of (doing)"
+          },
+          {
+            "q": "找",
+            "en": "zhǎo",
+            "opts": [
+              "to lose",
+              "to look for",
+              "to ask",
+              "to drive"
+            ],
+            "ans": 1,
+            "why": "zhǎo — to look for"
+          },
+          {
+            "q": "开车",
+            "en": "kāi chē",
+            "opts": [
+              "to drive",
+              "to fix a car",
+              "to ride a bike",
+              "to take a bus"
+            ],
+            "ans": 0,
+            "why": "kāi chē — to drive"
+          },
+          {
+            "q": "读",
+            "en": "dú",
+            "opts": [
+              "to sleep",
+              "to write",
+              "to attend (school)",
+              "to eat"
+            ],
+            "ans": 2,
+            "why": "dú — to attend (school)"
+          },
+          {
+            "q": "大学",
+            "en": "dà xué",
+            "opts": [
+              "university",
+              "primary school",
+              "college student",
+              "high school"
+            ],
+            "ans": 0,
+            "why": "dà xué — university"
+          },
+          {
+            "q": "大学生",
+            "en": "dà xué shēng",
+            "opts": [
+              "school",
+              "teacher",
+              "university",
+              "university student"
+            ],
+            "ans": 3,
+            "why": "dà xué shēng — university student"
+          },
+          {
+            "q": "医",
+            "en": "yī",
+            "opts": [
+              "medicine",
+              "illness",
+              "doctor",
+              "hospital"
+            ],
+            "ans": 0,
+            "why": "yī — medicine"
+          },
+          {
+            "q": "弟弟",
+            "en": "dì di",
+            "opts": [
+              "cousin",
+              "younger brother",
+              "older brother",
+              "younger sister"
+            ],
+            "ans": 1,
+            "why": "dì di — younger brother"
+          },
+          {
+            "q": "起床",
+            "en": "qǐ chuáng",
+            "opts": [
+              "to sleep",
+              "to wash",
+              "to go to bed",
+              "to get up (out of bed)"
+            ],
+            "ans": 3,
+            "why": "qǐ chuáng — to get up (out of bed)"
+          },
+          {
+            "q": "睡觉",
+            "en": "shuì jiào",
+            "opts": [
+              "to sleep",
+              "to wake up",
+              "to dream",
+              "to lie down"
+            ],
+            "ans": 0,
+            "why": "shuì jiào — to sleep"
+          },
+          {
+            "q": "哪里",
+            "en": "nǎ lǐ",
+            "opts": [
+              "what",
+              "here",
+              "there",
+              "where"
+            ],
+            "ans": 3,
+            "why": "nǎ lǐ — where"
+          },
+          {
+            "q": "昨天",
+            "en": "zuó tiān",
+            "opts": [
+              "tomorrow",
+              "today",
+              "yesterday",
+              "last week"
+            ],
+            "ans": 2,
+            "why": "zuó tiān — yesterday"
+          },
+          {
+            "q": "问",
+            "en": "wèn",
+            "opts": [
+              "to say",
+              "to reply",
+              "to answer",
+              "to ask"
+            ],
+            "ans": 3,
+            "why": "wèn — to ask"
+          },
+          {
+            "q": "小朋友",
+            "en": "xiǎo péng yǒu",
+            "opts": [
+              "child",
+              "friend",
+              "student",
+              "classmate"
+            ],
+            "ans": 0,
+            "why": "xiǎo péng yǒu — child"
+          },
+          {
+            "q": "to get up",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "问",
+              "知道",
+              "起床",
+              "睡觉"
+            ],
+            "ans": 2,
+            "why": "→ 起床 — to get up"
+          },
+          {
+            "q": "where",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "什么",
+              "这儿",
+              "那里",
+              "哪里"
+            ],
+            "ans": 3,
+            "why": "→ 哪里 — where"
+          },
+          {
+            "q": "yesterday",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "昨天",
+              "明天",
+              "上午",
+              "今天"
+            ],
+            "ans": 0,
+            "why": "→ 昨天 — yesterday"
           }
         ]
       },
@@ -4719,11 +5417,11 @@ const DATA = {
             "q": "你什么时候能到？",
             "en": "When can you get there?",
             "opts": [
-              "下午两点能到。",
               "我是大学生。",
-              "我在找手机。"
+              "我在找手机。",
+              "下午两点能到。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "Answer with a time + 能到."
           },
           {
@@ -4741,22 +5439,22 @@ const DATA = {
             "q": "你弟弟起床了吗？",
             "en": "Has your little brother got up?",
             "opts": [
-              "没起床呢，还在睡觉。",
               "我是大学生。",
+              "没起床呢，还在睡觉。",
               "下午两点能到。"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "Answer 起床了 or 没起床."
           },
           {
             "q": "你在找什么？",
             "en": "What are you looking for?",
             "opts": [
-              "我在找我的手机。",
+              "他在睡觉。",
               "我是大学生。",
-              "他在睡觉。"
+              "我在找我的手机。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "找什么 asks what you're looking for."
           },
           {
@@ -4774,11 +5472,11 @@ const DATA = {
             "q": "他今天要做什么？",
             "en": "What is he going to do today?",
             "opts": [
-              "他要和小朋友玩。",
               "他没开车。",
-              "我学医。"
+              "我学医。",
+              "他要和小朋友玩。"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "要 + verb = plans to do something."
           }
         ]
@@ -4799,52 +5497,52 @@ const DATA = {
             "q": "姐姐",
             "en": "older sister",
             "opts": [
-              "jiě jie",
               "jiě jiè",
+              "jiě jie",
               "jiè jie"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "jiě jie — 姐 is jiě (3rd tone); the second syllable is neutral (轻声)."
           },
           {
             "q": "超市",
             "en": "supermarket",
             "opts": [
-              "chāo shì",
               "chǎo shì",
-              "chāo shí"
+              "chāo shí",
+              "chāo shì"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "chāo shì — chāo is tone 1, 市 is shì."
           },
           {
             "q": "桌子",
             "en": "table",
             "opts": [
-              "zuō zi",
               "zhuō zi",
-              "zhuō zǐ"
+              "zhuō zǐ",
+              "zuō zi"
             ],
-            "ans": 1,
+            "ans": 0,
             "why": "zhuō zi — 桌 is zhuō (zh, not z); 子 is neutral."
           },
           {
             "q": "出租车",
             "en": "taxi",
             "opts": [
-              "chū zū chē",
               "chū zhū cē",
+              "chū zū chē",
               "cū zū chē"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "chū zū chē — 出 chū, 租 zū, 车 chē."
           },
           {
             "q": "电影院",
             "en": "cinema",
             "opts": [
-              "diàn yǐn yuàn",
               "diān yǐng yuàn",
+              "diàn yǐn yuàn",
               "diàn yǐng yuàn"
             ],
             "ans": 2,
@@ -4854,11 +5552,11 @@ const DATA = {
             "q": "病人",
             "en": "patient",
             "opts": [
+              "bìng rěn",
               "bìng rén",
-              "bìn rén",
-              "bìng rěn"
+              "bìn rén"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "bìng rén — 病 bìng (-ng), 人 rén."
           },
           {
@@ -4877,8 +5575,8 @@ const DATA = {
             "en": "hospital",
             "opts": [
               "yī yuàn",
-              "yí yuàn",
-              "yī yuán"
+              "yī yuán",
+              "yí yuàn"
             ],
             "ans": 0,
             "why": "yī yuàn — 医 yī (tone 1), 院 yuàn (tone 4)."
@@ -4887,9 +5585,9 @@ const DATA = {
             "q": "牛奶",
             "en": "milk",
             "opts": [
-              "niú nài",
+              "niǔ nǎi",
               "niú nǎi",
-              "niǔ nǎi"
+              "niú nài"
             ],
             "ans": 1,
             "why": "niú nǎi — 牛 niú (tone 2), 奶 nǎi (tone 3)."
@@ -4899,10 +5597,10 @@ const DATA = {
             "en": "noodles",
             "opts": [
               "miàn tiāo ér",
-              "miàn tiáor",
-              "miǎn tiáor"
+              "miǎn tiáor",
+              "miàn tiáor"
             ],
-            "ans": 1,
+            "ans": 2,
             "why": "miàn tiáor — 面 miàn (tone 4), 条儿 tiáor."
           }
         ]
@@ -5170,6 +5868,194 @@ const DATA = {
     "label": "Review 2",
     "sections": [
       {
+        "id": "R2-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Warm-up: pick the English meaning (or the Chinese word).",
+        "type": "choice",
+        "items": [
+          {
+            "q": "外边",
+            "en": "wài bian",
+            "opts": [
+              "in front",
+              "behind",
+              "inside",
+              "outside"
+            ],
+            "ans": 3,
+            "why": "wài bian — outside"
+          },
+          {
+            "q": "读书",
+            "en": "dú shū",
+            "opts": [
+              "to read (a book)",
+              "to drive",
+              "to write",
+              "to sing"
+            ],
+            "ans": 0,
+            "why": "dú shū — to read (a book)"
+          },
+          {
+            "q": "好听",
+            "en": "hǎo tīng",
+            "opts": [
+              "delicious",
+              "pleasant to hear",
+              "expensive",
+              "good-looking"
+            ],
+            "ans": 1,
+            "why": "hǎo tīng — pleasant to hear"
+          },
+          {
+            "q": "售货员",
+            "en": "shòu huò yuán",
+            "opts": [
+              "clothes",
+              "teacher",
+              "shop assistant",
+              "shop"
+            ],
+            "ans": 2,
+            "why": "shòu huò yuán — shop assistant"
+          },
+          {
+            "q": "便宜",
+            "en": "pián yi",
+            "opts": [
+              "how about",
+              "expensive",
+              "few",
+              "cheap"
+            ],
+            "ans": 3,
+            "why": "pián yi — cheap"
+          },
+          {
+            "q": "斤",
+            "en": "jīn",
+            "opts": [
+              "piece (measure word)",
+              "jin (a unit of weight)",
+              "book",
+              "yuan (money)"
+            ],
+            "ans": 1,
+            "why": "jīn — jin (a unit of weight)"
+          },
+          {
+            "q": "穿",
+            "en": "chuān",
+            "opts": [
+              "to wear",
+              "to sell",
+              "to buy",
+              "to sleep"
+            ],
+            "ans": 0,
+            "why": "chuān — to wear"
+          },
+          {
+            "q": "正在",
+            "en": "zhèng zài",
+            "opts": [
+              "soon",
+              "again",
+              "yesterday",
+              "in the middle of (doing)"
+            ],
+            "ans": 3,
+            "why": "zhèng zài — in the middle of (doing)"
+          },
+          {
+            "q": "起床",
+            "en": "qǐ chuáng",
+            "opts": [
+              "to get up (out of bed)",
+              "to drive",
+              "to sleep",
+              "to ask"
+            ],
+            "ans": 0,
+            "why": "qǐ chuáng — to get up (out of bed)"
+          },
+          {
+            "q": "哪里",
+            "en": "nǎ lǐ",
+            "opts": [
+              "there",
+              "where",
+              "who",
+              "here"
+            ],
+            "ans": 1,
+            "why": "nǎ lǐ — where"
+          },
+          {
+            "q": "昨天",
+            "en": "zuó tiān",
+            "opts": [
+              "morning",
+              "today",
+              "tomorrow",
+              "yesterday"
+            ],
+            "ans": 3,
+            "why": "zuó tiān — yesterday"
+          },
+          {
+            "q": "小朋友",
+            "en": "xiǎo péng yǒu",
+            "opts": [
+              "friend",
+              "child",
+              "student",
+              "classmate"
+            ],
+            "ans": 1,
+            "why": "xiǎo péng yǒu — child"
+          },
+          {
+            "q": "to study",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "问",
+              "穿",
+              "唱",
+              "学习"
+            ],
+            "ans": 3,
+            "why": "→ 学习 — to study"
+          },
+          {
+            "q": "friend",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "同学",
+              "医生",
+              "朋友",
+              "老师"
+            ],
+            "ans": 2,
+            "why": "→ 朋友 — friend"
+          },
+          {
+            "q": "to sing",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "唱",
+              "问",
+              "听",
+              "说"
+            ],
+            "ans": 0,
+            "why": "→ 唱 — to sing"
+          }
+        ]
+      },
+      {
         "id": "R2-pyc",
         "title": "看汉字选拼音",
         "instr": "Pick the correct pinyin for each word.",
@@ -5180,8 +6066,8 @@ const DATA = {
             "en": "chair",
             "opts": [
               "yǐ zi",
-              "yī zi",
-              "yǐ zǐ"
+              "yǐ zǐ",
+              "yī zi"
             ],
             "ans": 0,
             "why": "yǐ zi — 椅 is yǐ (3rd tone), 子 is neutral."
@@ -5190,9 +6076,9 @@ const DATA = {
             "q": "苹果",
             "en": "apple",
             "opts": [
-              "píng guō",
+              "pín guǒ",
               "píng guǒ",
-              "pín guǒ"
+              "píng guō"
             ],
             "ans": 1,
             "why": "píng guǒ — 苹 píng, 果 guǒ (3rd tone)."
@@ -5201,77 +6087,77 @@ const DATA = {
             "q": "售货员",
             "en": "shop assistant",
             "opts": [
-              "shòu huò yuán",
               "shōu huò yuán",
-              "shòu huò yán"
+              "shòu huò yán",
+              "shòu huò yuán"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "shòu huò yuán — 售 shòu (4th tone)."
           },
           {
             "q": "大学生",
             "en": "college student",
             "opts": [
-              "dà xué shèn",
               "dà xué shēng",
-              "dà xüé shēng"
+              "dà xüé shēng",
+              "dà xué shèn"
             ],
-            "ans": 1,
+            "ans": 0,
             "why": "dà xué shēng — 生 shēng with -ng."
           },
           {
             "q": "起床",
             "en": "get up",
             "opts": [
-              "qǐ chuáng",
               "qí chuáng",
+              "qǐ chuáng",
               "qǐ chuāng"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "qǐ chuáng — 起 qǐ (3rd tone), 床 chuáng."
           },
           {
             "q": "便宜",
             "en": "cheap",
             "opts": [
-              "biàn yi",
               "pián yi",
-              "pián yì"
+              "pián yì",
+              "biàn yi"
             ],
-            "ans": 1,
+            "ans": 0,
             "why": "pián yi — 便 is read pián here, 宜 is neutral."
           },
           {
             "q": "睡觉",
             "en": "sleep",
             "opts": [
-              "shuì jiào",
               "shuì jiāo",
-              "shuǐ jiào"
+              "shuǐ jiào",
+              "shuì jiào"
             ],
-            "ans": 0,
+            "ans": 2,
             "why": "shuì jiào — 睡 shuì (4th tone)."
           },
           {
             "q": "唱歌",
             "en": "sing",
             "opts": [
-              "cāng gē",
               "chàng gē",
-              "chàng gě"
+              "chàng gě",
+              "cāng gē"
             ],
-            "ans": 1,
+            "ans": 0,
             "why": "chàng gē — 唱 chàng, 歌 gē."
           },
           {
             "q": "朋友",
             "en": "friend",
             "opts": [
+              "pén you",
               "péng you",
-              "péng yǒu",
-              "pén you"
+              "péng yǒu"
             ],
-            "ans": 0,
+            "ans": 1,
             "why": "péng you — 友 is neutral here."
           },
           {
@@ -5279,10 +6165,10 @@ const DATA = {
             "en": "in the process of",
             "opts": [
               "zhèn zài",
-              "zhèng zài",
-              "zhèng zhài"
+              "zhèng zhài",
+              "zhèng zài"
             ],
-            "ans": 1,
+            "ans": 2,
             "why": "zhèng zài — 正 zhèng with -ng."
           }
         ]
@@ -5678,7 +6564,8 @@ function renderItem(sec, item, i){
     const clean = s => s.replace(/[\s\uff0c\u3002\uff1f\uff01\u3001,.?!;\uff1b:\uff1a\uff02'\u201c\u201d\u2018\u2019]/g,"");
     const doCheck = () => {
       if(!clean(inp.value)) return;
-      const ok = [item.ans].concat(item.alts || []).some(a => clean(a) === clean(inp.value));
+      const norm = x => clean(x).replace(/\u8ddf/g, "\u548c");   // 跟 = 和 when both mean "with"
+      const ok = [item.ans].concat(item.alts || []).some(a => norm(a) === norm(inp.value));
       if(ok) finish(true, "\u2713 " + item.ans);
       else finish(false, "\u2717 Not quite. Answer: " + item.ans);
     };
