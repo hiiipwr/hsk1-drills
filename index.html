@@ -56,6 +56,12 @@
   .opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
   .buddy{display:flex;justify-content:space-between;align-items:center;margin-top:24px;font-size:.85rem;color:var(--muted)}
   .buddy button{font:inherit;font-size:.85rem;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:6px 10px;cursor:pointer}
+.passage{font-size:1.06rem;line-height:1.85;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.tf{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;padding:5px 0}
+.tf .st{flex:1 1 100%}
+.tf button{font:inherit;font-size:.9rem;padding:4px 12px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tf button.right{border-color:var(--ok);background:var(--ok-soft)}
+.tf button.wrong{border-color:var(--bad);background:var(--bad-soft)}
 </style>
 </head>
 <body>
@@ -516,6 +522,64 @@ const DATA = {
             ],
             "ans": 0,
             "why": "Greet back politely with 您好！"
+          }
+        ]
+      },
+      {
+        "id": "L1-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "你好！",
+            "en": "Hello!  (What do you say back?)",
+            "ans": "你好！",
+            "why": "Greet back the same way.",
+            "alts": [
+              "您好！",
+              "你好",
+              "您好"
+            ]
+          },
+          {
+            "q": "谢谢你！",
+            "en": "Thank you!  (How do you reply?)",
+            "ans": "不客气。",
+            "why": "不客气 is the standard reply to thanks.",
+            "alts": [
+              "不用谢。",
+              "不客气"
+            ]
+          },
+          {
+            "q": "再见！",
+            "en": "Goodbye!",
+            "ans": "再见！",
+            "why": "Say goodbye back.",
+            "alts": [
+              "再见",
+              "拜拜"
+            ]
+          },
+          {
+            "q": "同学们好！",
+            "en": "Hello, students!  (You're a student.)",
+            "ans": "老师好！",
+            "why": "Address the teacher with 老师好.",
+            "alts": [
+              "老师好"
+            ]
+          },
+          {
+            "q": "你们好！",
+            "en": "Hello, everyone!",
+            "ans": "您好！",
+            "why": "Greet back politely with 您好！",
+            "alts": [
+              "你好！",
+              "您好"
+            ]
           }
         ]
       }
@@ -995,6 +1059,65 @@ const DATA = {
             ],
             "ans": 1,
             "why": "The standard reply to thanks is 不客气。"
+          }
+        ]
+      },
+      {
+        "id": "L2-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "请问，你叫什么名字？",
+            "en": "Excuse me, what's your name?",
+            "ans": "我叫白家月。",
+            "why": "我叫… is how you give your name.",
+            "alts": [
+              "我叫李文。",
+              "我叫白家月"
+            ]
+          },
+          {
+            "q": "对不起！",
+            "en": "Sorry!",
+            "ans": "没关系。",
+            "why": "The standard reply to an apology is 没关系。",
+            "alts": [
+              "没事。",
+              "没关系"
+            ]
+          },
+          {
+            "q": "很高兴认识你。",
+            "en": "Very glad to meet you.",
+            "ans": "认识你我也很高兴。",
+            "why": "Echo it back with 也 (also).",
+            "alts": [
+              "我也很高兴认识你。",
+              "我也很高兴。",
+              "认识你我也很高兴"
+            ]
+          },
+          {
+            "q": "你好！我叫李文。",
+            "en": "Hello! My name is Li Wen.",
+            "ans": "你好！我叫白家月。",
+            "why": "Greet back, then give your own name.",
+            "alts": [
+              "你好！我叫李文。",
+              "你好，我叫白家月。"
+            ]
+          },
+          {
+            "q": "谢谢！",
+            "en": "Thank you!",
+            "ans": "不客气。",
+            "why": "The standard reply to thanks is 不客气。",
+            "alts": [
+              "不用谢。",
+              "不客气"
+            ]
           }
         ]
       }
@@ -1480,6 +1603,73 @@ const DATA = {
             ],
             "ans": 2,
             "why": "不太忙 = not too busy."
+          }
+        ]
+      },
+      {
+        "id": "L3-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "这是谁？",
+            "en": "Who is this?",
+            "ans": "这是我姐姐。",
+            "why": "这是… answers 'who is this'.",
+            "alts": [
+              "这是我姐姐"
+            ]
+          },
+          {
+            "q": "你女朋友是哪国人？",
+            "en": "Which country is your girlfriend from?",
+            "ans": "她也是泰国人。",
+            "why": "Answer with a country + 人.",
+            "alts": [
+              "她是泰国人。",
+              "也是泰国人。"
+            ]
+          },
+          {
+            "q": "喂，一飞！",
+            "en": "Hey, Yifei! (on the phone)",
+            "ans": "姐姐！",
+            "why": "喂 opens a phone call; reply by addressing the caller.",
+            "alts": [
+              "姐姐",
+              "喂，姐姐！"
+            ]
+          },
+          {
+            "q": "你工作还忙吗？",
+            "en": "Are you still busy with work?",
+            "ans": "对，还很忙。",
+            "why": "Answer the 吗 question with 对… or 不…",
+            "alts": [
+              "对，很忙。",
+              "还很忙。",
+              "很忙。"
+            ]
+          },
+          {
+            "q": "你是哪国人？",
+            "en": "Which country are you from?",
+            "ans": "我是中国人。",
+            "why": "哪国人 asks for a nationality.",
+            "alts": [
+              "我是中国人"
+            ]
+          },
+          {
+            "q": "你姐姐工作忙吗？",
+            "en": "Is your older sister busy at work?",
+            "ans": "不太忙。",
+            "why": "不太忙 = not too busy.",
+            "alts": [
+              "不忙。",
+              "不太忙"
+            ]
           }
         ]
       }
@@ -2013,6 +2203,96 @@ const DATA = {
             ],
             "ans": 2,
             "why": "Answer the 吗 question with 是/不是."
+          }
+        ]
+      },
+      {
+        "id": "L4-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "你家有几口人？",
+            "en": "How many people are in your family?",
+            "ans": "我家有四口人。",
+            "why": "Answer with a number + 口人.",
+            "alts": [
+              "有四口人。",
+              "我家有四口人"
+            ]
+          },
+          {
+            "q": "你今年多大？",
+            "en": "How old are you this year?",
+            "ans": "我今年二十岁。",
+            "why": "多大 asks about age.",
+            "alts": [
+              "我今年20岁。",
+              "二十岁。",
+              "我二十岁。"
+            ]
+          },
+          {
+            "q": "你有哥哥吗？",
+            "en": "Do you have an older brother?",
+            "ans": "我有一个哥哥。",
+            "why": "Answer 有… or 没有.",
+            "alts": [
+              "有，我有一个哥哥。",
+              "我有一个哥哥"
+            ]
+          },
+          {
+            "q": "你妹妹几岁？",
+            "en": "How old is your younger sister?",
+            "ans": "她今年五岁。",
+            "why": "几岁 asks a child's age.",
+            "alts": [
+              "她五岁。",
+              "今年五岁。",
+              "五岁。"
+            ]
+          },
+          {
+            "q": "你妈妈是老师吗？",
+            "en": "Is your mom a teacher?",
+            "ans": "是，她是老师。",
+            "why": "Answer the 吗 question with 是/不是.",
+            "alts": [
+              "是，她是老师。",
+              "是的，她是老师。",
+              "她是老师。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L4-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "我叫白家月。我家有四口人：爸爸、妈妈、一个哥哥和我。我今年二十岁。我有一个妹妹。她今年五岁。",
+            "qs": [
+              {
+                "s": "我家有五口人。",
+                "ans": false
+              },
+              {
+                "s": "我有一个哥哥。",
+                "ans": true
+              },
+              {
+                "s": "我妹妹今年五岁。",
+                "ans": true
+              },
+              {
+                "s": "我没有妹妹。",
+                "ans": false
+              }
+            ]
           }
         ]
       }
@@ -2594,6 +2874,93 @@ const DATA = {
             "why": "Answer the 吗 question."
           }
         ]
+      },
+      {
+        "id": "L5-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "今天几号？",
+            "en": "What's the date today?",
+            "ans": "今天5月1号。",
+            "why": "几号 asks the date.",
+            "alts": [
+              "今天五月一号。",
+              "今天5月1号。"
+            ]
+          },
+          {
+            "q": "今天星期几？",
+            "en": "What day of the week is it?",
+            "ans": "今天星期二。",
+            "why": "星期几 asks the weekday.",
+            "alts": [
+              "星期二。",
+              "今天星期二"
+            ]
+          },
+          {
+            "q": "你会做饭吗？",
+            "en": "Do you know how to cook?",
+            "ans": "我会做面条儿。",
+            "why": "Answer with 会 + a dish.",
+            "alts": [
+              "我会做面条。",
+              "会做面条儿。"
+            ]
+          },
+          {
+            "q": "你喜欢这个电脑吗？",
+            "en": "Do you like this computer?",
+            "ans": "我很喜欢。",
+            "why": "回答喜欢或不喜欢.",
+            "alts": [
+              "很喜欢。",
+              "喜欢。"
+            ]
+          },
+          {
+            "q": "今天你休息吗？",
+            "en": "Are you off today?",
+            "ans": "对，今天我休息。",
+            "why": "Answer the 吗 question.",
+            "alts": [
+              "对，今天休息。",
+              "今天我休息。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L5-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "今天星期五，我休息。我家有电脑，很好看。我会做面条儿，也会做饺子。我很喜欢做菜。",
+            "qs": [
+              {
+                "s": "今天星期日。",
+                "ans": false
+              },
+              {
+                "s": "今天我休息。",
+                "ans": true
+              },
+              {
+                "s": "我会做面条儿和饺子。",
+                "ans": true
+              },
+              {
+                "s": "我不喜欢做菜。",
+                "ans": false
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -3161,6 +3528,92 @@ const DATA = {
             ],
             "ans": 0,
             "why": "Answer with 我的电话是…"
+          }
+        ]
+      },
+      {
+        "id": "L6-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "明天你想去哪儿？",
+            "en": "Where do you want to go tomorrow?",
+            "ans": "我想去超市。",
+            "why": "Answer with 我想去…",
+            "alts": [
+              "去超市。",
+              "我想去超市"
+            ]
+          },
+          {
+            "q": "你怎么去超市？",
+            "en": "How do you get to the supermarket?",
+            "ans": "我坐出租车去。",
+            "why": "怎么 asks the method.",
+            "alts": [
+              "坐出租车去。",
+              "我坐出租车去"
+            ]
+          },
+          {
+            "q": "你想买什么？",
+            "en": "What do you want to buy?",
+            "ans": "我想买些牛奶。",
+            "why": "Answer with 我想买…",
+            "alts": [
+              "我想买牛奶。",
+              "买些牛奶。"
+            ]
+          },
+          {
+            "q": "那边的包子好吃吗？",
+            "en": "Are the baozi over there tasty?",
+            "ans": "非常好吃。",
+            "why": "Answer the 吗 question.",
+            "alts": [
+              "好吃。",
+              "非常好吃。"
+            ]
+          },
+          {
+            "q": "你的手机号是多少？",
+            "en": "What is your phone number?",
+            "ans": "我的电话是13812345678。",
+            "why": "Answer with 我的电话是…",
+            "alts": [
+              "我的电话是13812345678"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L6-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "明天我想去超市。我坐出租车去。我想买些牛奶和东西。那边的包子非常好吃，米饭也很好吃。",
+            "qs": [
+              {
+                "s": "明天我去超市。",
+                "ans": true
+              },
+              {
+                "s": "我坐出租车去超市。",
+                "ans": true
+              },
+              {
+                "s": "那边的包子不太好吃。",
+                "ans": false
+              },
+              {
+                "s": "我想买些牛奶。",
+                "ans": true
+              }
+            ]
           }
         ]
       }
@@ -3772,6 +4225,94 @@ const DATA = {
             "why": "Answer with 在 + place + 呢."
           }
         ]
+      },
+      {
+        "id": "L7-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "现在几点？",
+            "en": "What time is it now?",
+            "ans": "现在八点半。",
+            "why": "Answer with 点 and 分/半.",
+            "alts": [
+              "八点半。",
+              "现在8点半。"
+            ]
+          },
+          {
+            "q": "你几点下班？",
+            "en": "What time do you get off work?",
+            "ans": "我下午五点下班。",
+            "why": "Answer with a time + 下班.",
+            "alts": [
+              "下午五点下班。",
+              "我下午5点下班。"
+            ]
+          },
+          {
+            "q": "我们去看电影吧！",
+            "en": "Let's go see a movie!",
+            "ans": "好，我们去吧！",
+            "why": "Accept the suggestion with 好…吧.",
+            "alts": [
+              "好，我们去吧。",
+              "好吧。",
+              "好。"
+            ]
+          },
+          {
+            "q": "你上午有课吗？",
+            "en": "Do you have class in the morning?",
+            "ans": "有，我八点上课。",
+            "why": "Answer the 吗 question with 有/没有.",
+            "alts": [
+              "有，8点上课。",
+              "有，我八点上课。"
+            ]
+          },
+          {
+            "q": "你现在在哪儿呢？",
+            "en": "Where are you right now?",
+            "ans": "我在电影院呢。",
+            "why": "Answer with 在 + place + 呢.",
+            "alts": [
+              "我在电影院。",
+              "在电影院呢。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L7-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "现在下午五点半。我下班。晚上我在家。八点我去电影院看电影。我上午有课，八点上课。",
+            "qs": [
+              {
+                "s": "现在下午五点半。",
+                "ans": true
+              },
+              {
+                "s": "晚上我在电影院。",
+                "ans": false
+              },
+              {
+                "s": "八点我去电影院看电影。",
+                "ans": true
+              },
+              {
+                "s": "上午我八点上课。",
+                "ans": true
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -4323,6 +4864,94 @@ const DATA = {
             ],
             "ans": 2,
             "why": "Answer 看见了 or 没看见."
+          }
+        ]
+      },
+      {
+        "id": "L8-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "小猫在哪儿？",
+            "en": "Where is the kitten?",
+            "ans": "在桌子下。",
+            "why": "Answer with a position word: 上/下/里/外/前.",
+            "alts": [
+              "在桌子下面。",
+              "桌子下。"
+            ]
+          },
+          {
+            "q": "你爸爸在哪儿工作？",
+            "en": "Where does your dad work?",
+            "ans": "他在医院工作。",
+            "why": "Answer with 在 + place + 工作.",
+            "alts": [
+              "在医院工作。",
+              "他在医院。"
+            ]
+          },
+          {
+            "q": "下午两点你能到吗？",
+            "en": "Can you arrive at 2 pm?",
+            "ans": "能，我能到。",
+            "why": "Answer with 能/不能.",
+            "alts": [
+              "能。",
+              "能，能到。",
+              "能到。"
+            ]
+          },
+          {
+            "q": "你在哪儿吃午饭？",
+            "en": "Where do you have lunch?",
+            "ans": "我在学校吃午饭。",
+            "why": "Answer with 在 + place + verb.",
+            "alts": [
+              "在学校吃午饭。",
+              "我在学校吃。"
+            ]
+          },
+          {
+            "q": "你看见她的手机了吗？",
+            "en": "Did you see her phone?",
+            "ans": "没看见。",
+            "why": "Answer 看见了 or 没看见.",
+            "alts": [
+              "没有看见。",
+              "没看见"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L8-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "这是我的房间。房间不大，很漂亮。桌子上有一只小猫。我的书在桌子下，我没有看见它。",
+            "qs": [
+              {
+                "s": "我的房间很大。",
+                "ans": false
+              },
+              {
+                "s": "房间很漂亮。",
+                "ans": true
+              },
+              {
+                "s": "小猫在桌子上。",
+                "ans": true
+              },
+              {
+                "s": "我的书在桌子上。",
+                "ans": false
+              }
+            ]
           }
         ]
       }
@@ -5124,6 +5753,103 @@ const DATA = {
             ],
             "ans": 1,
             "why": "Answer with 是…的书."
+          }
+        ]
+      },
+      {
+        "id": "L9-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "电影院在哪儿？",
+            "en": "Where is the cinema?",
+            "ans": "在学校前边。",
+            "why": "Answer with 在 + place + 前边/后边.",
+            "alts": [
+              "在学校前面。",
+              "学校前边。"
+            ]
+          },
+          {
+            "q": "你在哪儿见朋友？",
+            "en": "Where do you meet your friend?",
+            "ans": "在电影院外边。",
+            "why": "Answer with 在…外边.",
+            "alts": [
+              "在电影院外面。",
+              "电影院外边。"
+            ]
+          },
+          {
+            "q": "椅子上是什么？",
+            "en": "What is on the chair?",
+            "ans": "是一本书。",
+            "why": "椅子上有什么 asks what's there.",
+            "alts": [
+              "一本书。",
+              "是书。"
+            ]
+          },
+          {
+            "q": "明天星期六，你做什么？",
+            "en": "Tomorrow is Saturday — what are you doing?",
+            "ans": "我白天在家里读书。",
+            "why": "Answer with what you do.",
+            "alts": [
+              "白天在家里读书。",
+              "我白天在家读书。"
+            ]
+          },
+          {
+            "q": "他唱歌好听吗？",
+            "en": "Does he sing well?",
+            "ans": "很好听。",
+            "why": "Answer the 吗 question.",
+            "alts": [
+              "好听。",
+              "很好听"
+            ]
+          },
+          {
+            "q": "这是谁的书？",
+            "en": "Whose book is this?",
+            "ans": "是我朋友的书。",
+            "why": "Answer with 是…的书.",
+            "alts": [
+              "是我朋友的书",
+              "我朋友的书。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L9-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "明天星期六。我白天在家里读书。那个椅子是我的。椅子上有一本书。下午我和朋友去外边唱歌。我朋友唱歌很好听。",
+            "qs": [
+              {
+                "s": "明天星期日。",
+                "ans": false
+              },
+              {
+                "s": "我白天在家里读书。",
+                "ans": true
+              },
+              {
+                "s": "椅子上有一本书。",
+                "ans": true
+              },
+              {
+                "s": "下午我和朋友去电影院唱歌。",
+                "ans": false
+              }
+            ]
           }
         ]
       }
@@ -5982,6 +6708,104 @@ const DATA = {
             ],
             "ans": 2,
             "why": "Answer 能/不能 with a reason."
+          }
+        ]
+      },
+      {
+        "id": "L10-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "请问，有杯子吗？",
+            "en": "Excuse me, do you have cups?",
+            "ans": "有，杯子在这边。",
+            "why": "Answer 有 + where.",
+            "alts": [
+              "有，在这边。",
+              "有，杯子在这边"
+            ]
+          },
+          {
+            "q": "苹果多少钱一斤？",
+            "en": "How much are apples per jin?",
+            "ans": "三块五一斤。",
+            "why": "多少钱 asks the price.",
+            "alts": [
+              "三块五一斤",
+              "3块5一斤。"
+            ]
+          },
+          {
+            "q": "这件衣服怎么样？",
+            "en": "How is this piece of clothing?",
+            "ans": "好看，也不贵。",
+            "why": "怎么样 asks for an opinion.",
+            "alts": [
+              "很好看，也不贵。",
+              "好看，也不贵"
+            ]
+          },
+          {
+            "q": "你想买什么？",
+            "en": "What do you want to buy?",
+            "ans": "我想买两斤苹果。",
+            "why": "Answer with 我想买…",
+            "alts": [
+              "我想买苹果。",
+              "买两斤苹果。"
+            ]
+          },
+          {
+            "q": "这个商店的衣服贵吗？",
+            "en": "Are the clothes at this shop expensive?",
+            "ans": "不贵，很便宜。",
+            "why": "Answer the 吗 question.",
+            "alts": [
+              "很便宜。",
+              "不贵。",
+              "便宜。"
+            ]
+          },
+          {
+            "q": "男孩子能穿这件衣服吗？",
+            "en": "Can boys wear this piece of clothing?",
+            "ans": "不能，这是女孩子穿的衣服。",
+            "why": "Answer 能/不能 with a reason.",
+            "alts": [
+              "不能，这是女孩子穿的。",
+              "不能。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L10-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "今天我去商店。这儿的苹果很便宜。我想买两斤苹果。那件衣服很好看，太贵，我不买。售货员很好。",
+            "qs": [
+              {
+                "s": "商店的苹果很便宜。",
+                "ans": true
+              },
+              {
+                "s": "我想买一件衣服。",
+                "ans": false
+              },
+              {
+                "s": "那件衣服很贵，我不买。",
+                "ans": true
+              },
+              {
+                "s": "售货员很好。",
+                "ans": true
+              }
+            ]
           }
         ]
       }
@@ -6865,6 +7689,104 @@ const DATA = {
             "why": "要 + verb = plans to do something."
           }
         ]
+      },
+      {
+        "id": "L11-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "你什么时候能到？",
+            "en": "When can you get there?",
+            "ans": "下午两点能到。",
+            "why": "Answer with a time + 能到.",
+            "alts": [
+              "下午两点到。",
+              "两点能到。"
+            ]
+          },
+          {
+            "q": "你还在读大学吗？",
+            "en": "Are you still studying at university?",
+            "ans": "对，我是大学生。",
+            "why": "Answer the 吗 question.",
+            "alts": [
+              "是，我是大学生。",
+              "我是大学生。"
+            ]
+          },
+          {
+            "q": "你弟弟起床了吗？",
+            "en": "Has your little brother got up?",
+            "ans": "没起床呢，还在睡觉。",
+            "why": "Answer 起床了 or 没起床.",
+            "alts": [
+              "没起床呢。",
+              "还在睡觉。",
+              "没起床。"
+            ]
+          },
+          {
+            "q": "你在找什么？",
+            "en": "What are you looking for?",
+            "ans": "我在找我的手机。",
+            "why": "找什么 asks what you're looking for.",
+            "alts": [
+              "我在找手机。",
+              "找我的手机。"
+            ]
+          },
+          {
+            "q": "超市在哪里？",
+            "en": "Where is the supermarket?",
+            "ans": "在饭店后边。",
+            "why": "Answer with 在 + place.",
+            "alts": [
+              "在饭店后面。",
+              "饭店后边。"
+            ]
+          },
+          {
+            "q": "他今天要做什么？",
+            "en": "What is he going to do today?",
+            "ans": "他要和小朋友玩。",
+            "why": "要 + verb = plans to do something.",
+            "alts": [
+              "他要和小朋友玩儿。",
+              "和小朋友玩。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L11-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "昨天我去找我弟弟。他是大学生，正在读大学。他不在家。我在饭店找他。他要吃午饭。",
+            "qs": [
+              {
+                "s": "昨天我去找弟弟。",
+                "ans": true
+              },
+              {
+                "s": "我弟弟正在读大学。",
+                "ans": true
+              },
+              {
+                "s": "我弟弟是小朋友。",
+                "ans": false
+              },
+              {
+                "s": "我在饭店找弟弟。",
+                "ans": true
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -7242,6 +8164,56 @@ const DATA = {
             "ans": "书店里有很多人。",
             "alts": [
               "书店里有很多人！"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "我叫白家月。我家有四口人。今天星期五，我休息。我在家做饭，我会做面条儿和饺子。晚上我去看电影。",
+            "qs": [
+              {
+                "s": "我家有四口人。",
+                "ans": true
+              },
+              {
+                "s": "今天我休息。",
+                "ans": true
+              },
+              {
+                "s": "晚上我在家做饭。",
+                "ans": false
+              },
+              {
+                "s": "我会做饺子。",
+                "ans": true
+              }
+            ]
+          },
+          {
+            "text": "明天我想去超市。我坐出租车去。我想买些牛奶和东西。那儿的东西很好吃。",
+            "qs": [
+              {
+                "s": "明天我坐出租车去超市。",
+                "ans": true
+              },
+              {
+                "s": "那儿的东西很好吃。",
+                "ans": true
+              },
+              {
+                "s": "我想买些牛奶。",
+                "ans": true
+              },
+              {
+                "s": "我明天不去超市。",
+                "ans": false
+              }
             ]
           }
         ]
@@ -7805,6 +8777,56 @@ const DATA = {
             "en": "What does your older sister study?",
             "ans": "你姐姐学什么？",
             "alts": []
+          }
+        ]
+      },
+      {
+        "id": "R2-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "昨天是星期日。我休息，白天在家里读书。下午我和朋友去看电影。电影院在学校前边。电影很好看。",
+            "qs": [
+              {
+                "s": "昨天是星期日。",
+                "ans": true
+              },
+              {
+                "s": "我下午在家读书。",
+                "ans": false
+              },
+              {
+                "s": "电影院在学校前边。",
+                "ans": true
+              },
+              {
+                "s": "我和朋友下午去看电影。",
+                "ans": true
+              }
+            ]
+          },
+          {
+            "text": "我在商店买了两斤苹果，苹果很便宜。我买了一件衣服。那件衣服很好看，是女孩子穿的。我弟弟不穿。",
+            "qs": [
+              {
+                "s": "我在商店买了苹果。",
+                "ans": true
+              },
+              {
+                "s": "苹果很贵。",
+                "ans": false
+              },
+              {
+                "s": "那件衣服是男孩子穿的。",
+                "ans": false
+              },
+              {
+                "s": "我买了一件衣服。",
+                "ans": true
+              }
+            ]
           }
         ]
       }
@@ -8684,6 +9706,103 @@ const DATA = {
             "why": "Answer 不去了 / 不去外边了."
           }
         ]
+      },
+      {
+        "id": "L12-dialog",
+        "title": "完成对话",
+        "instr": "Read A's line, then type B's reply. Punctuation is ignored; a few natural alternatives are accepted.",
+        "type": "dialog",
+        "items": [
+          {
+            "q": "今天天气怎么样？",
+            "en": "How's the weather today?",
+            "ans": "今天下雨了，有点儿冷。",
+            "why": "Answer with the weather + 了.",
+            "alts": [
+              "今天下雨了。",
+              "下雨了，有点儿冷。"
+            ]
+          },
+          {
+            "q": "雨大吗？",
+            "en": "Is the rain heavy?",
+            "ans": "不太大，有点儿冷。",
+            "why": "Answer 大 / 不太大.",
+            "alts": [
+              "不大，有点儿冷。",
+              "不太大。"
+            ]
+          },
+          {
+            "q": "你昨天没来公司，生病了？",
+            "en": "You didn't come to the company yesterday — are you sick?",
+            "ans": "对，我去医院看病了。",
+            "why": "Confirm with 对 and give the reason.",
+            "alts": [
+              "对，我去医院了。",
+              "是的，我去医院看病了。"
+            ]
+          },
+          {
+            "q": "你觉得怎么样？",
+            "en": "How do you feel?",
+            "ans": "我有点儿冷。",
+            "why": "Answer with a feeling: 我有点儿…",
+            "alts": [
+              "有点儿冷。",
+              "我很冷。"
+            ]
+          },
+          {
+            "q": "医生，我病了。",
+            "en": "Doctor, I'm sick.",
+            "ans": "好的，吃一点儿药吧。",
+            "why": "Doctor's reply: 吃药 / 休息.",
+            "alts": [
+              "好的，吃点儿药吧。",
+              "吃一点儿药吧。"
+            ]
+          },
+          {
+            "q": "天冷了，你还去外边吗？",
+            "en": "It's cold — are you still going out?",
+            "ans": "太冷了，我不去了。",
+            "why": "Answer 不去了 / 不去外边了.",
+            "alts": [
+              "太冷了，我不去外边了。",
+              "不去了。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L12-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "昨天下雪了，天气有点儿冷。我生病了，没来公司。昨天我去医院看病了。吃一点儿药，回家喝热水，睡觉。",
+            "qs": [
+              {
+                "s": "昨天下雪了，天气很冷。",
+                "ans": true
+              },
+              {
+                "s": "我昨天没来公司。",
+                "ans": true
+              },
+              {
+                "s": "我昨天去医院看病了。",
+                "ans": true
+              },
+              {
+                "s": "我现在在公司。",
+                "ans": false
+              }
+            ]
+          }
+        ]
       }
     ]
   }
@@ -8926,6 +10045,58 @@ function renderItem(sec, item, i){
     rev.onclick = () => { fb.className = "fb warn"; fb.textContent = "Answer: " + item.full; };
     row.appendChild(inp); row.appendChild(btn); row.appendChild(rev);
     wrap.appendChild(row); wrap.appendChild(fb);
+    return wrap;
+  }
+
+  if(sec.type === "dialog"){
+    const p = el("div","prompt");
+    p.appendChild(el("span","zh","A: " + item.q));
+    p.appendChild(el("span","en","— " + item.en));
+    wrap.appendChild(p);
+    const row = el("div","row");
+    const inp = el("input","wide"); inp.type = "text"; inp.autocomplete="off"; inp.autocapitalize="off"; inp.spellcheck=false;
+    inp.setAttribute("lang","zh-Hans");
+    inp.placeholder = "B: type your reply…";
+    const btn = el("button","chk","Check");
+    const rev = el("a","reveal","show answer");
+    const clean = s => (s||"").replace(/[\s\u3000，。？！、,.?!;；:：'"“”‘’（）()]/g,"");
+    const doCheck = () => {
+      const v = clean(inp.value); if(!v) return;
+      const ok = [item.ans].concat(item.alts || []).some(a => clean(a) === v);
+      if(ok) finish(true, "✓ " + item.ans + " — " + item.why);
+      else finish(false, "✗ Not quite. Key answer: " + item.ans + " — " + item.why);
+    };
+    btn.onclick = doCheck;
+    inp.addEventListener("keydown", e => { if(e.key === "Enter") doCheck(); });
+    rev.onclick = () => { fb.className = "fb warn"; fb.textContent = "Answer: " + item.ans; };
+    row.appendChild(inp); row.appendChild(btn); row.appendChild(rev);
+    wrap.appendChild(row); wrap.appendChild(fb);
+    return wrap;
+  }
+
+  if(sec.type === "read"){
+    const box = el("div","passage"); box.textContent = item.text; wrap.appendChild(box);
+    const picks = new Array(item.qs.length).fill(null);
+    let anyWrong = false;
+    item.qs.forEach((qq, qi) => {
+      const row = el("div","tf");
+      row.appendChild(el("span","st", (qi+1) + ". " + qq.s));
+      const bT = el("button", null, "对"); bT.dataset.v = "T";
+      const bF = el("button", null, "错"); bF.dataset.v = "F";
+      const choose = (v) => {
+        if(picks[qi] !== null) return;
+        picks[qi] = v;
+        const good = (v === "T") === qq.ans;
+        (v === "T" ? bT : bF).classList.add(good ? "right" : "wrong");
+        if(!good){ anyWrong = true; (qq.ans ? bT : bF).classList.add("right"); finish(false, "✗ 第" + (qi+1) + "句不对。"); return; }
+        if(picks.every(x => x !== null)) finish(true, "✓ 全对");
+      };
+      bT.onclick = () => choose("T");
+      bF.onclick = () => choose("F");
+      row.appendChild(bT); row.appendChild(bF);
+      wrap.appendChild(row);
+    });
+    wrap.appendChild(fb);
     return wrap;
   }
 
