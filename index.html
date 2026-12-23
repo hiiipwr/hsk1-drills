@@ -140,6 +140,77 @@ const DATA = {
         ]
       },
       {
+        "id": "L1-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "nǐ hǎo",
+            "show": "你＿",
+            "full": "你好",
+            "ans": "好",
+            "en": "hello"
+          },
+          {
+            "py": "dà jiā",
+            "show": "大＿",
+            "full": "大家",
+            "ans": "家",
+            "en": "everybody"
+          },
+          {
+            "py": "xué shēng",
+            "show": "学＿",
+            "full": "学生",
+            "ans": "生",
+            "en": "student"
+          },
+          {
+            "py": "lǎo shī",
+            "show": "老＿",
+            "full": "老师",
+            "ans": "师",
+            "en": "teacher"
+          },
+          {
+            "py": "nǐ men",
+            "show": "你＿",
+            "full": "你们",
+            "ans": "们",
+            "en": "you (plural)"
+          },
+          {
+            "py": "xiè xie",
+            "show": "谢＿",
+            "full": "谢谢",
+            "ans": "谢",
+            "en": "thank you"
+          },
+          {
+            "py": "bú kè qi",
+            "show": "不＿＿",
+            "full": "不客气",
+            "ans": "客气",
+            "en": "you're welcome"
+          },
+          {
+            "py": "tóng xué",
+            "show": "同＿",
+            "full": "同学",
+            "ans": "学",
+            "en": "classmate"
+          },
+          {
+            "py": "zài jiàn",
+            "show": "再＿",
+            "full": "再见",
+            "ans": "见",
+            "en": "goodbye"
+          }
+        ]
+      },
+      {
         "id": "L1-sentence",
         "title": "看拼音写句子",
         "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
@@ -259,6 +330,44 @@ const DATA = {
           "再见",
           "老师"
         ],
+        "items": [
+          {
+            "s": "老师，___好！",
+            "en": "Hello, teacher!",
+            "ans": "您"
+          },
+          {
+            "s": "你___好！",
+            "en": "Hello (to a group)!",
+            "ans": "们"
+          },
+          {
+            "s": "___们好！",
+            "en": "Hello, class!",
+            "ans": "同学"
+          },
+          {
+            "s": "谢谢！——___！",
+            "en": "Thank you! — You're welcome.",
+            "ans": "不客气"
+          },
+          {
+            "s": "___！",
+            "en": "Goodbye!",
+            "ans": "再见"
+          },
+          {
+            "s": "___，你好！",
+            "en": "Hello, teacher!",
+            "ans": "老师"
+          }
+        ]
+      },
+      {
+        "id": "L1-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
         "items": [
           {
             "s": "老师，___好！",
@@ -499,6 +608,70 @@ const DATA = {
         ]
       },
       {
+        "id": "L2-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "qǐng wèn",
+            "show": "请＿",
+            "full": "请问",
+            "ans": "问",
+            "en": "excuse me"
+          },
+          {
+            "py": "shén me",
+            "show": "什＿",
+            "full": "什么",
+            "ans": "么",
+            "en": "what"
+          },
+          {
+            "py": "míng zi",
+            "show": "名＿",
+            "full": "名字",
+            "ans": "字",
+            "en": "name"
+          },
+          {
+            "py": "duì bu qǐ",
+            "show": "对＿＿",
+            "full": "对不起",
+            "ans": "不起",
+            "en": "sorry"
+          },
+          {
+            "py": "méi guān xi",
+            "show": "没＿＿",
+            "full": "没关系",
+            "ans": "关系",
+            "en": "that's all right"
+          },
+          {
+            "py": "méi shì",
+            "show": "没＿",
+            "full": "没事",
+            "ans": "事",
+            "en": "it doesn't matter"
+          },
+          {
+            "py": "gāo xìng",
+            "show": "高＿",
+            "full": "高兴",
+            "ans": "兴",
+            "en": "glad"
+          },
+          {
+            "py": "rèn shi",
+            "show": "认＿",
+            "full": "认识",
+            "ans": "识",
+            "en": "know"
+          }
+        ]
+      },
+      {
         "id": "L2-sentence",
         "title": "看拼音写句子",
         "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
@@ -619,6 +792,49 @@ const DATA = {
           "高兴",
           "认识"
         ],
+        "items": [
+          {
+            "s": "请问，你叫___名字？",
+            "en": "Excuse me, what is your name?",
+            "ans": "什么"
+          },
+          {
+            "s": "对不起！——___。",
+            "en": "Sorry! — It's all right.",
+            "ans": "没关系"
+          },
+          {
+            "s": "我___李文，我是学生。",
+            "en": "My name is Li Wen; I'm a student.",
+            "ans": "叫"
+          },
+          {
+            "s": "我___是老师。",
+            "en": "I am not a teacher.",
+            "ans": "不"
+          },
+          {
+            "s": "很___认识你。",
+            "en": "Very glad to meet you.",
+            "ans": "高兴"
+          },
+          {
+            "s": "认识你，我___很高兴。",
+            "en": "Glad to meet you too.",
+            "ans": "也"
+          },
+          {
+            "s": "她___学生。",
+            "en": "She is a student.",
+            "ans": "是"
+          }
+        ]
+      },
+      {
+        "id": "L2-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
         "items": [
           {
             "s": "请问，你叫___名字？",
@@ -886,6 +1102,42 @@ const DATA = {
         ]
       },
       {
+        "id": "L3-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "nǚ péng you",
+            "show": "女＿＿",
+            "full": "女朋友",
+            "ans": "朋友",
+            "en": "girlfriend"
+          },
+          {
+            "py": "jiě jie",
+            "show": "姐＿",
+            "full": "姐姐",
+            "ans": "姐",
+            "en": "elder sister"
+          },
+          {
+            "py": "gōng zuò",
+            "show": "工＿",
+            "full": "工作",
+            "ans": "作",
+            "en": "job"
+          },
+          {
+            "py": "wǒ men",
+            "show": "我＿",
+            "full": "我们",
+            "ans": "们",
+            "en": "we"
+          }
+        ]
+      },
+      {
         "id": "L3-sentence",
         "title": "看拼音写句子",
         "instr": "Type the whole sentence in Chinese. Punctuation and spaces are optional.",
@@ -999,6 +1251,49 @@ const DATA = {
           "谁",
           "想"
         ],
+        "items": [
+          {
+            "s": "这___我姐姐。",
+            "en": "This is my older sister.",
+            "ans": "是"
+          },
+          {
+            "s": "她是我___女朋友。",
+            "en": "She is my girlfriend.",
+            "ans": "的"
+          },
+          {
+            "s": "这是___？",
+            "en": "Who is this?",
+            "ans": "谁"
+          },
+          {
+            "s": "你女朋友是___国人？",
+            "en": "Which country is your girlfriend from?",
+            "ans": "哪"
+          },
+          {
+            "s": "你姐姐工作还忙___？",
+            "en": "Is your older sister still busy with work?",
+            "ans": "吗"
+          },
+          {
+            "s": "我们___想你。",
+            "en": "We miss you a lot.",
+            "ans": "很"
+          },
+          {
+            "s": "我___很想你。",
+            "en": "I miss you too.",
+            "ans": "也"
+          }
+        ]
+      },
+      {
+        "id": "L3-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
         "items": [
           {
             "s": "这___我姐姐。",
@@ -1307,6 +1602,84 @@ const DATA = {
         ]
       },
       {
+        "id": "L4-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "duō shao",
+            "show": "多＿",
+            "full": "多少",
+            "ans": "少",
+            "en": "how many/much"
+          },
+          {
+            "py": "gē ge",
+            "show": "哥＿",
+            "full": "哥哥",
+            "ans": "哥",
+            "en": "elder brother"
+          },
+          {
+            "py": "méi yǒu",
+            "show": "没＿",
+            "full": "没有",
+            "ans": "有",
+            "en": "not have"
+          },
+          {
+            "py": "bà ba",
+            "show": "爸＿",
+            "full": "爸爸",
+            "ans": "爸",
+            "en": "father"
+          },
+          {
+            "py": "mā ma",
+            "show": "妈＿",
+            "full": "妈妈",
+            "ans": "妈",
+            "en": "mother"
+          },
+          {
+            "py": "mèi mei",
+            "show": "妹＿",
+            "full": "妹妹",
+            "ans": "妹",
+            "en": "younger sister"
+          },
+          {
+            "py": "ér zi",
+            "show": "儿＿",
+            "full": "儿子",
+            "ans": "子",
+            "en": "son"
+          },
+          {
+            "py": "hái zi",
+            "show": "孩＿",
+            "full": "孩子",
+            "ans": "子",
+            "en": "children"
+          },
+          {
+            "py": "nǚ ér",
+            "show": "女＿",
+            "full": "女儿",
+            "ans": "儿",
+            "en": "daughter"
+          },
+          {
+            "py": "jīn nián",
+            "show": "今＿",
+            "full": "今年",
+            "ans": "年",
+            "en": "this year"
+          }
+        ]
+      },
+      {
         "id": "L4-sentence",
         "title": "看拼音写句子",
         "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
@@ -1433,6 +1806,49 @@ const DATA = {
           "岁",
           "呢"
         ],
+        "items": [
+          {
+            "s": "你家有___口人？",
+            "en": "How many people are in your family?",
+            "ans": "几"
+          },
+          {
+            "s": "我___两个哥哥。",
+            "en": "I have two older brothers.",
+            "ans": "有"
+          },
+          {
+            "s": "我___姐姐。",
+            "en": "I don't have an older sister.",
+            "ans": "没有"
+          },
+          {
+            "s": "我有两___女儿。",
+            "en": "I have two daughters.",
+            "ans": "个"
+          },
+          {
+            "s": "我家有四___人。",
+            "en": "There are four people in my family.",
+            "ans": "口"
+          },
+          {
+            "s": "他今年十二___。",
+            "en": "He is twelve years old.",
+            "ans": "岁"
+          },
+          {
+            "s": "我有一个哥哥，你___？",
+            "en": "I have an older brother. And you?",
+            "ans": "呢"
+          }
+        ]
+      },
+      {
+        "id": "L4-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
         "items": [
           {
             "s": "你家有___口人？",
@@ -1724,6 +2140,105 @@ const DATA = {
         ]
       },
       {
+        "id": "L5-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "jīn tiān",
+            "show": "今＿",
+            "full": "今天",
+            "ans": "天",
+            "en": "today"
+          },
+          {
+            "py": "xīng qī",
+            "show": "星＿",
+            "full": "星期",
+            "ans": "期",
+            "en": "week"
+          },
+          {
+            "py": "xīng qī rì",
+            "show": "星＿＿",
+            "full": "星期日",
+            "ans": "期日",
+            "en": "Sunday"
+          },
+          {
+            "py": "xīng qī tiān",
+            "show": "星＿＿",
+            "full": "星期天",
+            "ans": "期天",
+            "en": "Sunday"
+          },
+          {
+            "py": "xiū xi",
+            "show": "休＿",
+            "full": "休息",
+            "ans": "息",
+            "en": "have a rest"
+          },
+          {
+            "py": "zuò fàn",
+            "show": "做＿",
+            "full": "做饭",
+            "ans": "饭",
+            "en": "cook"
+          },
+          {
+            "py": "miàn tiáor",
+            "show": "面＿＿",
+            "full": "面条儿",
+            "ans": "条儿",
+            "en": "noodles"
+          },
+          {
+            "py": "jiǎo zi",
+            "show": "饺＿",
+            "full": "饺子",
+            "ans": "子",
+            "en": "jiaozi"
+          },
+          {
+            "py": "yì xiē",
+            "show": "一＿",
+            "full": "一些",
+            "ans": "些",
+            "en": "some"
+          },
+          {
+            "py": "xià bān",
+            "show": "下＿",
+            "full": "下班",
+            "ans": "班",
+            "en": "get off work"
+          },
+          {
+            "py": "diàn nǎo",
+            "show": "电＿",
+            "full": "电脑",
+            "ans": "脑",
+            "en": "computer"
+          },
+          {
+            "py": "hǎo kàn",
+            "show": "好＿",
+            "full": "好看",
+            "ans": "看",
+            "en": "good-looking"
+          },
+          {
+            "py": "xǐ huan",
+            "show": "喜＿",
+            "full": "喜欢",
+            "ans": "欢",
+            "en": "like"
+          }
+        ]
+      },
+      {
         "id": "L5-sentence",
         "title": "看拼音写句子",
         "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
@@ -1875,6 +2390,49 @@ const DATA = {
           "休息",
           "好看"
         ],
+        "items": [
+          {
+            "s": "今天几___？",
+            "en": "What is the date today?",
+            "ans": "号"
+          },
+          {
+            "s": "今天5___1号。",
+            "en": "Today is May 1st.",
+            "ans": "月"
+          },
+          {
+            "s": "今天___几？",
+            "en": "What day of the week is it today?",
+            "ans": "星期"
+          },
+          {
+            "s": "你会___饭吗？",
+            "en": "Do you know how to cook?",
+            "ans": "做"
+          },
+          {
+            "s": "我___做面条儿。",
+            "en": "I can make noodles.",
+            "ans": "会"
+          },
+          {
+            "s": "我___吃饺子。",
+            "en": "I like eating jiaozi.",
+            "ans": "喜欢"
+          },
+          {
+            "s": "今天我___。",
+            "en": "I'm off today.",
+            "ans": "休息"
+          }
+        ]
+      },
+      {
+        "id": "L5-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
         "items": [
           {
             "s": "今天几___？",
@@ -2161,6 +2719,119 @@ const DATA = {
         ]
       },
       {
+        "id": "L6-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "shǒu jī",
+            "show": "手＿",
+            "full": "手机",
+            "ans": "机",
+            "en": "cell phone"
+          },
+          {
+            "py": "diàn huà",
+            "show": "电＿",
+            "full": "电话",
+            "ans": "话",
+            "en": "telephone"
+          },
+          {
+            "py": "míng tiān",
+            "show": "明＿",
+            "full": "明天",
+            "ans": "天",
+            "en": "tomorrow"
+          },
+          {
+            "py": "nǎr",
+            "show": "哪＿",
+            "full": "哪儿",
+            "ans": "儿",
+            "en": "where"
+          },
+          {
+            "py": "chāo shì",
+            "show": "超＿",
+            "full": "超市",
+            "ans": "市",
+            "en": "supermarket"
+          },
+          {
+            "py": "dōng xi",
+            "show": "东＿",
+            "full": "东西",
+            "ans": "西",
+            "en": "thing"
+          },
+          {
+            "py": "niú nǎi",
+            "show": "牛＿",
+            "full": "牛奶",
+            "ans": "奶",
+            "en": "milk"
+          },
+          {
+            "py": "wǎn fàn",
+            "show": "晚＿",
+            "full": "晚饭",
+            "ans": "饭",
+            "en": "dinner"
+          },
+          {
+            "py": "nà biān",
+            "show": "那＿",
+            "full": "那边",
+            "ans": "边",
+            "en": "there"
+          },
+          {
+            "py": "bāo zi",
+            "show": "包＿",
+            "full": "包子",
+            "ans": "子",
+            "en": "steamed stuffed bun"
+          },
+          {
+            "py": "fēi cháng",
+            "show": "非＿",
+            "full": "非常",
+            "ans": "常",
+            "en": "very"
+          },
+          {
+            "py": "hǎo chī",
+            "show": "好＿",
+            "full": "好吃",
+            "ans": "吃",
+            "en": "tasty"
+          },
+          {
+            "py": "mǐ fàn",
+            "show": "米＿",
+            "full": "米饭",
+            "ans": "饭",
+            "en": "(cooked) rice"
+          },
+          {
+            "py": "zěn me",
+            "show": "怎＿",
+            "full": "怎么",
+            "ans": "么",
+            "en": "how"
+          },
+          {
+            "py": "chū zū chē",
+            "show": "出＿＿",
+            "full": "出租车",
+            "ans": "租车",
+            "en": "taxi"
+          }
+        ]
+      },
+      {
         "id": "L6-sentence",
         "title": "看拼音写句子",
         "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
@@ -2283,6 +2954,49 @@ const DATA = {
           "些",
           "非常"
         ],
+        "items": [
+          {
+            "s": "你___去哪儿？",
+            "en": "Where do you want to go?",
+            "ans": "想"
+          },
+          {
+            "s": "我___超市买东西。",
+            "en": "I'm going to the supermarket to buy things.",
+            "ans": "去"
+          },
+          {
+            "s": "明天你想去___？",
+            "en": "Where do you want to go tomorrow?",
+            "ans": "哪儿"
+          },
+          {
+            "s": "我想买___牛奶。",
+            "en": "I want to buy some milk.",
+            "ans": "些"
+          },
+          {
+            "s": "你___去超市？",
+            "en": "How do you get to the supermarket?",
+            "ans": "怎么"
+          },
+          {
+            "s": "我___出租车去。",
+            "en": "I'll go by taxi.",
+            "ans": "坐"
+          },
+          {
+            "s": "那边的包子___好吃。",
+            "en": "The baozi over there are very tasty.",
+            "ans": "非常"
+          }
+        ]
+      },
+      {
+        "id": "L6-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
         "items": [
           {
             "s": "你___去哪儿？",
@@ -2599,6 +3313,98 @@ const DATA = {
         ]
       },
       {
+        "id": "L7-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "xiàn zài",
+            "show": "现＿",
+            "full": "现在",
+            "ans": "在",
+            "en": "now"
+          },
+          {
+            "py": "zǎo shang",
+            "show": "早＿",
+            "full": "早上",
+            "ans": "上",
+            "en": "(early) morning"
+          },
+          {
+            "py": "shàng wǔ",
+            "show": "上＿",
+            "full": "上午",
+            "ans": "午",
+            "en": "morning"
+          },
+          {
+            "py": "xià wǔ",
+            "show": "下＿",
+            "full": "下午",
+            "ans": "午",
+            "en": "afternoon"
+          },
+          {
+            "py": "diàn yǐng yuàn",
+            "show": "电＿＿",
+            "full": "电影院",
+            "ans": "影院",
+            "en": "cinema"
+          },
+          {
+            "py": "diàn yǐng",
+            "show": "电＿",
+            "full": "电影",
+            "ans": "影",
+            "en": "movie"
+          },
+          {
+            "py": "shàng kè",
+            "show": "上＿",
+            "full": "上课",
+            "ans": "课",
+            "en": "attend a class"
+          },
+          {
+            "py": "xià kè",
+            "show": "下＿",
+            "full": "下课",
+            "ans": "课",
+            "en": "dismiss a class"
+          },
+          {
+            "py": "wǎn shang",
+            "show": "晚＿",
+            "full": "晚上",
+            "ans": "上",
+            "en": "evening"
+          },
+          {
+            "py": "yī yuàn",
+            "show": "医＿",
+            "full": "医院",
+            "ans": "院",
+            "en": "hospital"
+          },
+          {
+            "py": "shàng bān",
+            "show": "上＿",
+            "full": "上班",
+            "ans": "班",
+            "en": "go to work"
+          },
+          {
+            "py": "fēn zhōng",
+            "show": "分＿",
+            "full": "分钟",
+            "ans": "钟",
+            "en": "minute"
+          }
+        ]
+      },
+      {
         "id": "L7-sentence",
         "title": "看拼音写句子",
         "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
@@ -2762,6 +3568,49 @@ const DATA = {
           "下班",
           "电影院"
         ],
+        "items": [
+          {
+            "s": "现在几___？",
+            "en": "What time is it now?",
+            "ans": "点"
+          },
+          {
+            "s": "现在八点三十___。",
+            "en": "It's 8:30 now.",
+            "ans": "分"
+          },
+          {
+            "s": "现在九点___了。",
+            "en": "It's 9:30 now.",
+            "ans": "半"
+          },
+          {
+            "s": "我们去看电影___！",
+            "en": "Let's go see a movie!",
+            "ans": "吧"
+          },
+          {
+            "s": "我们在学校___。",
+            "en": "Let's meet at school.",
+            "ans": "见"
+          },
+          {
+            "s": "我下午五点___。",
+            "en": "I get off work at 5 pm.",
+            "ans": "下班"
+          },
+          {
+            "s": "她在___看电影呢。",
+            "en": "She is watching a movie at the cinema.",
+            "ans": "电影院"
+          }
+        ]
+      },
+      {
+        "id": "L7-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
         "items": [
           {
             "s": "现在几___？",
@@ -3053,6 +3902,84 @@ const DATA = {
         ]
       },
       {
+        "id": "L8-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "fáng jiān",
+            "show": "房＿",
+            "full": "房间",
+            "ans": "间",
+            "en": "room"
+          },
+          {
+            "py": "kàn jiàn",
+            "show": "看＿",
+            "full": "看见",
+            "ans": "见",
+            "en": "see"
+          },
+          {
+            "py": "zhuō zi",
+            "show": "桌＿",
+            "full": "桌子",
+            "ans": "子",
+            "en": "table"
+          },
+          {
+            "py": "piào liang",
+            "show": "漂＿",
+            "full": "漂亮",
+            "ans": "亮",
+            "en": "pretty"
+          },
+          {
+            "py": "xué xiào",
+            "show": "学＿",
+            "full": "学校",
+            "ans": "校",
+            "en": "school"
+          },
+          {
+            "py": "shū diàn",
+            "show": "书＿",
+            "full": "书店",
+            "ans": "店",
+            "en": "bookstore"
+          },
+          {
+            "py": "wǔ fàn",
+            "show": "午＿",
+            "full": "午饭",
+            "ans": "饭",
+            "en": "lunch"
+          },
+          {
+            "py": "bìng rén",
+            "show": "病＿",
+            "full": "病人",
+            "ans": "人",
+            "en": "patient"
+          },
+          {
+            "py": "yī shēng",
+            "show": "医＿",
+            "full": "医生",
+            "ans": "生",
+            "en": "doctor"
+          },
+          {
+            "py": "gōng zuò",
+            "show": "工＿",
+            "full": "工作",
+            "ans": "作",
+            "en": "work"
+          }
+        ]
+      },
+      {
         "id": "L8-sentence",
         "title": "看拼音写句子",
         "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
@@ -3181,6 +4108,52 @@ const DATA = {
           "到",
           "能"
         ],
+        "items": [
+          {
+            "s": "小猫在桌子___。",
+            "en": "The kitten is under the table.",
+            "ans": "下"
+          },
+          {
+            "s": "房间里___一只小猫。",
+            "en": "There is a kitten in the room.",
+            "ans": "有"
+          },
+          {
+            "s": "我___看见小猫。",
+            "en": "I didn't see the kitten.",
+            "ans": "没"
+          },
+          {
+            "s": "手机在桌子___。",
+            "en": "The phone is on the table.",
+            "ans": "上"
+          },
+          {
+            "s": "我们在书店___见吧。",
+            "en": "Let's meet outside the bookstore.",
+            "ans": "外",
+            "alts": [
+              "前"
+            ]
+          },
+          {
+            "s": "学校___有一个书店。",
+            "en": "There is a bookstore in front of the school.",
+            "ans": "前"
+          },
+          {
+            "s": "你明天能___吗？",
+            "en": "Can you arrive tomorrow?",
+            "ans": "到"
+          }
+        ]
+      },
+      {
+        "id": "L8-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
         "items": [
           {
             "s": "小猫在桌子___。",
@@ -3479,6 +4452,84 @@ const DATA = {
             "py": "wán",
             "en": "play",
             "ans": "玩"
+          }
+        ]
+      },
+      {
+        "id": "L9-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "qián bian",
+            "show": "前＿",
+            "full": "前边",
+            "ans": "边",
+            "en": "front"
+          },
+          {
+            "py": "nà ge",
+            "show": "那＿",
+            "full": "那个",
+            "ans": "个",
+            "en": "that"
+          },
+          {
+            "py": "wài bian",
+            "show": "外＿",
+            "full": "外边",
+            "ans": "边",
+            "en": "outside"
+          },
+          {
+            "py": "yǐ zi",
+            "show": "椅＿",
+            "full": "椅子",
+            "ans": "子",
+            "en": "chair"
+          },
+          {
+            "py": "xué xí",
+            "show": "学＿",
+            "full": "学习",
+            "ans": "习",
+            "en": "study"
+          },
+          {
+            "py": "bái tiān",
+            "show": "白＿",
+            "full": "白天",
+            "ans": "天",
+            "en": "day"
+          },
+          {
+            "py": "dú shū",
+            "show": "读＿",
+            "full": "读书",
+            "ans": "书",
+            "en": "read a book"
+          },
+          {
+            "py": "péng you",
+            "show": "朋＿",
+            "full": "朋友",
+            "ans": "友",
+            "en": "friend"
+          },
+          {
+            "py": "hǎo tīng",
+            "show": "好＿",
+            "full": "好听",
+            "ans": "听",
+            "en": "pleasant to hear"
+          },
+          {
+            "py": "diàn shì",
+            "show": "电＿",
+            "full": "电视",
+            "ans": "视",
+            "en": "television"
           }
         ]
       },
@@ -3879,6 +4930,49 @@ const DATA = {
         ]
       },
       {
+        "id": "L9-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
+        "items": [
+          {
+            "s": "电影院___有一家超市。",
+            "en": "There is a supermarket in front of the cinema.",
+            "ans": "前边"
+          },
+          {
+            "s": "我们在电影院___见吧。",
+            "en": "Let's meet outside the cinema.",
+            "ans": "外边"
+          },
+          {
+            "s": "椅子上有一___书。",
+            "en": "There is a book on the chair.",
+            "ans": "本"
+          },
+          {
+            "s": "这是我的___二本书。",
+            "en": "This is my second book.",
+            "ans": "第"
+          },
+          {
+            "s": "我明天在学校___中文。",
+            "en": "I'll study Chinese at school tomorrow.",
+            "ans": "学习"
+          },
+          {
+            "s": "我___朋友们唱歌。",
+            "en": "I sing with my friends.",
+            "ans": "和"
+          },
+          {
+            "s": "我在家和小狗___。",
+            "en": "I play with the little dog at home.",
+            "ans": "玩"
+          }
+        ]
+      },
+      {
         "id": "L9-order",
         "title": "连词成句",
         "instr": "Tap the tiles in order to build the sentence.",
@@ -4159,6 +5253,105 @@ const DATA = {
             "py": "nàr",
             "en": "there",
             "ans": "那儿"
+          }
+        ]
+      },
+      {
+        "id": "L10-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "bēi zi",
+            "show": "杯＿",
+            "full": "杯子",
+            "ans": "子",
+            "en": "cup"
+          },
+          {
+            "py": "shòu huò yuán",
+            "show": "售＿＿",
+            "full": "售货员",
+            "ans": "货员",
+            "en": "shop assistant"
+          },
+          {
+            "py": "zhè biān",
+            "show": "这＿",
+            "full": "这边",
+            "ans": "边",
+            "en": "here"
+          },
+          {
+            "py": "zhè xiē",
+            "show": "这＿",
+            "full": "这些",
+            "ans": "些",
+            "en": "these"
+          },
+          {
+            "py": "nà xiē",
+            "show": "那＿",
+            "full": "那些",
+            "ans": "些",
+            "en": "those"
+          },
+          {
+            "py": "zhèr",
+            "show": "这＿",
+            "full": "这儿",
+            "ans": "儿",
+            "en": "here"
+          },
+          {
+            "py": "shuǐ guǒ",
+            "show": "水＿",
+            "full": "水果",
+            "ans": "果",
+            "en": "fruit"
+          },
+          {
+            "py": "píng guǒ",
+            "show": "苹＿",
+            "full": "苹果",
+            "ans": "果",
+            "en": "apple"
+          },
+          {
+            "py": "pián yi",
+            "show": "便＿",
+            "full": "便宜",
+            "ans": "宜",
+            "en": "cheap"
+          },
+          {
+            "py": "shāng diàn",
+            "show": "商＿",
+            "full": "商店",
+            "ans": "店",
+            "en": "shop"
+          },
+          {
+            "py": "yī fu",
+            "show": "衣＿",
+            "full": "衣服",
+            "ans": "服",
+            "en": "clothes"
+          },
+          {
+            "py": "zěn me yàng",
+            "show": "怎＿＿",
+            "full": "怎么样",
+            "ans": "么样",
+            "en": "how (about)"
+          },
+          {
+            "py": "nàr",
+            "show": "那＿",
+            "full": "那儿",
+            "ans": "儿",
+            "en": "there"
           }
         ]
       },
@@ -4597,6 +5790,49 @@ const DATA = {
         ]
       },
       {
+        "id": "L10-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
+        "items": [
+          {
+            "s": "苹果___一斤？",
+            "en": "How much are apples per jin?",
+            "ans": "多少钱"
+          },
+          {
+            "s": "我想买两___苹果。",
+            "en": "I want to buy two jin of apples.",
+            "ans": "斤"
+          },
+          {
+            "s": "这儿的苹果真___！",
+            "en": "The apples here are really cheap!",
+            "ans": "便宜"
+          },
+          {
+            "s": "这___衣服很好看。",
+            "en": "This piece of clothing looks nice.",
+            "ans": "件"
+          },
+          {
+            "s": "那个商店的衣服很___。",
+            "en": "The clothes at that shop are expensive.",
+            "ans": "贵"
+          },
+          {
+            "s": "你___哪件衣服？",
+            "en": "Which piece of clothing will you wear?",
+            "ans": "穿"
+          },
+          {
+            "s": "她是这家商店的___。",
+            "en": "She is a shop assistant at this store.",
+            "ans": "售货员"
+          }
+        ]
+      },
+      {
         "id": "L10-order",
         "title": "连词成句",
         "instr": "Tap the tiles in order to build the sentence.",
@@ -4885,6 +6121,112 @@ const DATA = {
             "py": "xiǎo péng yǒu",
             "en": "child",
             "ans": "小朋友"
+          }
+        ]
+      },
+      {
+        "id": "L11-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "shí hou",
+            "show": "时＿",
+            "full": "时候",
+            "ans": "候",
+            "en": "(a point in) time"
+          },
+          {
+            "py": "fàn diàn",
+            "show": "饭＿",
+            "full": "饭店",
+            "ans": "店",
+            "en": "restaurant"
+          },
+          {
+            "py": "zhī dào",
+            "show": "知＿",
+            "full": "知道",
+            "ans": "道",
+            "en": "know"
+          },
+          {
+            "py": "zhèng zài",
+            "show": "正＿",
+            "full": "正在",
+            "ans": "在",
+            "en": "in the process of"
+          },
+          {
+            "py": "kāi chē",
+            "show": "开＿",
+            "full": "开车",
+            "ans": "车",
+            "en": "drive (a vehicle)"
+          },
+          {
+            "py": "dà xué",
+            "show": "大＿",
+            "full": "大学",
+            "ans": "学",
+            "en": "university"
+          },
+          {
+            "py": "dà xué shēng",
+            "show": "大＿＿",
+            "full": "大学生",
+            "ans": "学生",
+            "en": "college/university student"
+          },
+          {
+            "py": "dì di",
+            "show": "弟＿",
+            "full": "弟弟",
+            "ans": "弟",
+            "en": "younger brother"
+          },
+          {
+            "py": "qǐ chuáng",
+            "show": "起＿",
+            "full": "起床",
+            "ans": "床",
+            "en": "get up"
+          },
+          {
+            "py": "shuì jiào",
+            "show": "睡＿",
+            "full": "睡觉",
+            "ans": "觉",
+            "en": "sleep"
+          },
+          {
+            "py": "nà lǐ",
+            "show": "那＿",
+            "full": "那里",
+            "ans": "里",
+            "en": "there"
+          },
+          {
+            "py": "nǎ lǐ",
+            "show": "哪＿",
+            "full": "哪里",
+            "ans": "里",
+            "en": "where"
+          },
+          {
+            "py": "zuó tiān",
+            "show": "昨＿",
+            "full": "昨天",
+            "ans": "天",
+            "en": "yesterday"
+          },
+          {
+            "py": "xiǎo péng yǒu",
+            "show": "小＿＿",
+            "full": "小朋友",
+            "ans": "朋友",
+            "en": "child"
           }
         ]
       },
@@ -5294,6 +6636,49 @@ const DATA = {
           "要",
           "小朋友"
         ],
+        "items": [
+          {
+            "s": "你什么___能到饭店？",
+            "en": "When can you get to the restaurant?",
+            "ans": "时候"
+          },
+          {
+            "s": "我___找我的手机。",
+            "en": "I'm looking for my phone right now.",
+            "ans": "正在"
+          },
+          {
+            "s": "你在___什么？",
+            "en": "What are you looking for?",
+            "ans": "找"
+          },
+          {
+            "s": "今天你___吗？",
+            "en": "Are you driving today?",
+            "ans": "开车"
+          },
+          {
+            "s": "弟弟几点___？",
+            "en": "What time does little brother get up?",
+            "ans": "起床"
+          },
+          {
+            "s": "他还在___呢。",
+            "en": "He's still asleep.",
+            "ans": "睡觉"
+          },
+          {
+            "s": "今天他___和小朋友玩。",
+            "en": "Today he's going to play with the kids.",
+            "ans": "要"
+          }
+        ]
+      },
+      {
+        "id": "L11-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
         "items": [
           {
             "s": "你什么___能到饭店？",
@@ -6557,6 +7942,77 @@ const DATA = {
         ]
       },
       {
+        "id": "L12-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "tiān qì",
+            "show": "天＿",
+            "full": "天气",
+            "ans": "气",
+            "en": "weather"
+          },
+          {
+            "py": "zhè lǐ",
+            "show": "这＿",
+            "full": "这里",
+            "ans": "里",
+            "en": "here"
+          },
+          {
+            "py": "xià yǔ",
+            "show": "下＿",
+            "full": "下雨",
+            "ans": "雨",
+            "en": "rain"
+          },
+          {
+            "py": "yǒu diǎn",
+            "show": "有＿＿",
+            "full": "有点儿",
+            "ans": "点儿",
+            "en": "a bit; rather"
+          },
+          {
+            "py": "jué de",
+            "show": "觉＿",
+            "full": "觉得",
+            "ans": "得",
+            "en": "feel"
+          },
+          {
+            "py": "gōng sī",
+            "show": "公＿",
+            "full": "公司",
+            "ans": "司",
+            "en": "company"
+          },
+          {
+            "py": "shēng bìng",
+            "show": "生＿",
+            "full": "生病",
+            "ans": "病",
+            "en": "fall ill"
+          },
+          {
+            "py": "kàn bìng",
+            "show": "看＿",
+            "full": "看病",
+            "ans": "病",
+            "en": "(of a patient) see a doctor"
+          },
+          {
+            "py": "yì diǎn",
+            "show": "一＿＿",
+            "full": "一点儿",
+            "ans": "点儿",
+            "en": "a little; some"
+          }
+        ]
+      },
+      {
         "id": "L12-vocab",
         "title": "词义 · 选一选",
         "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
@@ -7031,6 +8487,49 @@ const DATA = {
         ]
       },
       {
+        "id": "L12-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
+        "items": [
+          {
+            "s": "今天___怎么样？",
+            "en": "How's the weather today?",
+            "ans": "天气"
+          },
+          {
+            "s": "这里下雨了，___冷。",
+            "en": "It's raining here — a bit cold.",
+            "ans": "有点儿"
+          },
+          {
+            "s": "你昨天没来公司，___了吗？",
+            "en": "You didn't come to the company yesterday — did you get sick?",
+            "ans": "生病"
+          },
+          {
+            "s": "他去医院___了。",
+            "en": "He went to the hospital to see a doctor.",
+            "ans": "看病"
+          },
+          {
+            "s": "太___了，我不去外边了。",
+            "en": "It's so cold — I'm not going outside.",
+            "ans": "冷"
+          },
+          {
+            "s": "回家后___喝点儿热水。",
+            "en": "After you get home, drink some more hot water.",
+            "ans": "再"
+          },
+          {
+            "s": "吃___药，休息一下。",
+            "en": "Take a little medicine and rest for a bit.",
+            "ans": "一点儿"
+          }
+        ]
+      },
+      {
         "id": "L12-order",
         "title": "连词成句",
         "instr": "Tap the tiles in order to build the sentence.",
@@ -7372,6 +8871,59 @@ function renderItem(sec, item, i){
     btn.onclick = doCheck;
     inp.addEventListener("keydown", e => { if(e.key === "Enter") doCheck(); });
     rev.onclick = () => { fb.className = "fb warn"; fb.textContent = "Answer: " + item.ans; };
+    row.appendChild(inp); row.appendChild(btn); row.appendChild(rev);
+    wrap.appendChild(row); wrap.appendChild(fb);
+    return wrap;
+  }
+
+  if(sec.type === "blank"){
+    const p = el("div","prompt");
+    p.appendChild(el("span","zh", item.s));
+    p.appendChild(el("span","en","— " + item.en));
+    wrap.appendChild(p);
+    const row = el("div","row");
+    const inp = el("input"); inp.type = "text"; inp.autocomplete="off"; inp.autocapitalize="off"; inp.spellcheck=false;
+    inp.setAttribute("lang","zh-Hans");
+    inp.placeholder = "type the missing word…";
+    const btn = el("button","chk","Check");
+    const rev = el("a","reveal","show answer");
+    const clean = s => (s||"").replace(/[\s\u3000，。？！、,.?!;；:：'"“”‘’（）()]/g,"");
+    const doCheck = () => {
+      const v = clean(inp.value); if(!v) return;
+      const ok = [item.ans].concat(item.alts || []).some(a => clean(a) === v);
+      if(ok) finish(true, "✓ " + item.s.replace("___", item.ans));
+      else finish(false, "✗ Not quite. Answer: " + item.ans + " → " + item.s.replace("___", item.ans));
+    };
+    btn.onclick = doCheck;
+    inp.addEventListener("keydown", e => { if(e.key === "Enter") doCheck(); });
+    rev.onclick = () => { fb.className = "fb warn"; fb.textContent = "Answer: " + item.ans; };
+    row.appendChild(inp); row.appendChild(btn); row.appendChild(rev);
+    wrap.appendChild(row); wrap.appendChild(fb);
+    return wrap;
+  }
+
+  if(sec.type === "wchar"){
+    const p = el("div","prompt");
+    p.appendChild(el("span","py", item.py));
+    p.appendChild(el("span","zh", item.show));
+    p.appendChild(el("span","en","— " + item.en));
+    wrap.appendChild(p);
+    const row = el("div","row");
+    const inp = el("input"); inp.type = "text"; inp.autocomplete="off"; inp.autocapitalize="off"; inp.spellcheck=false;
+    inp.setAttribute("lang","zh-Hans");
+    inp.placeholder = "type the missing character(s)…";
+    const btn = el("button","chk","Check");
+    const rev = el("a","reveal","show answer");
+    const clean = s => (s||"").replace(/[\s\u3000，。？！、,.?!;；:：'"“”‘’（）()]/g,"");
+    const doCheck = () => {
+      const v = clean(inp.value); if(!v) return;
+      const ok = v === clean(item.ans) || v === clean(item.full);
+      if(ok) finish(true, "✓ 对了 — " + item.full);
+      else finish(false, "✗ Not quite. Answer: " + item.full);
+    };
+    btn.onclick = doCheck;
+    inp.addEventListener("keydown", e => { if(e.key === "Enter") doCheck(); });
+    rev.onclick = () => { fb.className = "fb warn"; fb.textContent = "Answer: " + item.full; };
     row.appendChild(inp); row.appendChild(btn); row.appendChild(rev);
     wrap.appendChild(row); wrap.appendChild(fb);
     return wrap;
