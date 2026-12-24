@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HSK 1 · 练习 — Lessons 1–12</title>
+<title>HSK 1 · 练习 — Lessons 1–15</title>
 <style>
   :root{
     --bg:#f7f6f3; --card:#ffffff; --ink:#1f2328; --muted:#6b7280; --line:#e5e2da;
@@ -67,7 +67,7 @@
 <body>
 <div class="wrap">
   <h1>新HSK教程 1 · 练习</h1>
-  <p class="sub">Companion drills for Lessons 1–12 — type it, check it, try again. Everything stays in this page; your scores are saved in this browser.</p>
+  <p class="sub">Companion drills for Lessons 1–15 — type it, check it, try again. Everything stays in this page; your scores are saved in this browser.</p>
   <div class="tabs" id="tabs"></div>
   <main id="app"></main>
   <div class="buddy"><span id="overall"></span><button id="reset" title="Clear saved answers">Reset progress</button></div>
@@ -213,6 +213,194 @@ const DATA = {
             "full": "再见",
             "ans": "见",
             "en": "goodbye"
+          }
+        ]
+      },
+      {
+        "id": "L1-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "你好",
+            "en": "nǐ hǎo",
+            "opts": [
+              "student",
+              "hello",
+              "(plural suffix)",
+              "you (plural)"
+            ],
+            "ans": 1,
+            "why": "nǐ hǎo — hello"
+          },
+          {
+            "q": "大家",
+            "en": "dà jiā",
+            "opts": [
+              "you're welcome",
+              "hello",
+              "student",
+              "everybody"
+            ],
+            "ans": 3,
+            "why": "dà jiā — everybody"
+          },
+          {
+            "q": "好",
+            "en": "hǎo",
+            "opts": [
+              "teacher",
+              "you're welcome",
+              "you (honorific)",
+              "good"
+            ],
+            "ans": 3,
+            "why": "hǎo — good"
+          },
+          {
+            "q": "学生",
+            "en": "xué shēng",
+            "opts": [
+              "everybody",
+              "hello",
+              "classmate",
+              "student"
+            ],
+            "ans": 3,
+            "why": "xué shēng — student"
+          },
+          {
+            "q": "们",
+            "en": "men",
+            "opts": [
+              "goodbye",
+              "you (honorific)",
+              "teacher",
+              "(plural suffix)"
+            ],
+            "ans": 3,
+            "why": "men — (plural suffix)"
+          },
+          {
+            "q": "老师",
+            "en": "lǎo shī",
+            "opts": [
+              "everybody",
+              "teacher",
+              "good",
+              "student"
+            ],
+            "ans": 1,
+            "why": "lǎo shī — teacher"
+          },
+          {
+            "q": "您",
+            "en": "nín",
+            "opts": [
+              "hello",
+              "you (honorific)",
+              "teacher",
+              "student"
+            ],
+            "ans": 1,
+            "why": "nín — you (honorific)"
+          },
+          {
+            "q": "你们",
+            "en": "nǐ men",
+            "opts": [
+              "you (plural)",
+              "you're welcome",
+              "you (honorific)",
+              "thank you"
+            ],
+            "ans": 0,
+            "why": "nǐ men — you (plural)"
+          },
+          {
+            "q": "谢谢",
+            "en": "xiè xie",
+            "opts": [
+              "goodbye",
+              "everybody",
+              "you (honorific)",
+              "thank you"
+            ],
+            "ans": 3,
+            "why": "xiè xie — thank you"
+          },
+          {
+            "q": "不客气",
+            "en": "bú kè qi",
+            "opts": [
+              "(plural suffix)",
+              "you're welcome",
+              "everybody",
+              "goodbye"
+            ],
+            "ans": 1,
+            "why": "bú kè qi — you're welcome"
+          },
+          {
+            "q": "同学",
+            "en": "tóng xué",
+            "opts": [
+              "classmate",
+              "hello",
+              "you (honorific)",
+              "student"
+            ],
+            "ans": 0,
+            "why": "tóng xué — classmate"
+          },
+          {
+            "q": "再见",
+            "en": "zài jiàn",
+            "opts": [
+              "goodbye",
+              "(plural suffix)",
+              "everybody",
+              "thank you"
+            ],
+            "ans": 0,
+            "why": "zài jiàn — goodbye"
+          },
+          {
+            "q": "hello",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "您",
+              "你好",
+              "老师",
+              "你们"
+            ],
+            "ans": 1,
+            "why": "→ 你好 — hello"
+          },
+          {
+            "q": "everybody",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "大家",
+              "再见",
+              "好",
+              "你好"
+            ],
+            "ans": 0,
+            "why": "→ 大家 — everybody"
+          },
+          {
+            "q": "good",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "老师",
+              "学生",
+              "大家",
+              "好"
+            ],
+            "ans": 3,
+            "why": "→ 好 — good"
           }
         ]
       },
@@ -674,6 +862,230 @@ const DATA = {
             "full": "认识",
             "ans": "识",
             "en": "know"
+          }
+        ]
+      },
+      {
+        "id": "L2-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "请问",
+            "en": "qǐng wèn",
+            "opts": [
+              "very",
+              "what",
+              "excuse me",
+              "it doesn't matter"
+            ],
+            "ans": 2,
+            "why": "qǐng wèn — excuse me"
+          },
+          {
+            "q": "你",
+            "en": "nǐ",
+            "opts": [
+              "know",
+              "you (singular)",
+              "be",
+              "be called as"
+            ],
+            "ans": 1,
+            "why": "nǐ — you (singular)"
+          },
+          {
+            "q": "叫",
+            "en": "jiào",
+            "opts": [
+              "sorry",
+              "be called as",
+              "excuse me",
+              "I"
+            ],
+            "ans": 1,
+            "why": "jiào — be called as"
+          },
+          {
+            "q": "什么",
+            "en": "shén me",
+            "opts": [
+              "name",
+              "that's all right",
+              "also",
+              "what"
+            ],
+            "ans": 3,
+            "why": "shén me — what"
+          },
+          {
+            "q": "名字",
+            "en": "míng zi",
+            "opts": [
+              "I",
+              "name",
+              "know",
+              "that's all right"
+            ],
+            "ans": 1,
+            "why": "míng zi — name"
+          },
+          {
+            "q": "我",
+            "en": "wǒ",
+            "opts": [
+              "sorry",
+              "be",
+              "name",
+              "I"
+            ],
+            "ans": 3,
+            "why": "wǒ — I"
+          },
+          {
+            "q": "不",
+            "en": "bù",
+            "opts": [
+              "be",
+              "not",
+              "also",
+              "sorry"
+            ],
+            "ans": 1,
+            "why": "bù — not"
+          },
+          {
+            "q": "是",
+            "en": "shì",
+            "opts": [
+              "be",
+              "sorry",
+              "not",
+              "it doesn't matter"
+            ],
+            "ans": 0,
+            "why": "shì — be"
+          },
+          {
+            "q": "对不起",
+            "en": "duì bu qǐ",
+            "opts": [
+              "what",
+              "be called as",
+              "you (singular)",
+              "sorry"
+            ],
+            "ans": 3,
+            "why": "duì bu qǐ — sorry"
+          },
+          {
+            "q": "没关系",
+            "en": "méi guān xi",
+            "opts": [
+              "very",
+              "excuse me",
+              "what",
+              "that's all right"
+            ],
+            "ans": 3,
+            "why": "méi guān xi — that's all right"
+          },
+          {
+            "q": "没事",
+            "en": "méi shì",
+            "opts": [
+              "also",
+              "glad",
+              "it doesn't matter",
+              "be"
+            ],
+            "ans": 2,
+            "why": "méi shì — it doesn't matter"
+          },
+          {
+            "q": "很",
+            "en": "hěn",
+            "opts": [
+              "name",
+              "be",
+              "very",
+              "know"
+            ],
+            "ans": 2,
+            "why": "hěn — very"
+          },
+          {
+            "q": "高兴",
+            "en": "gāo xìng",
+            "opts": [
+              "glad",
+              "very",
+              "be",
+              "sorry"
+            ],
+            "ans": 0,
+            "why": "gāo xìng — glad"
+          },
+          {
+            "q": "认识",
+            "en": "rèn shi",
+            "opts": [
+              "know",
+              "excuse me",
+              "also",
+              "it doesn't matter"
+            ],
+            "ans": 0,
+            "why": "rèn shi — know"
+          },
+          {
+            "q": "也",
+            "en": "yě",
+            "opts": [
+              "also",
+              "glad",
+              "sorry",
+              "excuse me"
+            ],
+            "ans": 0,
+            "why": "yě — also"
+          },
+          {
+            "q": "excuse me",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "认识",
+              "也",
+              "请问",
+              "对不起"
+            ],
+            "ans": 2,
+            "why": "→ 请问 — excuse me"
+          },
+          {
+            "q": "you (singular)",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "你",
+              "对不起",
+              "没关系",
+              "很"
+            ],
+            "ans": 0,
+            "why": "→ 你 — you (singular)"
+          },
+          {
+            "q": "be called as",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "很",
+              "名字",
+              "认识",
+              "叫"
+            ],
+            "ans": 3,
+            "why": "→ 叫 — be called as"
           }
         ]
       },
@@ -1140,6 +1552,266 @@ const DATA = {
             "full": "我们",
             "ans": "们",
             "en": "we"
+          }
+        ]
+      },
+      {
+        "id": "L3-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "人",
+            "en": "rén",
+            "opts": [
+              "human",
+              "hello",
+              "still",
+              "which"
+            ],
+            "ans": 0,
+            "why": "rén — human"
+          },
+          {
+            "q": "的",
+            "en": "de",
+            "opts": [
+              "(question particle)",
+              "(structural particle)",
+              "which",
+              "human"
+            ],
+            "ans": 1,
+            "why": "de — (structural particle)"
+          },
+          {
+            "q": "这",
+            "en": "zhè",
+            "opts": [
+              "she",
+              "this",
+              "who",
+              "girlfriend"
+            ],
+            "ans": 1,
+            "why": "zhè — this"
+          },
+          {
+            "q": "谁",
+            "en": "shéi",
+            "opts": [
+              "this",
+              "who",
+              "we",
+              "human"
+            ],
+            "ans": 1,
+            "why": "shéi — who"
+          },
+          {
+            "q": "女朋友",
+            "en": "nǚ péng you",
+            "opts": [
+              "(question particle)",
+              "which",
+              "too",
+              "girlfriend"
+            ],
+            "ans": 3,
+            "why": "nǚ péng you — girlfriend"
+          },
+          {
+            "q": "哪",
+            "en": "nǎ",
+            "opts": [
+              "which",
+              "who",
+              "busy",
+              "we"
+            ],
+            "ans": 0,
+            "why": "nǎ — which"
+          },
+          {
+            "q": "国",
+            "en": "guó",
+            "opts": [
+              "country",
+              "this",
+              "job",
+              "girlfriend"
+            ],
+            "ans": 0,
+            "why": "guó — country"
+          },
+          {
+            "q": "她",
+            "en": "tā",
+            "opts": [
+              "(structural particle)",
+              "who",
+              "she",
+              "(question particle)"
+            ],
+            "ans": 2,
+            "why": "tā — she"
+          },
+          {
+            "q": "喂",
+            "en": "wèi",
+            "opts": [
+              "country",
+              "busy",
+              "hello",
+              "girlfriend"
+            ],
+            "ans": 2,
+            "why": "wèi — hello"
+          },
+          {
+            "q": "姐姐",
+            "en": "jiě jie",
+            "opts": [
+              "elder sister",
+              "human",
+              "hello",
+              "still"
+            ],
+            "ans": 0,
+            "why": "jiě jie — elder sister"
+          },
+          {
+            "q": "工作",
+            "en": "gōng zuò",
+            "opts": [
+              "job",
+              "(structural particle)",
+              "we",
+              "which"
+            ],
+            "ans": 0,
+            "why": "gōng zuò — job"
+          },
+          {
+            "q": "还",
+            "en": "hái",
+            "opts": [
+              "we",
+              "still",
+              "who",
+              "(structural particle)"
+            ],
+            "ans": 1,
+            "why": "hái — still"
+          },
+          {
+            "q": "忙",
+            "en": "máng",
+            "opts": [
+              "country",
+              "busy",
+              "which",
+              "elder sister"
+            ],
+            "ans": 1,
+            "why": "máng — busy"
+          },
+          {
+            "q": "吗",
+            "en": "ma",
+            "opts": [
+              "still",
+              "country",
+              "job",
+              "(question particle)"
+            ],
+            "ans": 3,
+            "why": "ma — (question particle)"
+          },
+          {
+            "q": "对",
+            "en": "duì",
+            "opts": [
+              "right",
+              "this",
+              "human",
+              "too"
+            ],
+            "ans": 0,
+            "why": "duì — right"
+          },
+          {
+            "q": "太",
+            "en": "tài",
+            "opts": [
+              "country",
+              "too",
+              "still",
+              "girlfriend"
+            ],
+            "ans": 1,
+            "why": "tài — too"
+          },
+          {
+            "q": "我们",
+            "en": "wǒ men",
+            "opts": [
+              "we",
+              "human",
+              "(structural particle)",
+              "who"
+            ],
+            "ans": 0,
+            "why": "wǒ men — we"
+          },
+          {
+            "q": "想",
+            "en": "xiǎng",
+            "opts": [
+              "we",
+              "girlfriend",
+              "she",
+              "miss"
+            ],
+            "ans": 3,
+            "why": "xiǎng — miss"
+          },
+          {
+            "q": "human",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "这",
+              "女朋友",
+              "人",
+              "对"
+            ],
+            "ans": 2,
+            "why": "→ 人 — human"
+          },
+          {
+            "q": "(structural particle)",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "的",
+              "我们",
+              "想",
+              "人"
+            ],
+            "ans": 0,
+            "why": "→ 的 — (structural particle)"
+          },
+          {
+            "q": "this",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "这",
+              "忙",
+              "的",
+              "我们"
+            ],
+            "ans": 0,
+            "why": "→ 这 — this"
           }
         ]
       },
@@ -1682,6 +2354,302 @@ const DATA = {
             "full": "今年",
             "ans": "年",
             "en": "this year"
+          }
+        ]
+      },
+      {
+        "id": "L4-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "有",
+            "en": "yǒu",
+            "opts": [
+              "have",
+              "how",
+              "year (of age)",
+              "family"
+            ],
+            "ans": 0,
+            "why": "yǒu — have"
+          },
+          {
+            "q": "多少",
+            "en": "duō shao",
+            "opts": [
+              "son",
+              "(measure word for family members)",
+              "how many/much",
+              "not have"
+            ],
+            "ans": 2,
+            "why": "duō shao — how many/much"
+          },
+          {
+            "q": "个",
+            "en": "gè",
+            "opts": [
+              "(question particle)",
+              "(general measure word)",
+              "he",
+              "have"
+            ],
+            "ans": 1,
+            "why": "gè — (general measure word)"
+          },
+          {
+            "q": "哥哥",
+            "en": "gē ge",
+            "opts": [
+              "son",
+              "elder brother",
+              "how",
+              "have"
+            ],
+            "ans": 1,
+            "why": "gē ge — elder brother"
+          },
+          {
+            "q": "呢",
+            "en": "ne",
+            "opts": [
+              "(question particle)",
+              "have",
+              "he",
+              "(measure word for family members)"
+            ],
+            "ans": 0,
+            "why": "ne — (question particle)"
+          },
+          {
+            "q": "没有",
+            "en": "méi yǒu",
+            "opts": [
+              "how many/much",
+              "elder brother",
+              "children",
+              "not have"
+            ],
+            "ans": 3,
+            "why": "méi yǒu — not have"
+          },
+          {
+            "q": "家",
+            "en": "jiā",
+            "opts": [
+              "children",
+              "year (of age)",
+              "family",
+              "mother"
+            ],
+            "ans": 2,
+            "why": "jiā — family"
+          },
+          {
+            "q": "几",
+            "en": "jǐ",
+            "opts": [
+              "how many",
+              "and",
+              "how many/much",
+              "younger sister"
+            ],
+            "ans": 0,
+            "why": "jǐ — how many"
+          },
+          {
+            "q": "口",
+            "en": "kǒu",
+            "opts": [
+              "(general measure word)",
+              "(measure word for family members)",
+              "how many/much",
+              "how"
+            ],
+            "ans": 1,
+            "why": "kǒu — (measure word for family members)"
+          },
+          {
+            "q": "爸爸",
+            "en": "bà ba",
+            "opts": [
+              "how",
+              "this year",
+              "father",
+              "year (of age)"
+            ],
+            "ans": 2,
+            "why": "bà ba — father"
+          },
+          {
+            "q": "妈妈",
+            "en": "mā ma",
+            "opts": [
+              "mother",
+              "(measure word for family members)",
+              "family",
+              "younger sister"
+            ],
+            "ans": 0,
+            "why": "mā ma — mother"
+          },
+          {
+            "q": "妹妹",
+            "en": "mèi mei",
+            "opts": [
+              "younger sister",
+              "(measure word for family members)",
+              "son",
+              "children"
+            ],
+            "ans": 0,
+            "why": "mèi mei — younger sister"
+          },
+          {
+            "q": "和",
+            "en": "hé",
+            "opts": [
+              "younger sister",
+              "this year",
+              "how many",
+              "and"
+            ],
+            "ans": 3,
+            "why": "hé — and"
+          },
+          {
+            "q": "儿子",
+            "en": "ér zi",
+            "opts": [
+              "not have",
+              "he",
+              "how many",
+              "son"
+            ],
+            "ans": 3,
+            "why": "ér zi — son"
+          },
+          {
+            "q": "孩子",
+            "en": "hái zi",
+            "opts": [
+              "(question particle)",
+              "children",
+              "how",
+              "(measure word for family members)"
+            ],
+            "ans": 1,
+            "why": "hái zi — children"
+          },
+          {
+            "q": "女儿",
+            "en": "nǚ ér",
+            "opts": [
+              "(general measure word)",
+              "how many",
+              "children",
+              "daughter"
+            ],
+            "ans": 3,
+            "why": "nǚ ér — daughter"
+          },
+          {
+            "q": "岁",
+            "en": "suì",
+            "opts": [
+              "son",
+              "children",
+              "elder brother",
+              "year (of age)"
+            ],
+            "ans": 3,
+            "why": "suì — year (of age)"
+          },
+          {
+            "q": "他",
+            "en": "tā",
+            "opts": [
+              "he",
+              "family",
+              "how many/much",
+              "father"
+            ],
+            "ans": 0,
+            "why": "tā — he"
+          },
+          {
+            "q": "今年",
+            "en": "jīn nián",
+            "opts": [
+              "elder brother",
+              "this year",
+              "father",
+              "son"
+            ],
+            "ans": 1,
+            "why": "jīn nián — this year"
+          },
+          {
+            "q": "多",
+            "en": "duō",
+            "opts": [
+              "not have",
+              "how",
+              "(of age) old",
+              "year (of age)"
+            ],
+            "ans": 1,
+            "why": "duō — how"
+          },
+          {
+            "q": "大",
+            "en": "dà",
+            "opts": [
+              "mother",
+              "how many/much",
+              "(of age) old",
+              "how many"
+            ],
+            "ans": 2,
+            "why": "dà — (of age) old"
+          },
+          {
+            "q": "have",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "孩子",
+              "有",
+              "爸爸",
+              "今年"
+            ],
+            "ans": 1,
+            "why": "→ 有 — have"
+          },
+          {
+            "q": "how many/much",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "岁",
+              "多少",
+              "大",
+              "妈妈"
+            ],
+            "ans": 1,
+            "why": "→ 多少 — how many/much"
+          },
+          {
+            "q": "(general measure word)",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "爸爸",
+              "和",
+              "岁",
+              "个"
+            ],
+            "ans": 3,
+            "why": "→ 个 — (general measure word)"
           }
         ]
       },
@@ -2273,6 +3241,314 @@ const DATA = {
             "full": "喜欢",
             "ans": "欢",
             "en": "like"
+          }
+        ]
+      },
+      {
+        "id": "L5-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "今天",
+            "en": "jīn tiān",
+            "opts": [
+              "cook",
+              "it",
+              "today",
+              "get off work"
+            ],
+            "ans": 2,
+            "why": "jīn tiān — today"
+          },
+          {
+            "q": "号",
+            "en": "hào",
+            "opts": [
+              "date",
+              "can",
+              "week",
+              "day"
+            ],
+            "ans": 0,
+            "why": "hào — date"
+          },
+          {
+            "q": "月",
+            "en": "yuè",
+            "opts": [
+              "week",
+              "today",
+              "month",
+              "like"
+            ],
+            "ans": 2,
+            "why": "yuè — month"
+          },
+          {
+            "q": "日",
+            "en": "rì",
+            "opts": [
+              "can",
+              "dish",
+              "day",
+              "cook"
+            ],
+            "ans": 2,
+            "why": "rì — day"
+          },
+          {
+            "q": "星期",
+            "en": "xīng qī",
+            "opts": [
+              "it",
+              "week",
+              "new",
+              "some"
+            ],
+            "ans": 1,
+            "why": "xīng qī — week"
+          },
+          {
+            "q": "星期日",
+            "en": "xīng qī rì",
+            "opts": [
+              "really",
+              "noodles",
+              "Sunday",
+              "new"
+            ],
+            "ans": 2,
+            "why": "xīng qī rì — Sunday"
+          },
+          {
+            "q": "星期天",
+            "en": "xīng qī tiān",
+            "opts": [
+              "Sunday",
+              "new",
+              "can",
+              "cook"
+            ],
+            "ans": 0,
+            "why": "xīng qī tiān — Sunday"
+          },
+          {
+            "q": "休息",
+            "en": "xiū xi",
+            "opts": [
+              "get off work",
+              "today",
+              "have a rest",
+              "jiaozi"
+            ],
+            "ans": 2,
+            "why": "xiū xi — have a rest"
+          },
+          {
+            "q": "会",
+            "en": "huì",
+            "opts": [
+              "today",
+              "can",
+              "some",
+              "week"
+            ],
+            "ans": 1,
+            "why": "huì — can"
+          },
+          {
+            "q": "做饭",
+            "en": "zuò fàn",
+            "opts": [
+              "today",
+              "cook",
+              "day",
+              "jiaozi"
+            ],
+            "ans": 1,
+            "why": "zuò fàn — cook"
+          },
+          {
+            "q": "做",
+            "en": "zuò",
+            "opts": [
+              "new",
+              "it",
+              "can",
+              "make"
+            ],
+            "ans": 3,
+            "why": "zuò — make"
+          },
+          {
+            "q": "面条儿",
+            "en": "miàn tiáor",
+            "opts": [
+              "get off work",
+              "really",
+              "noodles",
+              "jiaozi"
+            ],
+            "ans": 2,
+            "why": "miàn tiáor — noodles"
+          },
+          {
+            "q": "饺子",
+            "en": "jiǎo zi",
+            "opts": [
+              "like",
+              "some",
+              "dish",
+              "jiaozi"
+            ],
+            "ans": 3,
+            "why": "jiǎo zi — jiaozi"
+          },
+          {
+            "q": "一些",
+            "en": "yì xiē",
+            "opts": [
+              "like",
+              "today",
+              "some",
+              "it"
+            ],
+            "ans": 2,
+            "why": "yì xiē — some"
+          },
+          {
+            "q": "菜",
+            "en": "cài",
+            "opts": [
+              "can",
+              "get off work",
+              "jiaozi",
+              "dish"
+            ],
+            "ans": 3,
+            "why": "cài — dish"
+          },
+          {
+            "q": "下班",
+            "en": "xià bān",
+            "opts": [
+              "make",
+              "like",
+              "get off work",
+              "cook"
+            ],
+            "ans": 2,
+            "why": "xià bān — get off work"
+          },
+          {
+            "q": "新",
+            "en": "xīn",
+            "opts": [
+              "really",
+              "computer",
+              "new",
+              "noodles"
+            ],
+            "ans": 2,
+            "why": "xīn — new"
+          },
+          {
+            "q": "电脑",
+            "en": "diàn nǎo",
+            "opts": [
+              "computer",
+              "get off work",
+              "like",
+              "new"
+            ],
+            "ans": 0,
+            "why": "diàn nǎo — computer"
+          },
+          {
+            "q": "真",
+            "en": "zhēn",
+            "opts": [
+              "date",
+              "today",
+              "really",
+              "have a rest"
+            ],
+            "ans": 2,
+            "why": "zhēn — really"
+          },
+          {
+            "q": "好看",
+            "en": "hǎo kàn",
+            "opts": [
+              "it",
+              "good-looking",
+              "noodles",
+              "really"
+            ],
+            "ans": 1,
+            "why": "hǎo kàn — good-looking"
+          },
+          {
+            "q": "喜欢",
+            "en": "xǐ huan",
+            "opts": [
+              "jiaozi",
+              "make",
+              "today",
+              "like"
+            ],
+            "ans": 3,
+            "why": "xǐ huan — like"
+          },
+          {
+            "q": "它",
+            "en": "tā",
+            "opts": [
+              "date",
+              "new",
+              "it",
+              "some"
+            ],
+            "ans": 2,
+            "why": "tā — it"
+          },
+          {
+            "q": "today",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "面条儿",
+              "做饭",
+              "饺子",
+              "今天"
+            ],
+            "ans": 3,
+            "why": "→ 今天 — today"
+          },
+          {
+            "q": "date",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "真",
+              "会",
+              "号",
+              "做饭"
+            ],
+            "ans": 2,
+            "why": "→ 号 — date"
+          },
+          {
+            "q": "month",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "电脑",
+              "真",
+              "月",
+              "喜欢"
+            ],
+            "ans": 2,
+            "why": "→ 月 — month"
           }
         ]
       },
@@ -2902,6 +4178,314 @@ const DATA = {
         ]
       },
       {
+        "id": "L6-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "手机",
+            "en": "shǒu jī",
+            "opts": [
+              "(cooked) rice",
+              "cell phone",
+              "take",
+              "how"
+            ],
+            "ans": 1,
+            "why": "shǒu jī — cell phone"
+          },
+          {
+            "q": "电话",
+            "en": "diàn huà",
+            "opts": [
+              "tasty",
+              "telephone",
+              "how",
+              "want"
+            ],
+            "ans": 1,
+            "why": "diàn huà — telephone"
+          },
+          {
+            "q": "号",
+            "en": "hào",
+            "opts": [
+              "number",
+              "cell phone",
+              "there",
+              "taxi"
+            ],
+            "ans": 0,
+            "why": "hào — number"
+          },
+          {
+            "q": "明天",
+            "en": "míng tiān",
+            "opts": [
+              "go to",
+              "supermarket",
+              "buy",
+              "tomorrow"
+            ],
+            "ans": 3,
+            "why": "míng tiān — tomorrow"
+          },
+          {
+            "q": "去",
+            "en": "qù",
+            "opts": [
+              "eat",
+              "milk",
+              "supermarket",
+              "go to"
+            ],
+            "ans": 3,
+            "why": "qù — go to"
+          },
+          {
+            "q": "哪儿",
+            "en": "nǎr",
+            "opts": [
+              "milk",
+              "some",
+              "tasty",
+              "where"
+            ],
+            "ans": 3,
+            "why": "nǎr — where"
+          },
+          {
+            "q": "想",
+            "en": "xiǎng",
+            "opts": [
+              "want",
+              "dinner",
+              "tasty",
+              "thing"
+            ],
+            "ans": 0,
+            "why": "xiǎng — want"
+          },
+          {
+            "q": "超市",
+            "en": "chāo shì",
+            "opts": [
+              "how",
+              "supermarket",
+              "buy",
+              "some"
+            ],
+            "ans": 1,
+            "why": "chāo shì — supermarket"
+          },
+          {
+            "q": "买",
+            "en": "mǎi",
+            "opts": [
+              "cell phone",
+              "tasty",
+              "buy",
+              "supermarket"
+            ],
+            "ans": 2,
+            "why": "mǎi — buy"
+          },
+          {
+            "q": "东西",
+            "en": "dōng xi",
+            "opts": [
+              "want",
+              "take",
+              "dinner",
+              "thing"
+            ],
+            "ans": 3,
+            "why": "dōng xi — thing"
+          },
+          {
+            "q": "些",
+            "en": "xiē",
+            "opts": [
+              "(cooked) rice",
+              "supermarket",
+              "some",
+              "number"
+            ],
+            "ans": 2,
+            "why": "xiē — some"
+          },
+          {
+            "q": "牛奶",
+            "en": "niú nǎi",
+            "opts": [
+              "cell phone",
+              "milk",
+              "very",
+              "tomorrow"
+            ],
+            "ans": 1,
+            "why": "niú nǎi — milk"
+          },
+          {
+            "q": "吃",
+            "en": "chī",
+            "opts": [
+              "thing",
+              "tomorrow",
+              "cell phone",
+              "eat"
+            ],
+            "ans": 3,
+            "why": "chī — eat"
+          },
+          {
+            "q": "晚饭",
+            "en": "wǎn fàn",
+            "opts": [
+              "want",
+              "milk",
+              "dinner",
+              "number"
+            ],
+            "ans": 2,
+            "why": "wǎn fàn — dinner"
+          },
+          {
+            "q": "那边",
+            "en": "nà biān",
+            "opts": [
+              "there",
+              "dinner",
+              "take",
+              "some"
+            ],
+            "ans": 0,
+            "why": "nà biān — there"
+          },
+          {
+            "q": "包子",
+            "en": "bāo zi",
+            "opts": [
+              "milk",
+              "dinner",
+              "telephone",
+              "steamed stuffed bun"
+            ],
+            "ans": 3,
+            "why": "bāo zi — steamed stuffed bun"
+          },
+          {
+            "q": "非常",
+            "en": "fēi cháng",
+            "opts": [
+              "very",
+              "some",
+              "supermarket",
+              "taxi"
+            ],
+            "ans": 0,
+            "why": "fēi cháng — very"
+          },
+          {
+            "q": "好吃",
+            "en": "hǎo chī",
+            "opts": [
+              "take",
+              "tasty",
+              "telephone",
+              "go to"
+            ],
+            "ans": 1,
+            "why": "hǎo chī — tasty"
+          },
+          {
+            "q": "米饭",
+            "en": "mǐ fàn",
+            "opts": [
+              "supermarket",
+              "tasty",
+              "(cooked) rice",
+              "number"
+            ],
+            "ans": 2,
+            "why": "mǐ fàn — (cooked) rice"
+          },
+          {
+            "q": "怎么",
+            "en": "zěn me",
+            "opts": [
+              "milk",
+              "there",
+              "how",
+              "eat"
+            ],
+            "ans": 2,
+            "why": "zěn me — how"
+          },
+          {
+            "q": "坐",
+            "en": "zuò",
+            "opts": [
+              "taxi",
+              "take",
+              "some",
+              "tomorrow"
+            ],
+            "ans": 1,
+            "why": "zuò — take"
+          },
+          {
+            "q": "出租车",
+            "en": "chū zū chē",
+            "opts": [
+              "want",
+              "dinner",
+              "taxi",
+              "tasty"
+            ],
+            "ans": 2,
+            "why": "chū zū chē — taxi"
+          },
+          {
+            "q": "cell phone",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "手机",
+              "电话",
+              "去",
+              "那边"
+            ],
+            "ans": 0,
+            "why": "→ 手机 — cell phone"
+          },
+          {
+            "q": "telephone",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "些",
+              "吃",
+              "电话",
+              "出租车"
+            ],
+            "ans": 2,
+            "why": "→ 电话 — telephone"
+          },
+          {
+            "q": "number",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "号",
+              "去",
+              "出租车",
+              "电话"
+            ],
+            "ans": 0,
+            "why": "→ 号 — number"
+          }
+        ]
+      },
+      {
         "id": "L6-sentence",
         "title": "看拼音写句子",
         "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
@@ -3503,6 +5087,374 @@ const DATA = {
             "full": "分钟",
             "ans": "钟",
             "en": "minute"
+          }
+        ]
+      },
+      {
+        "id": "L7-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "现在",
+            "en": "xiàn zài",
+            "opts": [
+              "now",
+              "attend a class",
+              "home",
+              "thing"
+            ],
+            "ans": 0,
+            "why": "xiàn zài — now"
+          },
+          {
+            "q": "点",
+            "en": "diǎn",
+            "opts": [
+              "(early) morning",
+              "(suggestion particle)",
+              "o'clock",
+              "dismiss a class"
+            ],
+            "ans": 2,
+            "why": "diǎn — o'clock"
+          },
+          {
+            "q": "早上",
+            "en": "zǎo shang",
+            "opts": [
+              "class",
+              "now",
+              "afternoon",
+              "(early) morning"
+            ],
+            "ans": 3,
+            "why": "zǎo shang — (early) morning"
+          },
+          {
+            "q": "上午",
+            "en": "shàng wǔ",
+            "opts": [
+              "morning",
+              "shop",
+              "(declarative marker)",
+              "half"
+            ],
+            "ans": 0,
+            "why": "shàng wǔ — morning"
+          },
+          {
+            "q": "分",
+            "en": "fēn",
+            "opts": [
+              "inner",
+              "go to work",
+              "o'clock",
+              "minute"
+            ],
+            "ans": 3,
+            "why": "fēn — minute"
+          },
+          {
+            "q": "课",
+            "en": "kè",
+            "opts": [
+              "evening",
+              "class",
+              "after",
+              "(early) morning"
+            ],
+            "ans": 1,
+            "why": "kè — class"
+          },
+          {
+            "q": "下午",
+            "en": "xià wǔ",
+            "opts": [
+              "afternoon",
+              "after",
+              "now",
+              "evening"
+            ],
+            "ans": 0,
+            "why": "xià wǔ — afternoon"
+          },
+          {
+            "q": "见",
+            "en": "jiàn",
+            "opts": [
+              "half",
+              "attend a class",
+              "thing",
+              "meet"
+            ],
+            "ans": 3,
+            "why": "jiàn — meet"
+          },
+          {
+            "q": "吧",
+            "en": "ba",
+            "opts": [
+              "hospital",
+              "after",
+              "afternoon",
+              "(suggestion particle)"
+            ],
+            "ans": 3,
+            "why": "ba — (suggestion particle)"
+          },
+          {
+            "q": "电影院",
+            "en": "diàn yǐng yuàn",
+            "opts": [
+              "afternoon",
+              "after",
+              "cinema",
+              "go to work"
+            ],
+            "ans": 2,
+            "why": "diàn yǐng yuàn — cinema"
+          },
+          {
+            "q": "看",
+            "en": "kàn",
+            "opts": [
+              "class",
+              "attend a class",
+              "dismiss a class",
+              "watch"
+            ],
+            "ans": 3,
+            "why": "kàn — watch"
+          },
+          {
+            "q": "电影",
+            "en": "diàn yǐng",
+            "opts": [
+              "meet",
+              "movie",
+              "inner",
+              "dismiss a class"
+            ],
+            "ans": 1,
+            "why": "diàn yǐng — movie"
+          },
+          {
+            "q": "事",
+            "en": "shì",
+            "opts": [
+              "thing",
+              "home",
+              "cinema",
+              "morning"
+            ],
+            "ans": 0,
+            "why": "shì — thing"
+          },
+          {
+            "q": "上课",
+            "en": "shàng kè",
+            "opts": [
+              "now",
+              "attend a class",
+              "hospital",
+              "afternoon"
+            ],
+            "ans": 1,
+            "why": "shàng kè — attend a class"
+          },
+          {
+            "q": "呢",
+            "en": "ne",
+            "opts": [
+              "o'clock",
+              "half",
+              "(declarative marker)",
+              "meet"
+            ],
+            "ans": 2,
+            "why": "ne — (declarative marker)"
+          },
+          {
+            "q": "半",
+            "en": "bàn",
+            "opts": [
+              "watch",
+              "half",
+              "dismiss a class",
+              "morning"
+            ],
+            "ans": 1,
+            "why": "bàn — half"
+          },
+          {
+            "q": "下课",
+            "en": "xià kè",
+            "opts": [
+              "dismiss a class",
+              "(suggestion particle)",
+              "after",
+              "(early) morning"
+            ],
+            "ans": 0,
+            "why": "xià kè — dismiss a class"
+          },
+          {
+            "q": "在",
+            "en": "zài",
+            "opts": [
+              "shop",
+              "be at/in/on",
+              "inner",
+              "o'clock"
+            ],
+            "ans": 1,
+            "why": "zài — be at/in/on"
+          },
+          {
+            "q": "家",
+            "en": "jiā",
+            "opts": [
+              "go to work",
+              "home",
+              "thing",
+              "inner"
+            ],
+            "ans": 1,
+            "why": "jiā — home"
+          },
+          {
+            "q": "里",
+            "en": "lǐ",
+            "opts": [
+              "thing",
+              "half",
+              "vegetable",
+              "inner"
+            ],
+            "ans": 3,
+            "why": "lǐ — inner"
+          },
+          {
+            "q": "晚上",
+            "en": "wǎn shang",
+            "opts": [
+              "evening",
+              "inner",
+              "afternoon",
+              "attend a class"
+            ],
+            "ans": 0,
+            "why": "wǎn shang — evening"
+          },
+          {
+            "q": "医院",
+            "en": "yī yuàn",
+            "opts": [
+              "dismiss a class",
+              "o'clock",
+              "be at/in/on",
+              "hospital"
+            ],
+            "ans": 3,
+            "why": "yī yuàn — hospital"
+          },
+          {
+            "q": "上班",
+            "en": "shàng bān",
+            "opts": [
+              "o'clock",
+              "dismiss a class",
+              "(declarative marker)",
+              "go to work"
+            ],
+            "ans": 3,
+            "why": "shàng bān — go to work"
+          },
+          {
+            "q": "店",
+            "en": "diàn",
+            "opts": [
+              "o'clock",
+              "(declarative marker)",
+              "shop",
+              "thing"
+            ],
+            "ans": 2,
+            "why": "diàn — shop"
+          },
+          {
+            "q": "菜",
+            "en": "cài",
+            "opts": [
+              "after",
+              "meet",
+              "vegetable",
+              "movie"
+            ],
+            "ans": 2,
+            "why": "cài — vegetable"
+          },
+          {
+            "q": "分钟",
+            "en": "fēn zhōng",
+            "opts": [
+              "movie",
+              "inner",
+              "(early) morning",
+              "minute"
+            ],
+            "ans": 3,
+            "why": "fēn zhōng — minute"
+          },
+          {
+            "q": "后",
+            "en": "hòu",
+            "opts": [
+              "meet",
+              "o'clock",
+              "after",
+              "half"
+            ],
+            "ans": 2,
+            "why": "hòu — after"
+          },
+          {
+            "q": "now",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "里",
+              "见",
+              "半",
+              "现在"
+            ],
+            "ans": 3,
+            "why": "→ 现在 — now"
+          },
+          {
+            "q": "o'clock",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "菜",
+              "现在",
+              "事",
+              "点"
+            ],
+            "ans": 3,
+            "why": "→ 点 — o'clock"
+          },
+          {
+            "q": "(early) morning",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "点",
+              "家",
+              "早上",
+              "电影"
+            ],
+            "ans": 2,
+            "why": "→ 早上 — (early) morning"
           }
         ]
       },
@@ -4114,6 +6066,326 @@ const DATA = {
             "full": "工作",
             "ans": "作",
             "en": "work"
+          }
+        ]
+      },
+      {
+        "id": "L8-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word. A few go the other way — pick the Chinese word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "房间",
+            "en": "fáng jiān",
+            "opts": [
+              "down; under (position word)",
+              "bookstore",
+              "room",
+              "doctor"
+            ],
+            "ans": 2,
+            "why": "fáng jiān — room"
+          },
+          {
+            "q": "外",
+            "en": "wài",
+            "opts": [
+              "lunch",
+              "outside",
+              "cat",
+              "bookstore"
+            ],
+            "ans": 1,
+            "why": "wài — outside"
+          },
+          {
+            "q": "只",
+            "en": "zhī",
+            "opts": [
+              "not (have)",
+              "patient",
+              "(measure word for animals)",
+              "pretty"
+            ],
+            "ans": 2,
+            "why": "zhī — (measure word for animals)"
+          },
+          {
+            "q": "小",
+            "en": "xiǎo",
+            "opts": [
+              "down; under (position word)",
+              "outside",
+              "pretty",
+              "small"
+            ],
+            "ans": 3,
+            "why": "xiǎo — small"
+          },
+          {
+            "q": "猫",
+            "en": "māo",
+            "opts": [
+              "cat",
+              "down; under (position word)",
+              "meal",
+              "small"
+            ],
+            "ans": 0,
+            "why": "māo — cat"
+          },
+          {
+            "q": "没",
+            "en": "méi",
+            "opts": [
+              "outside",
+              "cat",
+              "not (have)",
+              "bookstore"
+            ],
+            "ans": 2,
+            "why": "méi — not (have)"
+          },
+          {
+            "q": "看见",
+            "en": "kàn jiàn",
+            "opts": [
+              "not (have)",
+              "pretty",
+              "see",
+              "down; under (position word)"
+            ],
+            "ans": 2,
+            "why": "kàn jiàn — see"
+          },
+          {
+            "q": "桌子",
+            "en": "zhuō zi",
+            "opts": [
+              "many",
+              "doctor",
+              "at/in (preposition)",
+              "table"
+            ],
+            "ans": 3,
+            "why": "zhuō zi — table"
+          },
+          {
+            "q": "下",
+            "en": "xià",
+            "opts": [
+              "table",
+              "(measure word for animals)",
+              "down; under (position word)",
+              "work"
+            ],
+            "ans": 2,
+            "why": "xià — down; under (position word)"
+          },
+          {
+            "q": "漂亮",
+            "en": "piào liang",
+            "opts": [
+              "meal",
+              "lunch",
+              "down; under (position word)",
+              "pretty"
+            ],
+            "ans": 3,
+            "why": "piào liang — pretty"
+          },
+          {
+            "q": "在",
+            "en": "zài",
+            "opts": [
+              "at/in (preposition)",
+              "many",
+              "meal",
+              "room"
+            ],
+            "ans": 0,
+            "why": "zài — at/in (preposition)"
+          },
+          {
+            "q": "学校",
+            "en": "xué xiào",
+            "opts": [
+              "outside",
+              "room",
+              "bookstore",
+              "school"
+            ],
+            "ans": 3,
+            "why": "xué xiào — school"
+          },
+          {
+            "q": "书店",
+            "en": "shū diàn",
+            "opts": [
+              "see",
+              "down; under (position word)",
+              "bookstore",
+              "small"
+            ],
+            "ans": 2,
+            "why": "shū diàn — bookstore"
+          },
+          {
+            "q": "前",
+            "en": "qián",
+            "opts": [
+              "bookstore",
+              "meal",
+              "lunch",
+              "front"
+            ],
+            "ans": 3,
+            "why": "qián — front"
+          },
+          {
+            "q": "能",
+            "en": "néng",
+            "opts": [
+              "can",
+              "many",
+              "see",
+              "not (have)"
+            ],
+            "ans": 0,
+            "why": "néng — can"
+          },
+          {
+            "q": "到",
+            "en": "dào",
+            "opts": [
+              "school",
+              "front",
+              "meal",
+              "arrive"
+            ],
+            "ans": 3,
+            "why": "dào — arrive"
+          },
+          {
+            "q": "午饭",
+            "en": "wǔ fàn",
+            "opts": [
+              "arrive",
+              "cat",
+              "patient",
+              "lunch"
+            ],
+            "ans": 3,
+            "why": "wǔ fàn — lunch"
+          },
+          {
+            "q": "饭",
+            "en": "fàn",
+            "opts": [
+              "can",
+              "meal",
+              "outside",
+              "not (have)"
+            ],
+            "ans": 1,
+            "why": "fàn — meal"
+          },
+          {
+            "q": "大",
+            "en": "dà",
+            "opts": [
+              "down; under (position word)",
+              "big",
+              "cat",
+              "can"
+            ],
+            "ans": 1,
+            "why": "dà — big"
+          },
+          {
+            "q": "病人",
+            "en": "bìng rén",
+            "opts": [
+              "(measure word for animals)",
+              "arrive",
+              "small",
+              "patient"
+            ],
+            "ans": 3,
+            "why": "bìng rén — patient"
+          },
+          {
+            "q": "多",
+            "en": "duō",
+            "opts": [
+              "not (have)",
+              "many",
+              "doctor",
+              "front"
+            ],
+            "ans": 1,
+            "why": "duō — many"
+          },
+          {
+            "q": "医生",
+            "en": "yī shēng",
+            "opts": [
+              "not (have)",
+              "patient",
+              "doctor",
+              "at/in (preposition)"
+            ],
+            "ans": 2,
+            "why": "yī shēng — doctor"
+          },
+          {
+            "q": "工作",
+            "en": "gōng zuò",
+            "opts": [
+              "at/in (preposition)",
+              "school",
+              "small",
+              "work"
+            ],
+            "ans": 3,
+            "why": "gōng zuò — work"
+          },
+          {
+            "q": "room",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "房间",
+              "猫",
+              "到",
+              "工作"
+            ],
+            "ans": 0,
+            "why": "→ 房间 — room"
+          },
+          {
+            "q": "outside",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "没",
+              "外",
+              "漂亮",
+              "能"
+            ],
+            "ans": 1,
+            "why": "→ 外 — outside"
+          },
+          {
+            "q": "(measure word for animals)",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "能",
+              "只",
+              "前",
+              "漂亮"
+            ],
+            "ans": 1,
+            "why": "→ 只 — (measure word for animals)"
           }
         ]
       },
@@ -4861,6 +7133,126 @@ const DATA = {
             ],
             "ans": 2,
             "why": "xué xí — to study"
+          },
+          {
+            "q": "边",
+            "en": "bian",
+            "opts": [
+              "(ordinal number marker)",
+              "(locality suffix)",
+              "dog",
+              "(measure word for families/enterprises)"
+            ],
+            "ans": 1,
+            "why": "bian — (locality suffix)"
+          },
+          {
+            "q": "家",
+            "en": "jiā",
+            "opts": [
+              "pleasant to hear",
+              "(measure word for families/enterprises)",
+              "day",
+              "dog"
+            ],
+            "ans": 1,
+            "why": "jiā — (measure word for families/enterprises)"
+          },
+          {
+            "q": "那个",
+            "en": "nà ge",
+            "opts": [
+              "friend",
+              "that",
+              "with (preposition)",
+              "song"
+            ],
+            "ans": 1,
+            "why": "nà ge — that"
+          },
+          {
+            "q": "上",
+            "en": "shang",
+            "opts": [
+              "(measure word for families/enterprises)",
+              "(positional word) upper position",
+              "(locality suffix)",
+              "book"
+            ],
+            "ans": 1,
+            "why": "shang — (positional word) upper position"
+          },
+          {
+            "q": "本",
+            "en": "běn",
+            "opts": [
+              "with (preposition)",
+              "(measure word for books)",
+              "song",
+              "study"
+            ],
+            "ans": 1,
+            "why": "běn — (measure word for books)"
+          },
+          {
+            "q": "那",
+            "en": "nà",
+            "opts": [
+              "study",
+              "(ordinal number marker)",
+              "(measure word for families/enterprises)",
+              "that"
+            ],
+            "ans": 3,
+            "why": "nà — that"
+          },
+          {
+            "q": "第",
+            "en": "dì",
+            "opts": [
+              "(positional word) upper position",
+              "(ordinal number marker)",
+              "television",
+              "read a book"
+            ],
+            "ans": 1,
+            "why": "dì — (ordinal number marker)"
+          },
+          {
+            "q": "做",
+            "en": "zuò",
+            "opts": [
+              "chair",
+              "dog",
+              "book",
+              "do"
+            ],
+            "ans": 3,
+            "why": "zuò — do"
+          },
+          {
+            "q": "和",
+            "en": "hé",
+            "opts": [
+              "with (preposition)",
+              "chair",
+              "dog",
+              "(positional word) upper position"
+            ],
+            "ans": 0,
+            "why": "hé — with (preposition)"
+          },
+          {
+            "q": "歌",
+            "en": "gē",
+            "opts": [
+              "(measure word for books)",
+              "sing",
+              "song",
+              "chair"
+            ],
+            "ans": 2,
+            "why": "gē — song"
           },
           {
             "q": "to sing",
@@ -5768,6 +8160,78 @@ const DATA = {
             "why": "chuān — to wear"
           },
           {
+            "q": "这儿",
+            "en": "zhèr",
+            "opts": [
+              "jin (unit of weight)",
+              "clothes",
+              "these",
+              "here"
+            ],
+            "ans": 3,
+            "why": "zhèr — here"
+          },
+          {
+            "q": "件",
+            "en": "jiàn",
+            "opts": [
+              "yuan",
+              "cup",
+              "shop",
+              "piece (measure word)"
+            ],
+            "ans": 3,
+            "why": "jiàn — piece (measure word)"
+          },
+          {
+            "q": "元",
+            "en": "yuán",
+            "opts": [
+              "yuan",
+              "apple",
+              "those",
+              "jin (unit of weight)"
+            ],
+            "ans": 0,
+            "why": "yuán — yuan"
+          },
+          {
+            "q": "女",
+            "en": "nǚ",
+            "opts": [
+              "female",
+              "piece (measure word)",
+              "shop",
+              "wear"
+            ],
+            "ans": 0,
+            "why": "nǚ — female"
+          },
+          {
+            "q": "男",
+            "en": "nán",
+            "opts": [
+              "male",
+              "(measure word for money)",
+              "clothes",
+              "wear"
+            ],
+            "ans": 0,
+            "why": "nán — male"
+          },
+          {
+            "q": "那儿",
+            "en": "nàr",
+            "opts": [
+              "jin (unit of weight)",
+              "(measure word for money)",
+              "there",
+              "cup"
+            ],
+            "ans": 2,
+            "why": "nàr — there"
+          },
+          {
             "q": "shop assistant",
             "en": "(pick the Chinese)",
             "opts": [
@@ -6670,6 +9134,102 @@ const DATA = {
             ],
             "ans": 0,
             "why": "xiǎo péng yǒu — child"
+          },
+          {
+            "q": "车",
+            "en": "chē",
+            "opts": [
+              "vehicle",
+              "restaurant",
+              "get up",
+              "drive (a vehicle)"
+            ],
+            "ans": 0,
+            "why": "chē — vehicle"
+          },
+          {
+            "q": "在",
+            "en": "zài",
+            "opts": [
+              "restaurant",
+              "(progressive aspect marker)",
+              "want",
+              "ask"
+            ],
+            "ans": 1,
+            "why": "zài — (progressive aspect marker)"
+          },
+          {
+            "q": "学",
+            "en": "xué",
+            "opts": [
+              "study",
+              "restaurant",
+              "child",
+              "speak"
+            ],
+            "ans": 0,
+            "why": "xué — study"
+          },
+          {
+            "q": "睡",
+            "en": "shuì",
+            "opts": [
+              "university",
+              "drive (a vehicle)",
+              "sleep",
+              "yesterday"
+            ],
+            "ans": 2,
+            "why": "shuì — sleep"
+          },
+          {
+            "q": "那里",
+            "en": "nà lǐ",
+            "opts": [
+              "child",
+              "there",
+              "college/university student",
+              "(a point in) time"
+            ],
+            "ans": 1,
+            "why": "nà lǐ — there"
+          },
+          {
+            "q": "对",
+            "en": "duì",
+            "opts": [
+              "in the process of",
+              "younger brother",
+              "know",
+              "to"
+            ],
+            "ans": 3,
+            "why": "duì — to"
+          },
+          {
+            "q": "说",
+            "en": "shuō",
+            "opts": [
+              "child",
+              "speak",
+              "university",
+              "want"
+            ],
+            "ans": 1,
+            "why": "shuō — speak"
+          },
+          {
+            "q": "要",
+            "en": "yào",
+            "opts": [
+              "ask",
+              "want",
+              "(progressive aspect marker)",
+              "where"
+            ],
+            "ans": 1,
+            "why": "yào — want"
           },
           {
             "q": "to get up",
@@ -8635,6 +11195,54 @@ const DATA = {
             "why": "shuǐ — water"
           },
           {
+            "q": "天",
+            "en": "tiān",
+            "opts": [
+              "company",
+              "weather",
+              "a little; some",
+              "here"
+            ],
+            "ans": 1,
+            "why": "tiān — weather"
+          },
+          {
+            "q": "了",
+            "en": "le",
+            "opts": [
+              "drink",
+              "medicine",
+              "(change of state particle)",
+              "again (later); then"
+            ],
+            "ans": 2,
+            "why": "le — (change of state particle)"
+          },
+          {
+            "q": "雨",
+            "en": "yǔ",
+            "opts": [
+              "water",
+              "rain",
+              "fall ill",
+              "(of a patient) see a doctor"
+            ],
+            "ans": 1,
+            "why": "yǔ — rain"
+          },
+          {
+            "q": "下",
+            "en": "xià",
+            "opts": [
+              "hot; warm",
+              "come",
+              "(of rain, snow) come down",
+              "here"
+            ],
+            "ans": 2,
+            "why": "xià — (of rain, snow) come down"
+          },
+          {
             "q": "to feel",
             "en": "(pick the Chinese)",
             "opts": [
@@ -9109,6 +11717,3561 @@ const DATA = {
         ]
       }
     ]
+  },
+  "13": {
+    "title": "Lesson 13 — 请给我一杯茶 (I'll have a cup of tea, please)",
+    "sections": [
+      {
+        "id": "L13-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "kě yǐ",
+            "en": "can; may",
+            "ans": "可以"
+          },
+          {
+            "py": "zài",
+            "en": "once more; again",
+            "ans": "再"
+          },
+          {
+            "py": "wèn tí",
+            "en": "question; problem",
+            "ans": "问题"
+          },
+          {
+            "py": "mài",
+            "en": "sell",
+            "ans": "卖"
+          },
+          {
+            "py": "dǎ diàn huà",
+            "en": "make a phone call",
+            "ans": "打电话"
+          },
+          {
+            "py": "yí xià",
+            "en": "once; briefly (after a verb)",
+            "ans": "一下"
+          },
+          {
+            "py": "fú wù yuán",
+            "en": "attendant; waiter",
+            "ans": "服务员"
+          },
+          {
+            "py": "nǚ shì",
+            "en": "lady; madam",
+            "ans": "女士"
+          },
+          {
+            "py": "qǐng",
+            "en": "please",
+            "ans": "请"
+          },
+          {
+            "py": "zuò",
+            "en": "sit",
+            "ans": "坐"
+          },
+          {
+            "py": "gěi",
+            "en": "give",
+            "ans": "给"
+          },
+          {
+            "py": "bēi",
+            "en": "cup; glass (measure word)",
+            "ans": "杯"
+          },
+          {
+            "py": "yào",
+            "en": "want; ask for",
+            "ans": "要"
+          },
+          {
+            "py": "zǎo fàn",
+            "en": "breakfast",
+            "ans": "早饭"
+          },
+          {
+            "py": "zhè ge",
+            "en": "this (one)",
+            "ans": "这个"
+          },
+          {
+            "py": "miàn bāo",
+            "en": "bread",
+            "ans": "面包"
+          },
+          {
+            "py": "jī dàn",
+            "en": "(hen's) egg",
+            "ans": "鸡蛋"
+          },
+          {
+            "py": "xiān sheng",
+            "en": "gentleman; sir",
+            "ans": "先生"
+          },
+          {
+            "py": "yí bàn",
+            "en": "one half",
+            "ans": "一半"
+          },
+          {
+            "py": "chá",
+            "en": "tea",
+            "ans": "茶"
+          }
+        ]
+      },
+      {
+        "id": "L13-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "kě yǐ",
+            "show": "可＿",
+            "full": "可以",
+            "ans": "以",
+            "en": "can; may"
+          },
+          {
+            "py": "wèn tí",
+            "show": "问＿",
+            "full": "问题",
+            "ans": "题",
+            "en": "question; problem"
+          },
+          {
+            "py": "dǎ diàn huà",
+            "show": "打＿＿",
+            "full": "打电话",
+            "ans": "电话",
+            "en": "make a phone call"
+          },
+          {
+            "py": "yí xià",
+            "show": "一＿",
+            "full": "一下",
+            "ans": "下",
+            "en": "once; briefly (after a verb)"
+          },
+          {
+            "py": "fú wù yuán",
+            "show": "服＿＿",
+            "full": "服务员",
+            "ans": "务员",
+            "en": "attendant; waiter"
+          },
+          {
+            "py": "nǚ shì",
+            "show": "女＿",
+            "full": "女士",
+            "ans": "士",
+            "en": "lady; madam"
+          },
+          {
+            "py": "zǎo fàn",
+            "show": "早＿",
+            "full": "早饭",
+            "ans": "饭",
+            "en": "breakfast"
+          },
+          {
+            "py": "zhè ge",
+            "show": "这＿",
+            "full": "这个",
+            "ans": "个",
+            "en": "this (one)"
+          },
+          {
+            "py": "miàn bāo",
+            "show": "面＿",
+            "full": "面包",
+            "ans": "包",
+            "en": "bread"
+          },
+          {
+            "py": "jī dàn",
+            "show": "鸡＿",
+            "full": "鸡蛋",
+            "ans": "蛋",
+            "en": "(hen's) egg"
+          },
+          {
+            "py": "xiān sheng",
+            "show": "先＿",
+            "full": "先生",
+            "ans": "生",
+            "en": "gentleman; sir"
+          },
+          {
+            "py": "yí bàn",
+            "show": "一＿",
+            "full": "一半",
+            "ans": "半",
+            "en": "one half"
+          }
+        ]
+      },
+      {
+        "id": "L13-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "可以",
+            "en": "kě yǐ",
+            "opts": [
+              "can; may",
+              "make a phone call",
+              "tea",
+              "(hen's) egg"
+            ],
+            "ans": 0,
+            "why": "kě yǐ — can; may"
+          },
+          {
+            "q": "再",
+            "en": "zài",
+            "opts": [
+              "breakfast",
+              "once more; again",
+              "sell",
+              "this (one)"
+            ],
+            "ans": 1,
+            "why": "zài — once more; again"
+          },
+          {
+            "q": "问题",
+            "en": "wèn tí",
+            "opts": [
+              "tea",
+              "please",
+              "question; problem",
+              "lady; madam"
+            ],
+            "ans": 2,
+            "why": "wèn tí — question; problem"
+          },
+          {
+            "q": "卖",
+            "en": "mài",
+            "opts": [
+              "cup; glass (measure word)",
+              "sell",
+              "want; ask for",
+              "bread"
+            ],
+            "ans": 1,
+            "why": "mài — sell"
+          },
+          {
+            "q": "打电话",
+            "en": "dǎ diàn huà",
+            "opts": [
+              "once more; again",
+              "one half",
+              "gentleman; sir",
+              "make a phone call"
+            ],
+            "ans": 3,
+            "why": "dǎ diàn huà — make a phone call"
+          },
+          {
+            "q": "一下",
+            "en": "yí xià",
+            "opts": [
+              "breakfast",
+              "once; briefly (after a verb)",
+              "one half",
+              "attendant; waiter"
+            ],
+            "ans": 1,
+            "why": "yí xià — once; briefly (after a verb)"
+          },
+          {
+            "q": "服务员",
+            "en": "fú wù yuán",
+            "opts": [
+              "one half",
+              "attendant; waiter",
+              "want; ask for",
+              "this (one)"
+            ],
+            "ans": 1,
+            "why": "fú wù yuán — attendant; waiter"
+          },
+          {
+            "q": "女士",
+            "en": "nǚ shì",
+            "opts": [
+              "lady; madam",
+              "want; ask for",
+              "gentleman; sir",
+              "sell"
+            ],
+            "ans": 0,
+            "why": "nǚ shì — lady; madam"
+          },
+          {
+            "q": "请",
+            "en": "qǐng",
+            "opts": [
+              "breakfast",
+              "once more; again",
+              "please",
+              "this (one)"
+            ],
+            "ans": 2,
+            "why": "qǐng — please"
+          },
+          {
+            "q": "坐",
+            "en": "zuò",
+            "opts": [
+              "make a phone call",
+              "bread",
+              "one half",
+              "sit"
+            ],
+            "ans": 3,
+            "why": "zuò — sit"
+          },
+          {
+            "q": "给",
+            "en": "gěi",
+            "opts": [
+              "sell",
+              "give",
+              "cup; glass (measure word)",
+              "please"
+            ],
+            "ans": 1,
+            "why": "gěi — give"
+          },
+          {
+            "q": "杯",
+            "en": "bēi",
+            "opts": [
+              "cup; glass (measure word)",
+              "attendant; waiter",
+              "(hen's) egg",
+              "breakfast"
+            ],
+            "ans": 0,
+            "why": "bēi — cup; glass (measure word)"
+          },
+          {
+            "q": "要",
+            "en": "yào",
+            "opts": [
+              "give",
+              "want; ask for",
+              "this (one)",
+              "(hen's) egg"
+            ],
+            "ans": 1,
+            "why": "yào — want; ask for"
+          },
+          {
+            "q": "早饭",
+            "en": "zǎo fàn",
+            "opts": [
+              "this (one)",
+              "breakfast",
+              "(hen's) egg",
+              "bread"
+            ],
+            "ans": 1,
+            "why": "zǎo fàn — breakfast"
+          },
+          {
+            "q": "这个",
+            "en": "zhè ge",
+            "opts": [
+              "this (one)",
+              "(hen's) egg",
+              "make a phone call",
+              "sell"
+            ],
+            "ans": 0,
+            "why": "zhè ge — this (one)"
+          },
+          {
+            "q": "面包",
+            "en": "miàn bāo",
+            "opts": [
+              "please",
+              "make a phone call",
+              "bread",
+              "one half"
+            ],
+            "ans": 2,
+            "why": "miàn bāo — bread"
+          },
+          {
+            "q": "鸡蛋",
+            "en": "jī dàn",
+            "opts": [
+              "sit",
+              "(hen's) egg",
+              "one half",
+              "once; briefly (after a verb)"
+            ],
+            "ans": 1,
+            "why": "jī dàn — (hen's) egg"
+          },
+          {
+            "q": "先生",
+            "en": "xiān sheng",
+            "opts": [
+              "gentleman; sir",
+              "want; ask for",
+              "sit",
+              "one half"
+            ],
+            "ans": 0,
+            "why": "xiān sheng — gentleman; sir"
+          },
+          {
+            "q": "一半",
+            "en": "yí bàn",
+            "opts": [
+              "one half",
+              "sit",
+              "(hen's) egg",
+              "cup; glass (measure word)"
+            ],
+            "ans": 0,
+            "why": "yí bàn — one half"
+          },
+          {
+            "q": "茶",
+            "en": "chá",
+            "opts": [
+              "one half",
+              "(hen's) egg",
+              "can; may",
+              "tea"
+            ],
+            "ans": 3,
+            "why": "chá — tea"
+          },
+          {
+            "q": "can; may",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "鸡蛋",
+              "可以",
+              "坐",
+              "杯"
+            ],
+            "ans": 1,
+            "why": "→ 可以 — can; may"
+          },
+          {
+            "q": "once more; again",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "要",
+              "鸡蛋",
+              "再",
+              "给"
+            ],
+            "ans": 2,
+            "why": "→ 再 — once more; again"
+          },
+          {
+            "q": "question; problem",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "坐",
+              "问题",
+              "女士",
+              "鸡蛋"
+            ],
+            "ans": 1,
+            "why": "→ 问题 — question; problem"
+          }
+        ]
+      },
+      {
+        "id": "L13-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "wáng lǎo shī, wǒ kě yǐ zài wèn nín yí gè wèn tí ma?",
+            "en": "Ms. Wang, may I ask you one more question?",
+            "ans": "王老师，我可以再问您一个问题吗？",
+            "alts": [
+              "王老师，我可以再问你一个问题吗？"
+            ]
+          },
+          {
+            "py": "kě yǐ. nǐ yǒu shén me wèn tí?",
+            "en": "Sure. What's your question?",
+            "ans": "可以。你有什么问题？",
+            "alts": []
+          },
+          {
+            "py": "nà ge xiǎo diàn mài bù mài shǒu jī?",
+            "en": "Does that little shop sell phones?",
+            "ans": "那个小店卖不卖手机？",
+            "alts": []
+          },
+          {
+            "py": "wǒ bù zhī dào. nǐ kě yǐ dǎ diàn huà wèn yí xià.",
+            "en": "I don't know. You can call and ask.",
+            "ans": "我不知道。你可以打电话问一下。",
+            "alts": []
+          },
+          {
+            "py": "nǚ shì, qǐng zuò! nín hē shén me?",
+            "en": "Madam, please sit. What would you like to drink?",
+            "ans": "女士，请坐！您喝什么？",
+            "alts": []
+          },
+          {
+            "py": "qǐng gěi wǒ yì bēi niú nǎi.",
+            "en": "Please give me a glass of milk.",
+            "ans": "请给我一杯牛奶。",
+            "alts": [
+              "请给我一杯牛奶"
+            ]
+          },
+          {
+            "py": "wǒ hái méi chī zǎo fàn.",
+            "en": "I haven't had breakfast yet.",
+            "ans": "我还没吃早饭。",
+            "alts": []
+          },
+          {
+            "py": "zài yào zhè ge miàn bāo hé jī dàn ba.",
+            "en": "I'll also have this bread and eggs.",
+            "ans": "再要这个面包和鸡蛋吧。",
+            "alts": [
+              "再要这个面包和鸡蛋。"
+            ]
+          },
+          {
+            "py": "wǒ yào yì jīn jiǎo zi.",
+            "en": "I'd like a jin of dumplings.",
+            "ans": "我要一斤饺子。",
+            "alts": []
+          },
+          {
+            "py": "tài duō le, wǒ yào yí bàn ba.",
+            "en": "That's too much — I'll have half.",
+            "ans": "太多了，我要一半吧。",
+            "alts": []
+          },
+          {
+            "py": "qǐng gěi wǒ yì bēi chá ba.",
+            "en": "Please give me a cup of tea.",
+            "ans": "请给我一杯茶吧。",
+            "alts": [
+              "请给我一杯茶。"
+            ]
+          },
+          {
+            "py": "nǐ kàn yí xià zhè ge.",
+            "en": "Take a look at this.",
+            "ans": "你看一下这个。",
+            "alts": []
+          },
+          {
+            "py": "wǒ kě yǐ zuò ma?",
+            "en": "May I sit here?",
+            "ans": "我可以坐吗？",
+            "alts": []
+          },
+          {
+            "py": "xiān sheng, nín yào shén me?",
+            "en": "Sir, what would you like?",
+            "ans": "先生，您要什么？",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L13-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "可以",
+            "en": "can; may",
+            "ans": "kě yǐ"
+          },
+          {
+            "zh": "问题",
+            "en": "question; problem",
+            "ans": "wèn tí"
+          },
+          {
+            "zh": "服务员",
+            "en": "attendant; waiter",
+            "ans": "fú wù yuán"
+          },
+          {
+            "zh": "女士",
+            "en": "lady; madam",
+            "ans": "nǚ shì"
+          },
+          {
+            "zh": "早饭",
+            "en": "breakfast",
+            "ans": "zǎo fàn"
+          },
+          {
+            "zh": "鸡蛋",
+            "en": "(hen's) egg",
+            "ans": "jī dàn"
+          },
+          {
+            "zh": "一半",
+            "en": "one half",
+            "ans": "yí bàn"
+          }
+        ]
+      },
+      {
+        "id": "L13-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "问题",
+          "打电话",
+          "早饭",
+          "面包",
+          "一半",
+          "女士",
+          "茶",
+          "可以"
+        ],
+        "items": [
+          {
+            "s": "我可以再问您一个___吗？",
+            "en": "May I ask you one more question?",
+            "ans": "问题"
+          },
+          {
+            "s": "你可以___问一下。",
+            "en": "You can call and ask.",
+            "ans": "打电话"
+          },
+          {
+            "s": "我还没吃___，再要这个面包吧。",
+            "en": "I haven't had breakfast — I'll have this bread too.",
+            "ans": "早饭"
+          },
+          {
+            "s": "再要这个___和鸡蛋吧。",
+            "en": "I'll also have this bread and eggs.",
+            "ans": "面包"
+          },
+          {
+            "s": "40个太多了，我要___吧。",
+            "en": "40 is too many — I'll have half.",
+            "ans": "一半"
+          },
+          {
+            "s": "___，请坐！您喝什么？",
+            "en": "Madam, please sit. What would you like to drink?",
+            "ans": "女士"
+          },
+          {
+            "s": "请给我一杯___吧。",
+            "en": "Please give me a cup of tea.",
+            "ans": "茶"
+          }
+        ]
+      },
+      {
+        "id": "L13-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
+        "items": [
+          {
+            "s": "我可以再问您一个___吗？",
+            "en": "May I ask you one more question?",
+            "ans": "问题"
+          },
+          {
+            "s": "你可以___问一下。",
+            "en": "You can call and ask.",
+            "ans": "打电话"
+          },
+          {
+            "s": "我还没吃___，再要这个面包吧。",
+            "en": "I haven't had breakfast — I'll have this bread too.",
+            "ans": "早饭"
+          },
+          {
+            "s": "再要这个___和鸡蛋吧。",
+            "en": "I'll also have this bread and eggs.",
+            "ans": "面包"
+          },
+          {
+            "s": "40个太多了，我要___吧。",
+            "en": "40 is too many — I'll have half.",
+            "ans": "一半"
+          },
+          {
+            "s": "___，请坐！您喝什么？",
+            "en": "Madam, please sit. What would you like to drink?",
+            "ans": "女士"
+          },
+          {
+            "s": "请给我一杯___吧。",
+            "en": "Please give me a cup of tea.",
+            "ans": "茶"
+          }
+        ]
+      },
+      {
+        "id": "L13-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "May I ask you one more question?",
+            "ans": "我可以再问你一个问题吗？",
+            "tokens": [
+              "我",
+              "可以",
+              "再",
+              "问",
+              "你",
+              "一个",
+              "问题",
+              "吗",
+              "？"
+            ]
+          },
+          {
+            "en": "Please give me a glass of milk.",
+            "ans": "请给我一杯牛奶。",
+            "tokens": [
+              "请",
+              "给",
+              "我",
+              "一",
+              "杯",
+              "牛奶",
+              "。"
+            ]
+          },
+          {
+            "en": "Does that shop sell phones?",
+            "ans": "那个小店卖不卖手机？",
+            "tokens": [
+              "那个",
+              "小店",
+              "卖",
+              "不卖",
+              "手机",
+              "？"
+            ]
+          },
+          {
+            "en": "I haven't had breakfast yet.",
+            "ans": "我还没吃早饭。",
+            "tokens": [
+              "我",
+              "还",
+              "没",
+              "吃",
+              "早饭",
+              "。"
+            ]
+          },
+          {
+            "en": "What would you like, sir?",
+            "ans": "先生，您要什么？",
+            "tokens": [
+              "先生",
+              "，",
+              "您",
+              "要",
+              "什么",
+              "？"
+            ]
+          },
+          {
+            "en": "Take a look at this.",
+            "ans": "你看一下这个。",
+            "tokens": [
+              "你",
+              "看",
+              "一下",
+              "这个",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L13-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "王老师，我可以再问您一个问题吗？",
+            "en": "Ms. Wang, may I ask you one more question?",
+            "opts": [
+              "可以。你有什么问题？",
+              "我不知道。",
+              "太晚了，睡觉吧。"
+            ],
+            "ans": 0,
+            "why": "可以 answers a 我可以…吗 request; then 你有什么问题？"
+          },
+          {
+            "q": "那个小店卖不卖手机？",
+            "en": "Does that little shop sell phones?",
+            "opts": [
+              "我不知道。你可以打电话问一下。",
+              "请给我一杯茶吧。",
+              "我还没吃早饭。"
+            ],
+            "ans": 0,
+            "why": "Say 不知道 + suggest 打电话问一下."
+          },
+          {
+            "q": "女士，请坐！您喝什么？",
+            "en": "Madam, please sit. What would you like to drink?",
+            "opts": [
+              "请给我一杯牛奶。",
+              "我要一斤饺子。",
+              "她可以去机场接你们。"
+            ],
+            "ans": 0,
+            "why": "Answer 请给我一杯 + drink."
+          },
+          {
+            "q": "您还要什么？",
+            "en": "What else would you like?",
+            "opts": [
+              "再要这个面包和鸡蛋吧。",
+              "九个小时。",
+              "太冷了，我不去了。"
+            ],
+            "ans": 0,
+            "why": "Order more with 再要…吧."
+          },
+          {
+            "q": "一斤饺子40个。",
+            "en": "A jin of dumplings is 40.",
+            "opts": [
+              "40个太多了，我要一半吧。",
+              "我看一下。",
+              "我叫李文。"
+            ],
+            "ans": 0,
+            "why": "React with 太多了，我要一半吧."
+          },
+          {
+            "q": "先生，请坐！您要什么？",
+            "en": "Sir, please sit. What would you like?",
+            "opts": [
+              "我要一斤饺子。",
+              "我是大学生。",
+              "我有两个孩子。"
+            ],
+            "ans": 0,
+            "why": "Order: 我要 + amount."
+          }
+        ]
+      },
+      {
+        "id": "L13-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "中午，白家月去饭店。她还没吃早饭。她对服务员说：“请给我一杯牛奶，再要这个面包和鸡蛋。”服务员说：“好的。”她吃了一半。",
+            "qs": [
+              {
+                "s": "白家月中午去饭店。",
+                "ans": true
+              },
+              {
+                "s": "她已经吃了早饭。",
+                "ans": false
+              },
+              {
+                "s": "她要了一杯牛奶、面包和鸡蛋。",
+                "ans": true
+              },
+              {
+                "s": "她是服务员。",
+                "ans": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "14": {
+    "title": "Lesson 14 — 我看了一个电影 (I watched a movie)",
+    "sections": [
+      {
+        "id": "L14-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "shàng",
+            "en": "get on; board",
+            "ans": "上"
+          },
+          {
+            "py": "huǒ chē",
+            "en": "train",
+            "ans": "火车"
+          },
+          {
+            "py": "zhōng wǔ",
+            "en": "noon",
+            "ans": "中午"
+          },
+          {
+            "py": "kāi",
+            "en": "(of vehicles) leave; depart",
+            "ans": "开"
+          },
+          {
+            "py": "yǒu xiē",
+            "en": "some (of a group)",
+            "ans": "有些"
+          },
+          {
+            "py": "yǒu de",
+            "en": "some (…, others …)",
+            "ans": "有的"
+          },
+          {
+            "py": "le",
+            "en": "(aspect particle) completed action",
+            "ans": "了"
+          },
+          {
+            "py": "xiě",
+            "en": "write",
+            "ans": "写"
+          },
+          {
+            "py": "dōu",
+            "en": "all; both",
+            "ans": "都"
+          },
+          {
+            "py": "tīng jiàn",
+            "en": "hear",
+            "ans": "听见"
+          },
+          {
+            "py": "bú yào",
+            "en": "don't",
+            "ans": "不要"
+          },
+          {
+            "py": "shuō huà",
+            "en": "talk; speak",
+            "ans": "说话"
+          },
+          {
+            "py": "tīng",
+            "en": "listen to",
+            "ans": "听"
+          },
+          {
+            "py": "nǎ xiē",
+            "en": "which ones",
+            "ans": "哪些"
+          },
+          {
+            "py": "zì",
+            "en": "character; word",
+            "ans": "字"
+          },
+          {
+            "py": "hàn yǔ",
+            "en": "Chinese language",
+            "ans": "汉语"
+          },
+          {
+            "py": "hàn zì",
+            "en": "Chinese character",
+            "ans": "汉字"
+          },
+          {
+            "py": "míng nián",
+            "en": "next year",
+            "ans": "明年"
+          },
+          {
+            "py": "shàng",
+            "en": "begin (school or work)",
+            "ans": "上"
+          },
+          {
+            "py": "zhōng xué",
+            "en": "middle school",
+            "ans": "中学"
+          },
+          {
+            "py": "xiǎo xué",
+            "en": "primary school",
+            "ans": "小学"
+          },
+          {
+            "py": "zhōng xué shēng",
+            "en": "middle school student",
+            "ans": "中学生"
+          },
+          {
+            "py": "xiǎo xué shēng",
+            "en": "primary school student",
+            "ans": "小学生"
+          },
+          {
+            "py": "shàng xué",
+            "en": "go to school",
+            "ans": "上学"
+          },
+          {
+            "py": "tā men",
+            "en": "they (male or mixed)",
+            "ans": "他们"
+          },
+          {
+            "py": "tā men",
+            "en": "they (female)",
+            "ans": "她们"
+          },
+          {
+            "py": "tā men",
+            "en": "they (things)",
+            "ans": "它们"
+          },
+          {
+            "py": "wǎn",
+            "en": "late",
+            "ans": "晚"
+          }
+        ]
+      },
+      {
+        "id": "L14-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "huǒ chē",
+            "show": "火＿",
+            "full": "火车",
+            "ans": "车",
+            "en": "train"
+          },
+          {
+            "py": "zhōng wǔ",
+            "show": "中＿",
+            "full": "中午",
+            "ans": "午",
+            "en": "noon"
+          },
+          {
+            "py": "yǒu xiē",
+            "show": "有＿",
+            "full": "有些",
+            "ans": "些",
+            "en": "some (of a group)"
+          },
+          {
+            "py": "yǒu de",
+            "show": "有＿",
+            "full": "有的",
+            "ans": "的",
+            "en": "some (…, others …)"
+          },
+          {
+            "py": "tīng jiàn",
+            "show": "听＿",
+            "full": "听见",
+            "ans": "见",
+            "en": "hear"
+          },
+          {
+            "py": "bú yào",
+            "show": "不＿",
+            "full": "不要",
+            "ans": "要",
+            "en": "don't"
+          },
+          {
+            "py": "shuō huà",
+            "show": "说＿",
+            "full": "说话",
+            "ans": "话",
+            "en": "talk; speak"
+          },
+          {
+            "py": "nǎ xiē",
+            "show": "哪＿",
+            "full": "哪些",
+            "ans": "些",
+            "en": "which ones"
+          },
+          {
+            "py": "hàn yǔ",
+            "show": "汉＿",
+            "full": "汉语",
+            "ans": "语",
+            "en": "Chinese language"
+          },
+          {
+            "py": "hàn zì",
+            "show": "汉＿",
+            "full": "汉字",
+            "ans": "字",
+            "en": "Chinese character"
+          },
+          {
+            "py": "míng nián",
+            "show": "明＿",
+            "full": "明年",
+            "ans": "年",
+            "en": "next year"
+          },
+          {
+            "py": "zhōng xué",
+            "show": "中＿",
+            "full": "中学",
+            "ans": "学",
+            "en": "middle school"
+          },
+          {
+            "py": "xiǎo xué",
+            "show": "小＿",
+            "full": "小学",
+            "ans": "学",
+            "en": "primary school"
+          },
+          {
+            "py": "zhōng xué shēng",
+            "show": "中＿＿",
+            "full": "中学生",
+            "ans": "学生",
+            "en": "middle school student"
+          },
+          {
+            "py": "xiǎo xué shēng",
+            "show": "小＿＿",
+            "full": "小学生",
+            "ans": "学生",
+            "en": "primary school student"
+          },
+          {
+            "py": "shàng xué",
+            "show": "上＿",
+            "full": "上学",
+            "ans": "学",
+            "en": "go to school"
+          },
+          {
+            "py": "tā men",
+            "show": "他＿",
+            "full": "他们",
+            "ans": "们",
+            "en": "they (male or mixed)"
+          },
+          {
+            "py": "tā men",
+            "show": "她＿",
+            "full": "她们",
+            "ans": "们",
+            "en": "they (female)"
+          },
+          {
+            "py": "tā men",
+            "show": "它＿",
+            "full": "它们",
+            "ans": "们",
+            "en": "they (things)"
+          }
+        ]
+      },
+      {
+        "id": "L14-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "上",
+            "en": "shàng",
+            "opts": [
+              "they (male or mixed)",
+              "get on; board",
+              "primary school student",
+              "Chinese language"
+            ],
+            "ans": 1,
+            "why": "shàng — get on; board"
+          },
+          {
+            "q": "火车",
+            "en": "huǒ chē",
+            "opts": [
+              "don't",
+              "Chinese character",
+              "noon",
+              "train"
+            ],
+            "ans": 3,
+            "why": "huǒ chē — train"
+          },
+          {
+            "q": "中午",
+            "en": "zhōng wǔ",
+            "opts": [
+              "middle school",
+              "get on; board",
+              "write",
+              "noon"
+            ],
+            "ans": 3,
+            "why": "zhōng wǔ — noon"
+          },
+          {
+            "q": "开",
+            "en": "kāi",
+            "opts": [
+              "listen to",
+              "all; both",
+              "get on; board",
+              "(of vehicles) leave; depart"
+            ],
+            "ans": 3,
+            "why": "kāi — (of vehicles) leave; depart"
+          },
+          {
+            "q": "有些",
+            "en": "yǒu xiē",
+            "opts": [
+              "they (female)",
+              "next year",
+              "noon",
+              "some (of a group)"
+            ],
+            "ans": 3,
+            "why": "yǒu xiē — some (of a group)"
+          },
+          {
+            "q": "有的",
+            "en": "yǒu de",
+            "opts": [
+              "all; both",
+              "primary school student",
+              "middle school student",
+              "some (…, others …)"
+            ],
+            "ans": 3,
+            "why": "yǒu de — some (…, others …)"
+          },
+          {
+            "q": "了",
+            "en": "le",
+            "opts": [
+              "(aspect particle) completed action",
+              "go to school",
+              "Chinese language",
+              "middle school"
+            ],
+            "ans": 0,
+            "why": "le — (aspect particle) completed action"
+          },
+          {
+            "q": "写",
+            "en": "xiě",
+            "opts": [
+              "some (…, others …)",
+              "write",
+              "Chinese character",
+              "talk; speak"
+            ],
+            "ans": 1,
+            "why": "xiě — write"
+          },
+          {
+            "q": "都",
+            "en": "dōu",
+            "opts": [
+              "next year",
+              "listen to",
+              "late",
+              "all; both"
+            ],
+            "ans": 3,
+            "why": "dōu — all; both"
+          },
+          {
+            "q": "听见",
+            "en": "tīng jiàn",
+            "opts": [
+              "hear",
+              "which ones",
+              "(of vehicles) leave; depart",
+              "all; both"
+            ],
+            "ans": 0,
+            "why": "tīng jiàn — hear"
+          },
+          {
+            "q": "不要",
+            "en": "bú yào",
+            "opts": [
+              "(of vehicles) leave; depart",
+              "Chinese character",
+              "don't",
+              "listen to"
+            ],
+            "ans": 2,
+            "why": "bú yào — don't"
+          },
+          {
+            "q": "说话",
+            "en": "shuō huà",
+            "opts": [
+              "train",
+              "talk; speak",
+              "Chinese language",
+              "Chinese character"
+            ],
+            "ans": 1,
+            "why": "shuō huà — talk; speak"
+          },
+          {
+            "q": "听",
+            "en": "tīng",
+            "opts": [
+              "get on; board",
+              "hear",
+              "late",
+              "listen to"
+            ],
+            "ans": 3,
+            "why": "tīng — listen to"
+          },
+          {
+            "q": "哪些",
+            "en": "nǎ xiē",
+            "opts": [
+              "which ones",
+              "late",
+              "some (of a group)",
+              "character; word"
+            ],
+            "ans": 0,
+            "why": "nǎ xiē — which ones"
+          },
+          {
+            "q": "字",
+            "en": "zì",
+            "opts": [
+              "which ones",
+              "character; word",
+              "get on; board",
+              "(of vehicles) leave; depart"
+            ],
+            "ans": 1,
+            "why": "zì — character; word"
+          },
+          {
+            "q": "汉语",
+            "en": "hàn yǔ",
+            "opts": [
+              "primary school",
+              "write",
+              "they (things)",
+              "Chinese language"
+            ],
+            "ans": 3,
+            "why": "hàn yǔ — Chinese language"
+          },
+          {
+            "q": "汉字",
+            "en": "hàn zì",
+            "opts": [
+              "Chinese character",
+              "go to school",
+              "primary school student",
+              "some (of a group)"
+            ],
+            "ans": 0,
+            "why": "hàn zì — Chinese character"
+          },
+          {
+            "q": "明年",
+            "en": "míng nián",
+            "opts": [
+              "character; word",
+              "next year",
+              "write",
+              "get on; board"
+            ],
+            "ans": 1,
+            "why": "míng nián — next year"
+          },
+          {
+            "q": "中学",
+            "en": "zhōng xué",
+            "opts": [
+              "character; word",
+              "get on; board",
+              "middle school",
+              "write"
+            ],
+            "ans": 2,
+            "why": "zhōng xué — middle school"
+          },
+          {
+            "q": "小学",
+            "en": "xiǎo xué",
+            "opts": [
+              "primary school",
+              "some (of a group)",
+              "middle school",
+              "they (male or mixed)"
+            ],
+            "ans": 0,
+            "why": "xiǎo xué — primary school"
+          },
+          {
+            "q": "中学生",
+            "en": "zhōng xué shēng",
+            "opts": [
+              "talk; speak",
+              "write",
+              "middle school student",
+              "some (…, others …)"
+            ],
+            "ans": 2,
+            "why": "zhōng xué shēng — middle school student"
+          },
+          {
+            "q": "小学生",
+            "en": "xiǎo xué shēng",
+            "opts": [
+              "write",
+              "primary school student",
+              "train",
+              "Chinese character"
+            ],
+            "ans": 1,
+            "why": "xiǎo xué shēng — primary school student"
+          },
+          {
+            "q": "上学",
+            "en": "shàng xué",
+            "opts": [
+              "go to school",
+              "primary school student",
+              "some (…, others …)",
+              "get on; board"
+            ],
+            "ans": 0,
+            "why": "shàng xué — go to school"
+          },
+          {
+            "q": "他们",
+            "en": "tā men",
+            "opts": [
+              "they (male or mixed)",
+              "(aspect particle) completed action",
+              "hear",
+              "which ones"
+            ],
+            "ans": 0,
+            "why": "tā men — they (male or mixed)"
+          },
+          {
+            "q": "她们",
+            "en": "tā men",
+            "opts": [
+              "they (things)",
+              "get on; board",
+              "they (female)",
+              "some (of a group)"
+            ],
+            "ans": 2,
+            "why": "tā men — they (female)"
+          },
+          {
+            "q": "它们",
+            "en": "tā men",
+            "opts": [
+              "some (of a group)",
+              "next year",
+              "they (things)",
+              "middle school"
+            ],
+            "ans": 2,
+            "why": "tā men — they (things)"
+          },
+          {
+            "q": "晚",
+            "en": "wǎn",
+            "opts": [
+              "primary school student",
+              "late",
+              "noon",
+              "write"
+            ],
+            "ans": 1,
+            "why": "wǎn — late"
+          },
+          {
+            "q": "get on; board",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "上学",
+              "了",
+              "上",
+              "它们"
+            ],
+            "ans": 2,
+            "why": "→ 上 — get on; board"
+          },
+          {
+            "q": "train",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "火车",
+              "有的",
+              "它们",
+              "汉字"
+            ],
+            "ans": 0,
+            "why": "→ 火车 — train"
+          },
+          {
+            "q": "noon",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "中午",
+              "听见",
+              "她们",
+              "都"
+            ],
+            "ans": 0,
+            "why": "→ 中午 — noon"
+          }
+        ]
+      },
+      {
+        "id": "L14-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "nǐ men shàng huǒ chē hòu kàn jiàn wáng lǎo shī le ma?",
+            "en": "Did you see Ms. Wang after you got on the train?",
+            "ans": "你们上火车后看见王老师了吗？",
+            "alts": []
+          },
+          {
+            "py": "méi kàn jiàn.",
+            "en": "No, I didn't see her.",
+            "ans": "没看见。",
+            "alts": [
+              "没看见"
+            ]
+          },
+          {
+            "py": "wǒ kàn le yí gè diàn yǐng.",
+            "en": "I watched a movie.",
+            "ans": "我看了一个电影。",
+            "alts": []
+          },
+          {
+            "py": "wǒ men dōu huì xiě le.",
+            "en": "We can all write now.",
+            "ans": "我们都会写了。",
+            "alts": []
+          },
+          {
+            "py": "lǎo shī, wǒ tīng bu jiàn.",
+            "en": "Teacher, I can't hear you.",
+            "ans": "老师，我听不见。",
+            "alts": []
+          },
+          {
+            "py": "qǐng dà jiā bú yào shuō huà!",
+            "en": "Everyone, please don't talk!",
+            "ans": "请大家不要说话！",
+            "alts": [
+              "请大家不要说话。"
+            ]
+          },
+          {
+            "py": "nǐ men dōu huì xiě nǎ xiē hàn zì le?",
+            "en": "Which characters can you all write now?",
+            "ans": "你们都会写哪些汉字了？",
+            "alts": []
+          },
+          {
+            "py": "míng nián nǚ ér shàng zhōng xué.",
+            "en": "Next year my daughter starts middle school.",
+            "ans": "明年女儿上中学。",
+            "alts": []
+          },
+          {
+            "py": "ér zi yě shàng xiǎo xué le.",
+            "en": "My son is starting primary school too.",
+            "ans": "儿子也上小学了。",
+            "alts": []
+          },
+          {
+            "py": "wǒ men jiā yǒu le yí gè zhōng xué shēng.",
+            "en": "We now have a middle-school student in the family.",
+            "ans": "我们家有了一个中学生。",
+            "alts": []
+          },
+          {
+            "py": "shàng xué hòu, tā men dōu máng le.",
+            "en": "After school starts, they're all busy.",
+            "ans": "上学后，他们都忙了。",
+            "alts": []
+          },
+          {
+            "py": "wǒ huì xiě zhè xiē zì le.",
+            "en": "I can write these characters now.",
+            "ans": "我会写这些字了。",
+            "alts": []
+          },
+          {
+            "py": "zhōng wǔ chē kāi hòu, yǒu xiē rén zài kàn shū.",
+            "en": "After the train left at noon, some people were reading.",
+            "ans": "中午车开后，有些人在看书。",
+            "alts": []
+          },
+          {
+            "py": "yǒu xiē rén zài shuì jiào, yǒu de rén zài kàn diàn yǐng.",
+            "en": "Some were sleeping, others were watching a movie.",
+            "ans": "有些人在睡觉，有的人在看电影。",
+            "alts": []
+          },
+          {
+            "py": "tài wǎn le, shuì jiào ba.",
+            "en": "It's too late — let's go to bed.",
+            "ans": "太晚了，睡觉吧。",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L14-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "火车",
+            "en": "train",
+            "ans": "huǒ chē"
+          },
+          {
+            "zh": "中午",
+            "en": "noon",
+            "ans": "zhōng wǔ"
+          },
+          {
+            "zh": "听见",
+            "en": "hear",
+            "ans": "tīng jiàn"
+          },
+          {
+            "zh": "说话",
+            "en": "talk; speak",
+            "ans": "shuō huà"
+          },
+          {
+            "zh": "汉字",
+            "en": "Chinese character",
+            "ans": "hàn zì"
+          },
+          {
+            "zh": "中学生",
+            "en": "middle school student",
+            "ans": "zhōng xué shēng"
+          },
+          {
+            "zh": "晚",
+            "en": "late",
+            "ans": "wǎn"
+          }
+        ]
+      },
+      {
+        "id": "L14-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "火车",
+          "中午",
+          "听",
+          "不要",
+          "说话",
+          "哪些",
+          "中学",
+          "晚"
+        ],
+        "items": [
+          {
+            "s": "你们上___后看见王老师了吗？",
+            "en": "Did you see Ms. Wang after you got on the train?",
+            "ans": "火车"
+          },
+          {
+            "s": "___车开后，有些人在看书。",
+            "en": "After the train left at noon, some people were reading.",
+            "ans": "中午"
+          },
+          {
+            "s": "请大家不要___！",
+            "en": "Everyone, please don't talk!",
+            "ans": "说话"
+          },
+          {
+            "s": "你们都会写___汉字了？",
+            "en": "Which characters can you all write now?",
+            "ans": "哪些"
+          },
+          {
+            "s": "明年女儿上___。",
+            "en": "Next year my daughter starts middle school.",
+            "ans": "中学"
+          },
+          {
+            "s": "太___了，睡觉吧。",
+            "en": "It's too late — let's go to bed.",
+            "ans": "晚"
+          },
+          {
+            "s": "老师，我___不见。",
+            "en": "Teacher, I can't hear you.",
+            "ans": "听"
+          }
+        ]
+      },
+      {
+        "id": "L14-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
+        "items": [
+          {
+            "s": "你们上___后看见王老师了吗？",
+            "en": "Did you see Ms. Wang after you got on the train?",
+            "ans": "火车"
+          },
+          {
+            "s": "___车开后，有些人在看书。",
+            "en": "After the train left at noon, some people were reading.",
+            "ans": "中午"
+          },
+          {
+            "s": "请大家不要___！",
+            "en": "Everyone, please don't talk!",
+            "ans": "说话"
+          },
+          {
+            "s": "你们都会写___汉字了？",
+            "en": "Which characters can you all write now?",
+            "ans": "哪些"
+          },
+          {
+            "s": "明年女儿上___。",
+            "en": "Next year my daughter starts middle school.",
+            "ans": "中学"
+          },
+          {
+            "s": "太___了，睡觉吧。",
+            "en": "It's too late — let's go to bed.",
+            "ans": "晚"
+          },
+          {
+            "s": "老师，我___不见。",
+            "en": "Teacher, I can't hear you.",
+            "ans": "听"
+          }
+        ]
+      },
+      {
+        "id": "L14-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "I watched a movie.",
+            "ans": "我看了一个电影。",
+            "tokens": [
+              "我",
+              "看",
+              "了",
+              "一个",
+              "电影",
+              "。"
+            ]
+          },
+          {
+            "en": "Did you see Ms. Wang?",
+            "ans": "你看见王老师了吗？",
+            "tokens": [
+              "你",
+              "看见",
+              "王老师",
+              "了",
+              "吗",
+              "？"
+            ]
+          },
+          {
+            "en": "We can all write now.",
+            "ans": "我们都会写了。",
+            "tokens": [
+              "我们",
+              "都",
+              "会",
+              "写",
+              "了",
+              "。"
+            ]
+          },
+          {
+            "en": "Everyone, please don't talk!",
+            "ans": "请大家不要说话！",
+            "tokens": [
+              "请",
+              "大家",
+              "不要",
+              "说话",
+              "！"
+            ]
+          },
+          {
+            "en": "Next year my daughter starts middle school.",
+            "ans": "明年女儿上中学。",
+            "tokens": [
+              "明年",
+              "女儿",
+              "上",
+              "中学",
+              "。"
+            ]
+          },
+          {
+            "en": "They're all busy after school starts.",
+            "ans": "上学后，他们都忙了。",
+            "tokens": [
+              "上学",
+              "后",
+              "，",
+              "他们",
+              "都",
+              "忙",
+              "了",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L14-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "你们上火车后看见王老师了吗？",
+            "en": "Did you see Ms. Wang after getting on the train?",
+            "opts": [
+              "没看见。",
+              "我看了一个电影。",
+              "我叫陈天中。"
+            ],
+            "ans": 0,
+            "why": "Answer the 了吗 question with 没看见."
+          },
+          {
+            "q": "你呢？",
+            "en": "And you? (What did you do?)",
+            "opts": [
+              "我看了一个电影。",
+              "他在看书。",
+              "我是中国人。"
+            ],
+            "ans": 0,
+            "why": "Give your own action: 我看了…"
+          },
+          {
+            "q": "你们会说汉语了，也会写汉字了吗？",
+            "en": "You can speak Chinese now — can you write characters too?",
+            "opts": [
+              "我们都会写了。",
+              "我没看见。",
+              "太晚了。"
+            ],
+            "ans": 0,
+            "why": "Confirm: 我们都会…了。"
+          },
+          {
+            "q": "你们都会写哪些汉字了？",
+            "en": "Which characters can you all write now?",
+            "opts": [
+              "我会写这些字了。",
+              "我听不见。",
+              "我上中学了。"
+            ],
+            "ans": 0,
+            "why": "Answer 我会写…"
+          },
+          {
+            "q": "明年女儿上中学。",
+            "en": "Next year our daughter starts middle school.",
+            "opts": [
+              "对。儿子也上小学了。",
+              "我听不见。",
+              "请给我一杯茶。"
+            ],
+            "ans": 0,
+            "why": "Confirm with 对, add 也 for the son."
+          },
+          {
+            "q": "上学后，他们都忙吗？",
+            "en": "After school starts, are they busy?",
+            "opts": [
+              "是的。太晚了，睡觉吧。",
+              "不，他们不忙。",
+              "九个小时。"
+            ],
+            "ans": 0,
+            "why": "Confirm 是的, then 太晚了，睡觉吧。"
+          }
+        ]
+      },
+      {
+        "id": "L14-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "昨天同学们上火车。中午车开后，有些人在看书，有的人睡觉了。陈天中看了一个电影。王老师问他们：“你们会写哪些汉字了？”他们说：“我们都会写了。”",
+            "qs": [
+              {
+                "s": "昨天同学们上火车。",
+                "ans": true
+              },
+              {
+                "s": "中午有些人睡觉了。",
+                "ans": true
+              },
+              {
+                "s": "陈天中看了两个电影。",
+                "ans": false
+              },
+              {
+                "s": "他们说，他们都会写汉字了。",
+                "ans": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "15": {
+    "title": "Lesson 15 — 大兴机场见！(See you at Daxing Airport!)",
+    "sections": [
+      {
+        "id": "L15-hanzi",
+        "title": "看拼音写汉字",
+        "instr": "Type the Chinese for each pinyin.",
+        "type": "hanzi",
+        "items": [
+          {
+            "py": "ài",
+            "en": "love; like (doing)",
+            "ans": "爱"
+          },
+          {
+            "py": "nǎ ge",
+            "en": "which (one)",
+            "ans": "哪个"
+          },
+          {
+            "py": "qù nián",
+            "en": "last year",
+            "ans": "去年"
+          },
+          {
+            "py": "nán péng you",
+            "en": "boyfriend",
+            "ans": "男朋友"
+          },
+          {
+            "py": "jǐ",
+            "en": "how many; a few",
+            "ans": "几"
+          },
+          {
+            "py": "nián",
+            "en": "year",
+            "ans": "年"
+          },
+          {
+            "py": "hǎo wánr",
+            "en": "fun",
+            "ans": "好玩儿"
+          },
+          {
+            "py": "xī ān",
+            "en": "Xi'an",
+            "ans": "西安"
+          },
+          {
+            "py": "běi jīng",
+            "en": "Beijing",
+            "ans": "北京"
+          },
+          {
+            "py": "fēi jī",
+            "en": "plane",
+            "ans": "飞机"
+          },
+          {
+            "py": "yào",
+            "en": "need; take (time)",
+            "ans": "要"
+          },
+          {
+            "py": "xiǎo shí",
+            "en": "hour",
+            "ans": "小时"
+          },
+          {
+            "py": "jiā rén",
+            "en": "family member",
+            "ans": "家人"
+          },
+          {
+            "py": "shí jiān",
+            "en": "time (duration)",
+            "ans": "时间"
+          },
+          {
+            "py": "jī chǎng",
+            "en": "airport",
+            "ans": "机场"
+          },
+          {
+            "py": "jiē",
+            "en": "meet; pick up",
+            "ans": "接"
+          },
+          {
+            "py": "zhù",
+            "en": "live; stay",
+            "ans": "住"
+          },
+          {
+            "py": "zǎo",
+            "en": "early",
+            "ans": "早"
+          },
+          {
+            "py": "nà",
+            "en": "then; in that case",
+            "ans": "那"
+          },
+          {
+            "py": "dà xīng jī chǎng",
+            "en": "Daxing Airport",
+            "ans": "大兴机场"
+          }
+        ]
+      },
+      {
+        "id": "L15-wchar",
+        "title": "补字成词",
+        "instr": "Look at the pinyin and meaning, then type the missing character(s).",
+        "type": "wchar",
+        "items": [
+          {
+            "py": "nǎ ge",
+            "show": "哪＿",
+            "full": "哪个",
+            "ans": "个",
+            "en": "which (one)"
+          },
+          {
+            "py": "qù nián",
+            "show": "去＿",
+            "full": "去年",
+            "ans": "年",
+            "en": "last year"
+          },
+          {
+            "py": "nán péng you",
+            "show": "男＿＿",
+            "full": "男朋友",
+            "ans": "朋友",
+            "en": "boyfriend"
+          },
+          {
+            "py": "hǎo wánr",
+            "show": "好＿＿",
+            "full": "好玩儿",
+            "ans": "玩儿",
+            "en": "fun"
+          },
+          {
+            "py": "xī ān",
+            "show": "西＿",
+            "full": "西安",
+            "ans": "安",
+            "en": "Xi'an"
+          },
+          {
+            "py": "běi jīng",
+            "show": "北＿",
+            "full": "北京",
+            "ans": "京",
+            "en": "Beijing"
+          },
+          {
+            "py": "fēi jī",
+            "show": "飞＿",
+            "full": "飞机",
+            "ans": "机",
+            "en": "plane"
+          },
+          {
+            "py": "xiǎo shí",
+            "show": "小＿",
+            "full": "小时",
+            "ans": "时",
+            "en": "hour"
+          },
+          {
+            "py": "jiā rén",
+            "show": "家＿",
+            "full": "家人",
+            "ans": "人",
+            "en": "family member"
+          },
+          {
+            "py": "shí jiān",
+            "show": "时＿",
+            "full": "时间",
+            "ans": "间",
+            "en": "time (duration)"
+          },
+          {
+            "py": "jī chǎng",
+            "show": "机＿",
+            "full": "机场",
+            "ans": "场",
+            "en": "airport"
+          },
+          {
+            "py": "dà xīng jī chǎng",
+            "show": "大＿＿＿",
+            "full": "大兴机场",
+            "ans": "兴机场",
+            "en": "Daxing Airport"
+          }
+        ]
+      },
+      {
+        "id": "L15-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Pick the English meaning for each word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "爱",
+            "en": "ài",
+            "opts": [
+              "Beijing",
+              "year",
+              "time (duration)",
+              "love; like (doing)"
+            ],
+            "ans": 3,
+            "why": "ài — love; like (doing)"
+          },
+          {
+            "q": "哪个",
+            "en": "nǎ ge",
+            "opts": [
+              "boyfriend",
+              "last year",
+              "year",
+              "which (one)"
+            ],
+            "ans": 3,
+            "why": "nǎ ge — which (one)"
+          },
+          {
+            "q": "去年",
+            "en": "qù nián",
+            "opts": [
+              "Daxing Airport",
+              "time (duration)",
+              "last year",
+              "how many; a few"
+            ],
+            "ans": 2,
+            "why": "qù nián — last year"
+          },
+          {
+            "q": "男朋友",
+            "en": "nán péng you",
+            "opts": [
+              "boyfriend",
+              "need; take (time)",
+              "hour",
+              "family member"
+            ],
+            "ans": 0,
+            "why": "nán péng you — boyfriend"
+          },
+          {
+            "q": "几",
+            "en": "jǐ",
+            "opts": [
+              "how many; a few",
+              "boyfriend",
+              "meet; pick up",
+              "plane"
+            ],
+            "ans": 0,
+            "why": "jǐ — how many; a few"
+          },
+          {
+            "q": "年",
+            "en": "nián",
+            "opts": [
+              "Xi'an",
+              "airport",
+              "which (one)",
+              "year"
+            ],
+            "ans": 3,
+            "why": "nián — year"
+          },
+          {
+            "q": "好玩儿",
+            "en": "hǎo wánr",
+            "opts": [
+              "Beijing",
+              "fun",
+              "need; take (time)",
+              "early"
+            ],
+            "ans": 1,
+            "why": "hǎo wánr — fun"
+          },
+          {
+            "q": "西安",
+            "en": "xī ān",
+            "opts": [
+              "year",
+              "last year",
+              "meet; pick up",
+              "Xi'an"
+            ],
+            "ans": 3,
+            "why": "xī ān — Xi'an"
+          },
+          {
+            "q": "北京",
+            "en": "běi jīng",
+            "opts": [
+              "then; in that case",
+              "year",
+              "need; take (time)",
+              "Beijing"
+            ],
+            "ans": 3,
+            "why": "běi jīng — Beijing"
+          },
+          {
+            "q": "飞机",
+            "en": "fēi jī",
+            "opts": [
+              "Beijing",
+              "meet; pick up",
+              "plane",
+              "early"
+            ],
+            "ans": 2,
+            "why": "fēi jī — plane"
+          },
+          {
+            "q": "要",
+            "en": "yào",
+            "opts": [
+              "how many; a few",
+              "love; like (doing)",
+              "fun",
+              "need; take (time)"
+            ],
+            "ans": 3,
+            "why": "yào — need; take (time)"
+          },
+          {
+            "q": "小时",
+            "en": "xiǎo shí",
+            "opts": [
+              "fun",
+              "hour",
+              "family member",
+              "live; stay"
+            ],
+            "ans": 1,
+            "why": "xiǎo shí — hour"
+          },
+          {
+            "q": "家人",
+            "en": "jiā rén",
+            "opts": [
+              "fun",
+              "plane",
+              "meet; pick up",
+              "family member"
+            ],
+            "ans": 3,
+            "why": "jiā rén — family member"
+          },
+          {
+            "q": "时间",
+            "en": "shí jiān",
+            "opts": [
+              "live; stay",
+              "time (duration)",
+              "hour",
+              "family member"
+            ],
+            "ans": 1,
+            "why": "shí jiān — time (duration)"
+          },
+          {
+            "q": "机场",
+            "en": "jī chǎng",
+            "opts": [
+              "airport",
+              "how many; a few",
+              "fun",
+              "then; in that case"
+            ],
+            "ans": 0,
+            "why": "jī chǎng — airport"
+          },
+          {
+            "q": "接",
+            "en": "jiē",
+            "opts": [
+              "how many; a few",
+              "which (one)",
+              "meet; pick up",
+              "boyfriend"
+            ],
+            "ans": 2,
+            "why": "jiē — meet; pick up"
+          },
+          {
+            "q": "住",
+            "en": "zhù",
+            "opts": [
+              "Beijing",
+              "how many; a few",
+              "which (one)",
+              "live; stay"
+            ],
+            "ans": 3,
+            "why": "zhù — live; stay"
+          },
+          {
+            "q": "早",
+            "en": "zǎo",
+            "opts": [
+              "fun",
+              "need; take (time)",
+              "early",
+              "family member"
+            ],
+            "ans": 2,
+            "why": "zǎo — early"
+          },
+          {
+            "q": "那",
+            "en": "nà",
+            "opts": [
+              "then; in that case",
+              "Beijing",
+              "love; like (doing)",
+              "hour"
+            ],
+            "ans": 0,
+            "why": "nà — then; in that case"
+          },
+          {
+            "q": "大兴机场",
+            "en": "dà xīng jī chǎng",
+            "opts": [
+              "family member",
+              "early",
+              "Daxing Airport",
+              "meet; pick up"
+            ],
+            "ans": 2,
+            "why": "dà xīng jī chǎng — Daxing Airport"
+          },
+          {
+            "q": "love; like (doing)",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "爱",
+              "好玩儿",
+              "几",
+              "小时"
+            ],
+            "ans": 0,
+            "why": "→ 爱 — love; like (doing)"
+          },
+          {
+            "q": "which (one)",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "男朋友",
+              "哪个",
+              "接",
+              "好玩儿"
+            ],
+            "ans": 1,
+            "why": "→ 哪个 — which (one)"
+          },
+          {
+            "q": "last year",
+            "en": "(pick the Chinese)",
+            "opts": [
+              "年",
+              "大兴机场",
+              "去年",
+              "好玩儿"
+            ],
+            "ans": 2,
+            "why": "→ 去年 — last year"
+          }
+        ]
+      },
+      {
+        "id": "L15-sentence",
+        "title": "看拼音写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "nǐ men ài chī nǎ ge cài?",
+            "en": "Which dish do you like?",
+            "ans": "你们爱吃哪个菜？",
+            "alts": []
+          },
+          {
+            "py": "wǒ xǐ huān zhè ge, yě xǐ huān nà ge.",
+            "en": "I like this one, and I like that one too.",
+            "ans": "我喜欢这个，也喜欢那个。",
+            "alts": [
+              "我喜欢这个，也喜欢那个"
+            ]
+          },
+          {
+            "py": "zhè xiē cài dōu hǎo chī, hái hěn hǎo kàn.",
+            "en": "These dishes are all tasty, and they look nice too.",
+            "ans": "这些菜都好吃，还很好看。",
+            "alts": []
+          },
+          {
+            "py": "wǒ ài chī zhōng guó cài, yě xǐ huān zuò.",
+            "en": "I love Chinese food, and I like cooking too.",
+            "ans": "我爱吃中国菜，也喜欢做。",
+            "alts": []
+          },
+          {
+            "py": "qù nián wǒ hé nán péng you qù le xī ān.",
+            "en": "Last year I went to Xi'an with my boyfriend.",
+            "ans": "去年我和男朋友去了西安。",
+            "alts": []
+          },
+          {
+            "py": "jīn nián wǒ xiǎng qù běi jīng.",
+            "en": "This year I want to go to Beijing.",
+            "ans": "今年我想去北京。",
+            "alts": []
+          },
+          {
+            "py": "qián jǐ nián wǒ qù le xī ān, fēi cháng hǎo wánr.",
+            "en": "A few years ago I went to Xi'an — it was great fun.",
+            "ans": "前几年我去了西安，非常好玩儿。",
+            "alts": [
+              "前几年我去了西安，非常好玩。"
+            ]
+          },
+          {
+            "py": "nǐ men de fēi jī dào běi jīng yào jǐ gè xiǎo shí?",
+            "en": "How many hours does your flight to Beijing take?",
+            "ans": "你们的飞机到北京要几个小时？",
+            "alts": []
+          },
+          {
+            "py": "jiǔ gè xiǎo shí.",
+            "en": "Nine hours.",
+            "ans": "九个小时。",
+            "alts": [
+              "九个小时",
+              "9个小时。"
+            ]
+          },
+          {
+            "py": "wǒ jiā rén dōu zài běi jīng.",
+            "en": "My family are all in Beijing.",
+            "ans": "我家人都在北京。",
+            "alts": []
+          },
+          {
+            "py": "xīng qī tiān wǒ jiě jie yě yǒu shí jiān.",
+            "en": "My older sister has time on Sunday too.",
+            "ans": "星期天我姐姐也有时间。",
+            "alts": [
+              "星期天我姐姐也有空。"
+            ]
+          },
+          {
+            "py": "tā kě yǐ qù jī chǎng jiē nǐ men.",
+            "en": "She can pick you up at the airport.",
+            "ans": "她可以去机场接你们。",
+            "alts": []
+          },
+          {
+            "py": "nǐ men yě kě yǐ zhù wǒ jiā.",
+            "en": "You can stay at my home too.",
+            "ans": "你们也可以住我家。",
+            "alts": [
+              "你们也可以住我家"
+            ]
+          },
+          {
+            "py": "wǒ men xīng qī rì zǎo shang bā diǎn dào dà xīng jī chǎng.",
+            "en": "We arrive at Daxing Airport at 8 am on Sunday.",
+            "ans": "我们星期日早上八点到大兴机场。",
+            "alts": [
+              "我们星期日早上8点到大兴机场。",
+              "我们星期天早上八点到大兴机场。"
+            ]
+          },
+          {
+            "py": "zǎo shang bā diǎn, zǎo bu zǎo?",
+            "en": "8 am — is that early?",
+            "ans": "早上八点，早不早？",
+            "alts": []
+          }
+        ]
+      },
+      {
+        "id": "L15-pinyin",
+        "title": "看汉字写拼音",
+        "instr": "Type the pinyin. Either form works: nǐ hǎo or ni3hao3.",
+        "type": "pinyin",
+        "items": [
+          {
+            "zh": "哪个",
+            "en": "which (one)",
+            "ans": "nǎ ge"
+          },
+          {
+            "zh": "去年",
+            "en": "last year",
+            "ans": "qù nián"
+          },
+          {
+            "zh": "男朋友",
+            "en": "boyfriend",
+            "ans": "nán péng you"
+          },
+          {
+            "zh": "好玩儿",
+            "en": "fun",
+            "ans": "hǎo wánr"
+          },
+          {
+            "zh": "小时",
+            "en": "hour",
+            "ans": "xiǎo shí"
+          },
+          {
+            "zh": "时间",
+            "en": "time (duration)",
+            "ans": "shí jiān"
+          },
+          {
+            "zh": "机场",
+            "en": "airport",
+            "ans": "jī chǎng"
+          }
+        ]
+      },
+      {
+        "id": "L15-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "哪个",
+          "去年",
+          "好玩儿",
+          "飞机",
+          "小时",
+          "机场",
+          "住",
+          "时间"
+        ],
+        "items": [
+          {
+            "s": "你们爱吃___菜？",
+            "en": "Which dish do you like?",
+            "ans": "哪个"
+          },
+          {
+            "s": "___我和男朋友去了西安。",
+            "en": "Last year I went to Xi'an with my boyfriend.",
+            "ans": "去年"
+          },
+          {
+            "s": "西安非常好___。",
+            "en": "Xi'an was great fun.",
+            "ans": "好玩儿"
+          },
+          {
+            "s": "你们的___到北京要几个小时？",
+            "en": "How many hours does your flight to Beijing take?",
+            "ans": "飞机"
+          },
+          {
+            "s": "到北京要几个___？",
+            "en": "How many hours does it take to Beijing?",
+            "ans": "小时"
+          },
+          {
+            "s": "她可以去___接你们。",
+            "en": "She can pick you up at the airport.",
+            "ans": "机场"
+          },
+          {
+            "s": "你们也可以___我家。",
+            "en": "You can stay at my home too.",
+            "ans": "住"
+          }
+        ]
+      },
+      {
+        "id": "L15-blank",
+        "title": "写词填空",
+        "instr": "Type the missing word — no word bank this time.",
+        "type": "blank",
+        "items": [
+          {
+            "s": "你们爱吃___菜？",
+            "en": "Which dish do you like?",
+            "ans": "哪个"
+          },
+          {
+            "s": "___我和男朋友去了西安。",
+            "en": "Last year I went to Xi'an with my boyfriend.",
+            "ans": "去年"
+          },
+          {
+            "s": "西安非常好___。",
+            "en": "Xi'an was great fun.",
+            "ans": "好玩儿"
+          },
+          {
+            "s": "你们的___到北京要几个小时？",
+            "en": "How many hours does your flight to Beijing take?",
+            "ans": "飞机"
+          },
+          {
+            "s": "到北京要几个___？",
+            "en": "How many hours does it take to Beijing?",
+            "ans": "小时"
+          },
+          {
+            "s": "她可以去___接你们。",
+            "en": "She can pick you up at the airport.",
+            "ans": "机场"
+          },
+          {
+            "s": "你们也可以___我家。",
+            "en": "You can stay at my home too.",
+            "ans": "住"
+          }
+        ]
+      },
+      {
+        "id": "L15-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "Which dish do you like?",
+            "ans": "你们爱吃哪个菜？",
+            "tokens": [
+              "你们",
+              "爱",
+              "吃",
+              "哪个",
+              "菜",
+              "？"
+            ]
+          },
+          {
+            "en": "Last year I went to Xi'an.",
+            "ans": "去年我去了西安。",
+            "tokens": [
+              "去年",
+              "我",
+              "去",
+              "了",
+              "西安",
+              "。"
+            ]
+          },
+          {
+            "en": "How many hours does your flight take?",
+            "ans": "你们的飞机要几个小时？",
+            "tokens": [
+              "你们",
+              "的",
+              "飞机",
+              "要",
+              "几",
+              "个",
+              "小时",
+              "？"
+            ]
+          },
+          {
+            "en": "My family are all in Beijing.",
+            "ans": "我家人都在北京。",
+            "tokens": [
+              "我",
+              "家人",
+              "都",
+              "在",
+              "北京",
+              "。"
+            ]
+          },
+          {
+            "en": "She can pick you up at the airport.",
+            "ans": "她可以去机场接你们。",
+            "tokens": [
+              "她",
+              "可以",
+              "去",
+              "机场",
+              "接",
+              "你们",
+              "。"
+            ]
+          },
+          {
+            "en": "You can stay at my home too.",
+            "ans": "你们也可以住我家。",
+            "tokens": [
+              "你们",
+              "也",
+              "可以",
+              "住",
+              "我家",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L15-reply",
+        "title": "选一选",
+        "instr": "Choose the best reply.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "你们爱吃哪个菜？",
+            "en": "Which dish do you like?",
+            "opts": [
+              "我喜欢这个，也喜欢那个。",
+              "我是北京人。",
+              "我要一斤饺子。"
+            ],
+            "ans": 0,
+            "why": "Answer with 我喜欢…也喜欢…"
+          },
+          {
+            "q": "这些菜怎么样？",
+            "en": "How are these dishes?",
+            "opts": [
+              "这些菜都好吃，还很好看。",
+              "九个小时。",
+              "我叫安妮。"
+            ],
+            "ans": 0,
+            "why": "Comment: 都好吃，还很好看."
+          },
+          {
+            "q": "去年你和男朋友去哪儿了？",
+            "en": "Where did you and your boyfriend go last year?",
+            "opts": [
+              "去年我们去了西安。",
+              "今年我想去北京。",
+              "我家人都在北京。"
+            ],
+            "ans": 0,
+            "why": "Answer 去年…去了…"
+          },
+          {
+            "q": "你们的飞机到北京要几个小时？",
+            "en": "How many hours does your flight to Beijing take?",
+            "opts": [
+              "九个小时。",
+              "星期日早上八点。",
+              "我有时间。"
+            ],
+            "ans": 0,
+            "why": "Answer with a number + 个小时."
+          },
+          {
+            "q": "我姐姐可以去机场接你们。",
+            "en": "My sister can pick you up at the airport.",
+            "opts": [
+              "谢谢老师！那我们和您姐姐在大兴机场见！",
+              "我听不见。",
+              "太晚了，睡觉吧。"
+            ],
+            "ans": 0,
+            "why": "Thank + confirm the meeting."
+          },
+          {
+            "q": "早不早？",
+            "en": "Is that early?",
+            "opts": [
+              "不早。",
+              "好吃。",
+              "九个小时。"
+            ],
+            "ans": 0,
+            "why": "Answer 不早 — no, that's fine."
+          }
+        ]
+      },
+      {
+        "id": "L15-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "今年大家想去北京。去年安妮和男朋友去了西安，非常好玩儿。飞机到北京要九个小时。王老师的家人都在北京，星期天她姐姐有时间，她可以去机场接他们。他们星期日早上八点到大兴机场。",
+            "qs": [
+              {
+                "s": "今年大家想去北京。",
+                "ans": true
+              },
+              {
+                "s": "去年安妮和男朋友去了北京。",
+                "ans": false
+              },
+              {
+                "s": "飞机到北京要九个小时。",
+                "ans": true
+              },
+              {
+                "s": "王老师的姐姐星期六去机场。",
+                "ans": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "R3": {
+    "title": "Review 3 — Lessons 1–15",
+    "label": "Review 3",
+    "sections": [
+      {
+        "id": "R3-vocab",
+        "title": "词义 · 选一选",
+        "instr": "Warm-up: pick the English meaning (or the Chinese word).",
+        "type": "choice",
+        "items": [
+          {
+            "q": "可以",
+            "en": "kě yǐ",
+            "opts": [
+              "family member",
+              "can; may",
+              "attendant; waiter",
+              "listen to"
+            ],
+            "ans": 1,
+            "why": "kě yǐ — can; may"
+          },
+          {
+            "q": "再",
+            "en": "zài",
+            "opts": [
+              "Daxing Airport",
+              "lady; madam",
+              "(aspect particle) completed action",
+              "once more; again"
+            ],
+            "ans": 3,
+            "why": "zài — once more; again"
+          },
+          {
+            "q": "问题",
+            "en": "wèn tí",
+            "opts": [
+              "give",
+              "question; problem",
+              "gentleman; sir",
+              "hear"
+            ],
+            "ans": 1,
+            "why": "wèn tí — question; problem"
+          },
+          {
+            "q": "卖",
+            "en": "mài",
+            "opts": [
+              "(of vehicles) leave; depart",
+              "breakfast",
+              "airport",
+              "sell"
+            ],
+            "ans": 3,
+            "why": "mài — sell"
+          },
+          {
+            "q": "打电话",
+            "en": "dǎ diàn huà",
+            "opts": [
+              "give",
+              "noon",
+              "make a phone call",
+              "don't"
+            ],
+            "ans": 2,
+            "why": "dǎ diàn huà — make a phone call"
+          },
+          {
+            "q": "上",
+            "en": "shàng",
+            "opts": [
+              "get on; board",
+              "primary school",
+              "Beijing",
+              "don't"
+            ],
+            "ans": 0,
+            "why": "shàng — get on; board"
+          },
+          {
+            "q": "火车",
+            "en": "huǒ chē",
+            "opts": [
+              "live; stay",
+              "train",
+              "gentleman; sir",
+              "tea"
+            ],
+            "ans": 1,
+            "why": "huǒ chē — train"
+          },
+          {
+            "q": "中午",
+            "en": "zhōng wǔ",
+            "opts": [
+              "train",
+              "sit",
+              "last year",
+              "noon"
+            ],
+            "ans": 3,
+            "why": "zhōng wǔ — noon"
+          },
+          {
+            "q": "开",
+            "en": "kāi",
+            "opts": [
+              "get on; board",
+              "want; ask for",
+              "need; take (time)",
+              "(of vehicles) leave; depart"
+            ],
+            "ans": 3,
+            "why": "kāi — (of vehicles) leave; depart"
+          },
+          {
+            "q": "有些",
+            "en": "yǒu xiē",
+            "opts": [
+              "talk; speak",
+              "train",
+              "some (of a group)",
+              "one half"
+            ],
+            "ans": 2,
+            "why": "yǒu xiē — some (of a group)"
+          },
+          {
+            "q": "爱",
+            "en": "ài",
+            "opts": [
+              "listen to",
+              "character; word",
+              "give",
+              "love; like (doing)"
+            ],
+            "ans": 3,
+            "why": "ài — love; like (doing)"
+          },
+          {
+            "q": "哪个",
+            "en": "nǎ ge",
+            "opts": [
+              "talk; speak",
+              "Xi'an",
+              "which (one)",
+              "all; both"
+            ],
+            "ans": 2,
+            "why": "nǎ ge — which (one)"
+          },
+          {
+            "q": "去年",
+            "en": "qù nián",
+            "opts": [
+              "noon",
+              "family member",
+              "last year",
+              "airport"
+            ],
+            "ans": 2,
+            "why": "qù nián — last year"
+          },
+          {
+            "q": "男朋友",
+            "en": "nán péng you",
+            "opts": [
+              "once more; again",
+              "boyfriend",
+              "listen to",
+              "they (things)"
+            ],
+            "ans": 1,
+            "why": "nán péng you — boyfriend"
+          },
+          {
+            "q": "几",
+            "en": "jǐ",
+            "opts": [
+              "time (duration)",
+              "how many; a few",
+              "bread",
+              "(aspect particle) completed action"
+            ],
+            "ans": 1,
+            "why": "jǐ — how many; a few"
+          }
+        ]
+      },
+      {
+        "id": "R3-pyc",
+        "title": "看汉字选拼音",
+        "instr": "Pick the correct pinyin for each word.",
+        "type": "choice",
+        "items": [
+          {
+            "q": "可以",
+            "en": "can; may",
+            "opts": [
+              "kě yǐ",
+              "kě yī",
+              "ké yǐ",
+              "kě yí"
+            ],
+            "ans": 0,
+            "why": "kě yǐ — 可 kě, 以 yǐ."
+          },
+          {
+            "q": "问题",
+            "en": "question; problem",
+            "opts": [
+              "wèn tí",
+              "wén tí",
+              "wèn tì",
+              "wèng tí"
+            ],
+            "ans": 0,
+            "why": "wèn tí — 问 wèn (4th), 题 tí (2nd)."
+          },
+          {
+            "q": "服务员",
+            "en": "attendant",
+            "opts": [
+              "fú wù yuán",
+              "fú wǔ yuán",
+              "fù wù yuán",
+              "fú wù yán"
+            ],
+            "ans": 0,
+            "why": "fú wù yuán."
+          },
+          {
+            "q": "早饭",
+            "en": "breakfast",
+            "opts": [
+              "zǎo fàn",
+              "zào fàn",
+              "zǎo fān",
+              "zhǎo fàn"
+            ],
+            "ans": 0,
+            "why": "zǎo fàn."
+          },
+          {
+            "q": "火车",
+            "en": "train",
+            "opts": [
+              "huǒ chē",
+              "huó chē",
+              "huǒ chēi",
+              "huō chē"
+            ],
+            "ans": 0,
+            "why": "huǒ chē — 火 huǒ (3rd), 车 chē (1st)."
+          },
+          {
+            "q": "听见",
+            "en": "hear",
+            "opts": [
+              "tīng jiàn",
+              "tīng jiān",
+              "tǐng jiàn",
+              "tīng jiǎn"
+            ],
+            "ans": 0,
+            "why": "tīng jiàn."
+          },
+          {
+            "q": "汉字",
+            "en": "Chinese character",
+            "opts": [
+              "hàn zì",
+              "hán zì",
+              "hàn zi",
+              "hǎn zì"
+            ],
+            "ans": 0,
+            "why": "hàn zì."
+          },
+          {
+            "q": "中学生",
+            "en": "middle school student",
+            "opts": [
+              "zhōng xué shēng",
+              "zhòng xué shēng",
+              "zhōng xuě shēng",
+              "zhōng xué shēn"
+            ],
+            "ans": 0,
+            "why": "zhōng xué shēng."
+          },
+          {
+            "q": "好玩儿",
+            "en": "fun",
+            "opts": [
+              "hǎo wánr",
+              "hǎo wānr",
+              "hào wánr",
+              "hǎo wǎn"
+            ],
+            "ans": 0,
+            "why": "hǎo wánr."
+          },
+          {
+            "q": "机场",
+            "en": "airport",
+            "opts": [
+              "jī chǎng",
+              "jī cháng",
+              "jì chǎng",
+              "jī chàng"
+            ],
+            "ans": 0,
+            "why": "jī chǎng — 机 jī, 场 chǎng (3rd)."
+          }
+        ]
+      },
+      {
+        "id": "R3-fill",
+        "title": "选词填空",
+        "instr": "Pick the word that fits the sentence.",
+        "type": "fill",
+        "bank": [
+          "中午",
+          "去年",
+          "哪个",
+          "好玩儿",
+          "打电话",
+          "早饭",
+          "火车",
+          "说话",
+          "问题",
+          "飞机",
+          "可以",
+          "再",
+          "都",
+          "哪些",
+          "晚"
+        ],
+        "items": [
+          {
+            "s": "我可以再问您一个___吗？",
+            "en": "May I ask you one more question?",
+            "ans": "问题"
+          },
+          {
+            "s": "你可以___问一下。",
+            "en": "You can call and ask.",
+            "ans": "打电话"
+          },
+          {
+            "s": "我还没吃___，再要这个面包吧。",
+            "en": "I haven't had breakfast — I'll have this bread too.",
+            "ans": "早饭"
+          },
+          {
+            "s": "你们上___后看见王老师了吗？",
+            "en": "Did you see Ms. Wang after you got on the train?",
+            "ans": "火车"
+          },
+          {
+            "s": "___车开后，有些人在看书。",
+            "en": "After the train left at noon, some people were reading.",
+            "ans": "中午"
+          },
+          {
+            "s": "请大家不要___！",
+            "en": "Everyone, please don't talk!",
+            "ans": "说话"
+          },
+          {
+            "s": "你们爱吃___菜？",
+            "en": "Which dish do you like?",
+            "ans": "哪个"
+          },
+          {
+            "s": "___我和男朋友去了西安。",
+            "en": "Last year I went to Xi'an with my boyfriend.",
+            "ans": "去年"
+          },
+          {
+            "s": "西安非常好___。",
+            "en": "Xi'an was great fun.",
+            "ans": "好玩儿"
+          },
+          {
+            "s": "你们的___到北京要几个小时？",
+            "en": "How many hours does your flight to Beijing take?",
+            "ans": "飞机"
+          }
+        ]
+      },
+      {
+        "id": "R3-order",
+        "title": "连词成句",
+        "instr": "Tap the tiles in order to build the sentence.",
+        "type": "order",
+        "items": [
+          {
+            "en": "May I ask you one more question?",
+            "ans": "我可以再问你一个问题吗？",
+            "tokens": [
+              "我",
+              "可以",
+              "再",
+              "问",
+              "你",
+              "一个",
+              "问题",
+              "吗",
+              "？"
+            ]
+          },
+          {
+            "en": "Please give me a glass of milk.",
+            "ans": "请给我一杯牛奶。",
+            "tokens": [
+              "请",
+              "给",
+              "我",
+              "一",
+              "杯",
+              "牛奶",
+              "。"
+            ]
+          },
+          {
+            "en": "Does that shop sell phones?",
+            "ans": "那个小店卖不卖手机？",
+            "tokens": [
+              "那个",
+              "小店",
+              "卖",
+              "不卖",
+              "手机",
+              "？"
+            ]
+          },
+          {
+            "en": "I watched a movie.",
+            "ans": "我看了一个电影。",
+            "tokens": [
+              "我",
+              "看",
+              "了",
+              "一个",
+              "电影",
+              "。"
+            ]
+          },
+          {
+            "en": "Did you see Ms. Wang?",
+            "ans": "你看见王老师了吗？",
+            "tokens": [
+              "你",
+              "看见",
+              "王老师",
+              "了",
+              "吗",
+              "？"
+            ]
+          },
+          {
+            "en": "We can all write now.",
+            "ans": "我们都会写了。",
+            "tokens": [
+              "我们",
+              "都",
+              "会",
+              "写",
+              "了",
+              "。"
+            ]
+          },
+          {
+            "en": "Which dish do you like?",
+            "ans": "你们爱吃哪个菜？",
+            "tokens": [
+              "你们",
+              "爱",
+              "吃",
+              "哪个",
+              "菜",
+              "？"
+            ]
+          },
+          {
+            "en": "Last year I went to Xi'an.",
+            "ans": "去年我去了西安。",
+            "tokens": [
+              "去年",
+              "我",
+              "去",
+              "了",
+              "西安",
+              "。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R3-sentence",
+        "title": "看英文写句子",
+        "instr": "Type the sentence in Chinese from the English meaning. Punctuation and spaces are optional. Use “show pinyin hint” if you're stuck.",
+        "type": "sentence",
+        "items": [
+          {
+            "py": "wáng lǎo shī, wǒ kě yǐ zài wèn nín yí gè wèn tí ma?",
+            "en": "Ms. Wang, may I ask you one more question?",
+            "ans": "王老师，我可以再问您一个问题吗？",
+            "alts": [
+              "王老师，我可以再问你一个问题吗？"
+            ]
+          },
+          {
+            "py": "kě yǐ. nǐ yǒu shén me wèn tí?",
+            "en": "Sure. What's your question?",
+            "ans": "可以。你有什么问题？",
+            "alts": []
+          },
+          {
+            "py": "nà ge xiǎo diàn mài bù mài shǒu jī?",
+            "en": "Does that little shop sell phones?",
+            "ans": "那个小店卖不卖手机？",
+            "alts": []
+          },
+          {
+            "py": "wǒ bù zhī dào. nǐ kě yǐ dǎ diàn huà wèn yí xià.",
+            "en": "I don't know. You can call and ask.",
+            "ans": "我不知道。你可以打电话问一下。",
+            "alts": []
+          },
+          {
+            "py": "nǐ men shàng huǒ chē hòu kàn jiàn wáng lǎo shī le ma?",
+            "en": "Did you see Ms. Wang after you got on the train?",
+            "ans": "你们上火车后看见王老师了吗？",
+            "alts": []
+          },
+          {
+            "py": "méi kàn jiàn.",
+            "en": "No, I didn't see her.",
+            "ans": "没看见。",
+            "alts": [
+              "没看见"
+            ]
+          },
+          {
+            "py": "wǒ kàn le yí gè diàn yǐng.",
+            "en": "I watched a movie.",
+            "ans": "我看了一个电影。",
+            "alts": []
+          },
+          {
+            "py": "wǒ men dōu huì xiě le.",
+            "en": "We can all write now.",
+            "ans": "我们都会写了。",
+            "alts": []
+          },
+          {
+            "py": "nǐ men ài chī nǎ ge cài?",
+            "en": "Which dish do you like?",
+            "ans": "你们爱吃哪个菜？",
+            "alts": []
+          },
+          {
+            "py": "wǒ xǐ huān zhè ge, yě xǐ huān nà ge.",
+            "en": "I like this one, and I like that one too.",
+            "ans": "我喜欢这个，也喜欢那个。",
+            "alts": [
+              "我喜欢这个，也喜欢那个"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R3-read",
+        "title": "阅读判断",
+        "instr": "Read the passage, then choose 对 (true) or 错 (false) for each statement.",
+        "type": "read",
+        "items": [
+          {
+            "text": "昨天同学们上火车。中午车开后，有些人在看书，有的人睡觉了。陈天中看了一个电影。王老师问他们：“你们会写哪些汉字了？”他们说：“我们都会写了。”",
+            "qs": [
+              {
+                "s": "昨天同学们上火车。",
+                "ans": true
+              },
+              {
+                "s": "中午有些人睡觉了。",
+                "ans": true
+              },
+              {
+                "s": "陈天中看了两个电影。",
+                "ans": false
+              },
+              {
+                "s": "他们说，他们都会写汉字了。",
+                "ans": true
+              }
+            ]
+          },
+          {
+            "text": "今年大家想去北京。去年安妮和男朋友去了西安，非常好玩儿。飞机到北京要九个小时。王老师的家人都在北京，星期天她姐姐有时间，她可以去机场接他们。他们星期日早上八点到大兴机场。",
+            "qs": [
+              {
+                "s": "今年大家想去北京。",
+                "ans": true
+              },
+              {
+                "s": "去年安妮和男朋友去了北京。",
+                "ans": false
+              },
+              {
+                "s": "飞机到北京要九个小时。",
+                "ans": true
+              },
+              {
+                "s": "王老师的姐姐星期六去机场。",
+                "ans": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -9170,7 +15333,7 @@ function keyOf(sec, i){ return sec.id + ":" + i; }
 function renderTabs(){
   const t = document.getElementById("tabs");
   t.innerHTML = "";
-  [1,2,3,4,5,6,7,8,9,10,11,12,"R","R2"].forEach(n => {
+  [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,"R","R2","R3"].forEach(n => {
     const b = el("button", n === current ? "active" : "", DATA[n].title);
     b.onclick = () => { current = n; renderAll(); window.scrollTo(0, 0); };
     t.appendChild(b);
