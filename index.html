@@ -12615,7 +12615,7 @@ const DATA = {
                 "ans": true
               },
               {
-                "s": "她已经吃了早饭。",
+                "s": "她吃了早饭。",
                 "ans": false
               },
               {
@@ -14970,72 +14970,69 @@ const DATA = {
         "instr": "Pick the word that fits the sentence.",
         "type": "fill",
         "bank": [
-          "中午",
-          "去年",
-          "哪个",
-          "好玩儿",
-          "打电话",
-          "早饭",
-          "火车",
-          "说话",
-          "问题",
-          "飞机",
-          "可以",
-          "再",
           "都",
-          "哪些",
-          "晚"
+          "再",
+          "可以",
+          "些",
+          "块",
+          "哪儿",
+          "睡觉",
+          "了",
+          "时间",
+          "机场",
+          "觉得",
+          "打电话"
         ],
         "items": [
           {
-            "s": "我可以再问您一个___吗？",
-            "en": "May I ask you one more question?",
-            "ans": "问题"
+            "s": "我们___是学生。",
+            "en": "We are all students.",
+            "ans": "都"
           },
           {
-            "s": "你可以___问一下。",
-            "en": "You can call and ask.",
-            "ans": "打电话"
+            "s": "请___给我一杯茶。",
+            "en": "Please give me another cup of tea.",
+            "ans": "再"
           },
           {
-            "s": "我还没吃___，再要这个面包吧。",
-            "en": "I haven't had breakfast — I'll have this bread too.",
-            "ans": "早饭"
+            "s": "我___吃一点儿吗？",
+            "en": "May I have a little?",
+            "ans": "可以"
           },
           {
-            "s": "你们上___后看见王老师了吗？",
-            "en": "Did you see Ms. Wang after you got on the train?",
-            "ans": "火车"
+            "s": "你买___什么？",
+            "en": "What did you buy?",
+            "ans": "些"
           },
           {
-            "s": "___车开后，有些人在看书。",
-            "en": "After the train left at noon, some people were reading.",
-            "ans": "中午"
+            "s": "苹果三___一斤。",
+            "en": "The apples are three yuan a jin.",
+            "ans": "块"
           },
           {
-            "s": "请大家不要___！",
-            "en": "Everyone, please don't talk!",
-            "ans": "说话"
+            "s": "你的手机在___？",
+            "en": "Where is your phone?",
+            "ans": "哪儿"
           },
           {
-            "s": "你们爱吃___菜？",
-            "en": "Which dish do you like?",
-            "ans": "哪个"
+            "s": "太晚了，我们去___吧。",
+            "en": "It's too late — let's go to bed.",
+            "ans": "睡觉"
           },
           {
-            "s": "___我和男朋友去了西安。",
-            "en": "Last year I went to Xi'an with my boyfriend.",
-            "ans": "去年"
+            "s": "昨天我看___一个电影。",
+            "en": "Yesterday I watched a movie.",
+            "ans": "了"
           },
           {
-            "s": "西安非常好___。",
-            "en": "Xi'an was great fun.",
-            "ans": "好玩儿"
+            "s": "你今天有___吗？",
+            "en": "Do you have time today?",
+            "ans": "时间"
           },
           {
-            "s": "你们的___到北京要几个小时？",
-            "en": "How many hours does your flight to Beijing take?",
-            "ans": "飞机"
+            "s": "我明天去___接朋友。",
+            "en": "I'm going to the airport to meet a friend tomorrow.",
+            "ans": "机场"
           }
         ]
       },
@@ -15046,102 +15043,105 @@ const DATA = {
         "type": "order",
         "items": [
           {
-            "en": "May I ask you one more question?",
-            "ans": "我可以再问你一个问题吗？",
+            "en": "I'm off today too.",
+            "ans": "今天我也休息。",
             "tokens": [
+              "今天",
               "我",
-              "可以",
-              "再",
-              "问",
-              "你",
-              "一个",
-              "问题",
-              "吗",
-              "？"
-            ]
-          },
-          {
-            "en": "Please give me a glass of milk.",
-            "ans": "请给我一杯牛奶。",
-            "tokens": [
-              "请",
-              "给",
-              "我",
-              "一",
-              "杯",
-              "牛奶",
+              "也",
+              "休息",
               "。"
+            ],
+            "alts": [
+              "我今天也休息。"
             ]
           },
           {
-            "en": "Does that shop sell phones?",
-            "ans": "那个小店卖不卖手机？",
+            "en": "Where is the supermarket?",
+            "ans": "超市在哪儿？",
             "tokens": [
-              "那个",
-              "小店",
-              "卖",
-              "不卖",
-              "手机",
+              "超市",
+              "在",
+              "哪儿",
               "？"
             ]
           },
           {
-            "en": "I watched a movie.",
-            "ans": "我看了一个电影。",
+            "en": "I watched a movie yesterday.",
+            "ans": "昨天我看了一个电影。",
             "tokens": [
+              "昨天",
               "我",
               "看",
               "了",
               "一个",
               "电影",
               "。"
+            ],
+            "alts": [
+              "我昨天看了一个电影。"
             ]
           },
           {
-            "en": "Did you see Ms. Wang?",
-            "ans": "你看见王老师了吗？",
+            "en": "He works at the hospital.",
+            "ans": "他在医院工作。",
             "tokens": [
-              "你",
-              "看见",
-              "王老师",
-              "了",
-              "吗",
-              "？"
+              "他",
+              "在",
+              "医院",
+              "工作",
+              "。"
             ]
           },
           {
-            "en": "We can all write now.",
-            "ans": "我们都会写了。",
+            "en": "This piece of clothing is too expensive.",
+            "ans": "这件衣服太贵了。",
             "tokens": [
-              "我们",
-              "都",
-              "会",
-              "写",
+              "这",
+              "件",
+              "衣服",
+              "太",
+              "贵",
               "了",
               "。"
             ]
           },
           {
-            "en": "Which dish do you like?",
-            "ans": "你们爱吃哪个菜？",
+            "en": "I can write these characters.",
+            "ans": "我会写这些字。",
             "tokens": [
-              "你们",
-              "爱",
-              "吃",
-              "哪个",
-              "菜",
-              "？"
+              "我",
+              "会",
+              "写",
+              "这些",
+              "字",
+              "。"
             ]
           },
           {
-            "en": "Last year I went to Xi'an.",
-            "ans": "去年我去了西安。",
+            "en": "Are you busy today?",
+            "ans": "你们今天忙吗？",
             "tokens": [
-              "去年",
-              "我",
-              "去",
+              "你们",
+              "今天",
+              "忙",
+              "吗",
+              "？"
+            ],
+            "alts": [
+              "今天你们忙吗？"
+            ]
+          },
+          {
+            "en": "It rained yesterday — it's a bit cold.",
+            "ans": "昨天下雨了，有点儿冷。",
+            "tokens": [
+              "昨天",
+              "下雨",
               "了",
-              "西安",
+              "，",
+              "有点儿",
+              "冷",
               "。"
             ]
           }
@@ -15154,69 +15154,74 @@ const DATA = {
         "type": "sentence",
         "items": [
           {
-            "py": "wáng lǎo shī, wǒ kě yǐ zài wèn nín yí gè wèn tí ma?",
-            "en": "Ms. Wang, may I ask you one more question?",
-            "ans": "王老师，我可以再问您一个问题吗？",
+            "py": "qǐng gěi wǒ yì bēi shuǐ.",
+            "en": "Please give me a glass of water.",
+            "ans": "请给我一杯水。",
             "alts": [
-              "王老师，我可以再问你一个问题吗？"
+              "请给我一杯水"
             ]
           },
           {
-            "py": "kě yǐ. nǐ yǒu shén me wèn tí?",
-            "en": "Sure. What's your question?",
-            "ans": "可以。你有什么问题？",
+            "py": "wǒ yào bàn jīn jiǎo zi.",
+            "en": "I'll have half a jin of dumplings.",
+            "ans": "我要半斤饺子。",
             "alts": []
           },
           {
-            "py": "nà ge xiǎo diàn mài bù mài shǒu jī?",
-            "en": "Does that little shop sell phones?",
-            "ans": "那个小店卖不卖手机？",
-            "alts": []
-          },
-          {
-            "py": "wǒ bù zhī dào. nǐ kě yǐ dǎ diàn huà wèn yí xià.",
-            "en": "I don't know. You can call and ask.",
-            "ans": "我不知道。你可以打电话问一下。",
-            "alts": []
-          },
-          {
-            "py": "nǐ men shàng huǒ chē hòu kàn jiàn wáng lǎo shī le ma?",
-            "en": "Did you see Ms. Wang after you got on the train?",
-            "ans": "你们上火车后看见王老师了吗？",
-            "alts": []
-          },
-          {
-            "py": "méi kàn jiàn.",
-            "en": "No, I didn't see her.",
-            "ans": "没看见。",
+            "py": "yǒu xiē rén zài kàn shū, yǒu de rén zài shuì jiào.",
+            "en": "Some are reading, others are sleeping.",
+            "ans": "有些人在看书，有的人在睡觉。",
             "alts": [
-              "没看见"
+              "有的人在看书，有些人在睡觉。"
             ]
           },
           {
-            "py": "wǒ kàn le yí gè diàn yǐng.",
-            "en": "I watched a movie.",
-            "ans": "我看了一个电影。",
+            "py": "wǒ men dōu huì xiě hàn zì le.",
+            "en": "We can all write Chinese characters now.",
+            "ans": "我们都会写汉字了。",
             "alts": []
           },
           {
-            "py": "wǒ men dōu huì xiě le.",
-            "en": "We can all write now.",
-            "ans": "我们都会写了。",
+            "py": "míng nián ér zi shàng xiǎo xué.",
+            "en": "Next year my son starts primary school.",
+            "ans": "明年儿子上小学。",
             "alts": []
           },
           {
-            "py": "nǐ men ài chī nǎ ge cài?",
-            "en": "Which dish do you like?",
-            "ans": "你们爱吃哪个菜？",
-            "alts": []
-          },
-          {
-            "py": "wǒ xǐ huān zhè ge, yě xǐ huān nà ge.",
-            "en": "I like this one, and I like that one too.",
-            "ans": "我喜欢这个，也喜欢那个。",
+            "py": "fēi jī yào jǐ gè xiǎo shí?",
+            "en": "How many hours does the flight take?",
+            "ans": "飞机要几个小时？",
             "alts": [
-              "我喜欢这个，也喜欢那个"
+              "飞机要几个小时"
+            ]
+          },
+          {
+            "py": "wǒ jiā rén dōu zài xī ān.",
+            "en": "My family all live in Xi'an.",
+            "ans": "我家人都在西安。",
+            "alts": []
+          },
+          {
+            "py": "nǐ yào nǎ ge?",
+            "en": "Which one do you want?",
+            "ans": "你要哪个？",
+            "alts": []
+          },
+          {
+            "py": "wǒ men zǎo shang bā diǎn dào jī chǎng.",
+            "en": "We got to the airport at 8 am.",
+            "ans": "我们早上八点到机场。",
+            "alts": [
+              "我们早上8点到机场。",
+              "早上八点我们到机场。"
+            ]
+          },
+          {
+            "py": "qù nián wǒ hé péng you qù le běi jīng.",
+            "en": "Last year I went to Beijing with my friend.",
+            "ans": "去年我和朋友去了北京。",
+            "alts": [
+              "我去年和朋友去了北京。"
             ]
           }
         ]
@@ -15228,44 +15233,44 @@ const DATA = {
         "type": "read",
         "items": [
           {
-            "text": "昨天同学们上火车。中午车开后，有些人在看书，有的人睡觉了。陈天中看了一个电影。王老师问他们：“你们会写哪些汉字了？”他们说：“我们都会写了。”",
+            "text": "今天是星期日。中午我和男朋友去饭店。我请服务员给我一杯茶，再要一个面包和一个鸡蛋。饭店前边有一个小店，那个小店卖手机。我朋友想去看一下。",
             "qs": [
               {
-                "s": "昨天同学们上火车。",
+                "s": "今天是星期日。",
                 "ans": true
               },
               {
-                "s": "中午有些人睡觉了。",
+                "s": "中午我和男朋友去饭店。",
                 "ans": true
               },
               {
-                "s": "陈天中看了两个电影。",
+                "s": "那个小店卖手机。",
+                "ans": true
+              },
+              {
+                "s": "我请服务员给我一杯牛奶。",
                 "ans": false
-              },
-              {
-                "s": "他们说，他们都会写汉字了。",
-                "ans": true
               }
             ]
           },
           {
-            "text": "今年大家想去北京。去年安妮和男朋友去了西安，非常好玩儿。飞机到北京要九个小时。王老师的家人都在北京，星期天她姐姐有时间，她可以去机场接他们。他们星期日早上八点到大兴机场。",
+            "text": "我弟弟是小学生。明年他上中学。他会写很多汉字了。王老师问他：“你爱哪个课？”他说：“我爱写汉字。”",
             "qs": [
               {
-                "s": "今年大家想去北京。",
+                "s": "我弟弟明年上中学。",
                 "ans": true
               },
               {
-                "s": "去年安妮和男朋友去了北京。",
+                "s": "我弟弟是中学生。",
                 "ans": false
               },
               {
-                "s": "飞机到北京要九个小时。",
+                "s": "我弟弟会写汉字。",
                 "ans": true
               },
               {
-                "s": "王老师的姐姐星期六去机场。",
-                "ans": false
+                "s": "我弟弟爱写汉字。",
+                "ans": true
               }
             ]
           }
